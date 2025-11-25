@@ -44,4 +44,5 @@ logs/
 *.swp
 *.swo
 
-
+# Misc
+.venv/
