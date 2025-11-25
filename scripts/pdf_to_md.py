@@ -3,20 +3,34 @@ import sys
 from pathlib import Path
 
 try:
-    from pdfminer.high_level import extract_text
+    from pypdf import PdfReader
 except Exception as e:
-    print("Missing dependency: pdfminer.six. Install with: pip install pdfminer.six", file=sys.stderr)
+    print("Missing dependency: pypdf. Install with: pip install pypdf", file=sys.stderr)
     raise
 
 
 def pdf_to_markdown(input_pdf: Path) -> str:
-    text = extract_text(str(input_pdf)) or ""
+    """
+    Extract text from a PDF and normalize it into a markdown-friendly string.
+    Uses pypdf to read all pages and then applies simple whitespace cleanup.
+    """
+    reader = PdfReader(str(input_pdf))
+    page_text_chunks = []
+
+    for page in reader.pages:
+        page_text = page.extract_text() or ""
+        page_text_chunks.append(page_text)
+
+    text = "\n".join(page_text_chunks)
+
     # Normalize newlines
-    text = text.replace('\r\n', '\n').replace('\r', '\n')
+    text = text.replace("\r\n", "\n").replace("\r", "\n")
+
     # Collapse excessive blank lines to at most two
-    lines = text.split('\n')
+    lines = text.split("\n")
     out_lines = []
     blank_run = 0
+
     for line in lines:
         stripped = line.rstrip()
         if stripped == "":
@@ -26,6 +40,7 @@ def pdf_to_markdown(input_pdf: Path) -> str:
         else:
             blank_run = 0
         out_lines.append(stripped)
+
     md = "\n".join(out_lines).strip() + "\n"
     return md
 
