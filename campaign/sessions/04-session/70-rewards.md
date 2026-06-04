@@ -1,0 +1,6 @@
+- [x] **100 ft. silk rope (with grappling hook)** — Taken from Selkyn Delve stores. Light, strong, and ideal for vertical movement through the Underdark; especially useful with Heulwen’s spider-climbing slippers.
+- [x] **2 potions of healing** — A small emergency stock taken from Vexis's quarters or another secured stash.
+- [x] **One key ring / access token** — A guard's ring of keys or command token that opens cells, storage, or one important checkpoint without a roll.
+- [x] **Caltrops** — Salvaged from the armory; useful for choke points, retreats, climbing, or securing camp in the Underdark.
+- [ ] **Confiscated gear cache** — Stolen prisoner belongings, spare focuses, tools, or other personal effects recovered before they can be shipped deeper into the network.
+- [x] **2 fog grenades** — One-use alchemical canisters that burst into thick, sight-blocking fog for a short escape window; ideal for breaking line of sight, covering prisoners, or slipping into the secret passage.

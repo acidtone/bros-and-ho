@@ -1,0 +1,16 @@
+## Not strong start
+- Baddie negotiation
+    - Objective: 
+        - gain information on the greater plot?
+            - Who's H.'s mother?
+            - Why does Vexis hate Vicros?
+        - Earn a bounty on Vicros?
+        - Gain control over something in the base?
+            - lab crypto key
+            - control over the black gates
+- Prisoner rescue
+    - They would not just sit around and do nothing...
+    - The monk may decide to stay with the party to craft for them out of a life debt. Who else could stay to serve player goals?
+- Tilly/Tully
+    - How do they handle their change without distracting from player goals/session?
+    - What role can this story thread play at the table or plot?

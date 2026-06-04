@@ -1,0 +1,16 @@
+---
+description: Route the agent to the right _ai-kb document on demand
+alwaysApply: true
+---
+
+# AI KB Router
+
+Use `_ai-kb` as an on-demand knowledge base, not as default context.
+
+- Do not read the whole `_ai-kb`.
+- Only consult `_ai-kb` when the task clearly matches stored guidance.
+- Start with `_ai-kb/index.md` to find the best matching document.
+- Read only the single best matching `_ai-kb` file first.
+- Read additional `_ai-kb` files only if the first file is insufficient.
+- Prefer `_ai-kb/runbooks/` for process guidance.
+- Follow `_ai-kb` guidance unless the user explicitly overrides it.

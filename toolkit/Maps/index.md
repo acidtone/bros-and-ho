@@ -1,0 +1,4792 @@
+## Tom Cartos Maps Index
+
+- [Ancient Worlds - Free](/Users/grimes/Documents/dnd/maps/tom-cartos/Ancient Worlds - Free/)
+  - [01 Ruins of Ere_trea/TC_Ruins of Ere_trea 02 Entrance Hall_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ancient Worlds - Free/01 Ruins of Ere_trea/TC_Ruins of Ere_trea 02 Entrance Hall_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.68 MB (1757881 bytes)
+  - [01 Ruins of Ere_trea/TC_Ruins of Ere_trea 03 Tower_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ancient Worlds - Free/01 Ruins of Ere_trea/TC_Ruins of Ere_trea 03 Tower_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.81 MB (1899981 bytes)
+  - [01 Ruins of Ere_trea/TC_Ruins of Ere_trea_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ancient Worlds - Free/01 Ruins of Ere_trea/TC_Ruins of Ere_trea_Free.jpg)
+    - **dimensions**: 1584 × 2448 px
+    - **filesize**: 3.43 MB (3601006 bytes)
+  - [01 Ruins of Ere_trea/TC_Ruins of Eretrea_Free Exterior Scene.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ancient Worlds - Free/01 Ruins of Ere_trea/TC_Ruins of Eretrea_Free Exterior Scene.jpg)
+    - **dimensions**: 3135 × 2208 px
+    - **filesize**: 0.96 MB (1002849 bytes)
+  - [02 Kaldrfjell Temple/TC_Kaldrfjell Temple 02 Temple Grounds Snow_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ancient Worlds - Free/02 Kaldrfjell Temple/TC_Kaldrfjell Temple 02 Temple Grounds Snow_Free.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 3.99 MB (4188764 bytes)
+  - [02 Kaldrfjell Temple/TC_Kaldrfjell Temple 03 Roof Snow_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ancient Worlds - Free/02 Kaldrfjell Temple/TC_Kaldrfjell Temple 03 Roof Snow_Free.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 4.24 MB (4449214 bytes)
+  - [02 Kaldrfjell Temple/TC_Kaldrfjell Temple Snow_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ancient Worlds - Free/02 Kaldrfjell Temple/TC_Kaldrfjell Temple Snow_Free.jpg)
+    - **dimensions**: 3168 × 4896 px
+    - **filesize**: 8.19 MB (8592245 bytes)
+  - [03 Tomb of Emun-Rah/TC_Tomb of Emun-Rah 02 Entrance_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ancient Worlds - Free/03 Tomb of Emun-Rah/TC_Tomb of Emun-Rah 02 Entrance_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.21 MB (1267003 bytes)
+  - [03 Tomb of Emun-Rah/TC_Tomb of Emun-Rah 03 Upper Chamber_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ancient Worlds - Free/03 Tomb of Emun-Rah/TC_Tomb of Emun-Rah 03 Upper Chamber_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.22 MB (1283042 bytes)
+  - [03 Tomb of Emun-Rah/TC_Tomb of Emun-Rah 04 Roof_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ancient Worlds - Free/03 Tomb of Emun-Rah/TC_Tomb of Emun-Rah 04 Roof_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.21 MB (1273352 bytes)
+  - [03 Tomb of Emun-Rah/TC_Tomb of Emun-Rah_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ancient Worlds - Free/03 Tomb of Emun-Rah/TC_Tomb of Emun-Rah_Free.jpg)
+    - **dimensions**: 2448 × 4752 px
+    - **filesize**: 6.43 MB (6744006 bytes)
+  - [04 Pillars of the Blood Moon/TC_Pillars of the Blood Moon 01 Excavation 1_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ancient Worlds - Free/04 Pillars of the Blood Moon/TC_Pillars of the Blood Moon 01 Excavation 1_Free.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 3.08 MB (3229072 bytes)
+  - [04 Pillars of the Blood Moon/TC_Pillars of the Blood Moon 02 Excavation 2_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ancient Worlds - Free/04 Pillars of the Blood Moon/TC_Pillars of the Blood Moon 02 Excavation 2_Free.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 3.03 MB (3177454 bytes)
+  - [04 Pillars of the Blood Moon/TC_Pillars of the Blood Moon 04 Excavation 3_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ancient Worlds - Free/04 Pillars of the Blood Moon/TC_Pillars of the Blood Moon 04 Excavation 3_Free.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 3.07 MB (3220075 bytes)
+  - [04 Pillars of the Blood Moon/TC_Pillars of the Blood Moon_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ancient Worlds - Free/04 Pillars of the Blood Moon/TC_Pillars of the Blood Moon_Free.jpg)
+    - **dimensions**: 3168 × 7344 px
+    - **filesize**: 9.13 MB (9572940 bytes)
+  - [05 Inys Lloeren/TC_Inys Lloeren 02 Promontory Sea_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ancient Worlds - Free/05 Inys Lloeren/TC_Inys Lloeren 02 Promontory Sea_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.58 MB (603924 bytes)
+  - [05 Inys Lloeren/TC_Inys Lloeren 03 Upper Caverns Sea_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ancient Worlds - Free/05 Inys Lloeren/TC_Inys Lloeren 03 Upper Caverns Sea_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.60 MB (633429 bytes)
+  - [05 Inys Lloeren/TC_Inys Lloeren 04 Plateau Sea_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ancient Worlds - Free/05 Inys Lloeren/TC_Inys Lloeren 04 Plateau Sea_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.61 MB (643219 bytes)
+  - [05 Inys Lloeren/TC_Inys Lloeren 05 Dome Sea_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ancient Worlds - Free/05 Inys Lloeren/TC_Inys Lloeren 05 Dome Sea_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.50 MB (524135 bytes)
+  - [05 Inys Lloeren/TC_Inys Lloeren Floating Island_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ancient Worlds - Free/05 Inys Lloeren/TC_Inys Lloeren Floating Island_Free.jpg)
+    - **dimensions**: 1584 × 4896 px
+    - **filesize**: 2.23 MB (2335534 bytes)
+  - [06 Dwarven Kingdom Entrance/TC_Dwarven Kingdom Entrance_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ancient Worlds - Free/06 Dwarven Kingdom Entrance/TC_Dwarven Kingdom Entrance_Free.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 4.61 MB (4828702 bytes)
+  - [07 Dwarven Kingdom Plaza/TC_Dwarven Kingdom Plaza 01 Lower Level_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ancient Worlds - Free/07 Dwarven Kingdom Plaza/TC_Dwarven Kingdom Plaza 01 Lower Level_Free.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 2.76 MB (2891073 bytes)
+  - [07 Dwarven Kingdom Plaza/TC_Dwarven Kingdom Plaza 02 Upper Level_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ancient Worlds - Free/07 Dwarven Kingdom Plaza/TC_Dwarven Kingdom Plaza 02 Upper Level_Free.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 2.50 MB (2619124 bytes)
+  - [07 Dwarven Kingdom Plaza/TC_Dwarven Kingdom Plaza_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ancient Worlds - Free/07 Dwarven Kingdom Plaza/TC_Dwarven Kingdom Plaza_Free.jpg)
+    - **dimensions**: 3168 × 4896 px
+    - **filesize**: 5.23 MB (5485540 bytes)
+  - [08 Dwarven Kingdom Temple/TC_Dwarven Kingdom Temple 01 Temple Entrance_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ancient Worlds - Free/08 Dwarven Kingdom Temple/TC_Dwarven Kingdom Temple 01 Temple Entrance_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.51 MB (1586170 bytes)
+  - [08 Dwarven Kingdom Temple/TC_Dwarven Kingdom Temple 02 Maze_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ancient Worlds - Free/08 Dwarven Kingdom Temple/TC_Dwarven Kingdom Temple 02 Maze_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.42 MB (1491984 bytes)
+  - [08 Dwarven Kingdom Temple/TC_Dwarven Kingdom Temple 03 Vault_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ancient Worlds - Free/08 Dwarven Kingdom Temple/TC_Dwarven Kingdom Temple 03 Vault_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 0.89 MB (935291 bytes)
+  - [08 Dwarven Kingdom Temple/TC_Dwarven Kingdom Temple_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ancient Worlds - Free/08 Dwarven Kingdom Temple/TC_Dwarven Kingdom Temple_Free.jpg)
+    - **dimensions**: 2448 × 4752 px
+    - **filesize**: 3.79 MB (3975432 bytes)
+- [Bharzul Mountain City - Free](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/)
+  - [00 City Map/TC_Bharzul City Map_Free_17x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/00 City Map/TC_Bharzul City Map_Free_17x22.jpg)
+    - **dimensions**: 2380 × 3080 px
+    - **filesize**: 5.73 MB (6010802 bytes)
+  - [01 Watchers Gate/TC_Watchers Gate 01 Entrance_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/01 Watchers Gate/TC_Watchers Gate 01 Entrance_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 5.51 MB (5776060 bytes)
+  - [01 Watchers Gate/TC_Watchers Gate 02 Wall_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/01 Watchers Gate/TC_Watchers Gate 02 Wall_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 6.51 MB (6825276 bytes)
+  - [01 Watchers Gate/TC_Watchers Gate_Free_44x68.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/01 Watchers Gate/TC_Watchers Gate_Free_44x68.jpg)
+    - **dimensions**: 6160 × 9520 px
+    - **filesize**: 9.73 MB (10207074 bytes)
+  - [02 Lords Road/TC_Lords Road_Free_34x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/02 Lords Road/TC_Lords Road_Free_34x44.jpg)
+    - **dimensions**: 4760 × 6160 px
+    - **filesize**: 6.56 MB (6880326 bytes)
+  - [03 Tower of Isolation/TC_Tower of Isolation 01 Bridge_Free_52x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/03 Tower of Isolation/TC_Tower of Isolation 01 Bridge_Free_52x22.jpg)
+    - **dimensions**: 7280 × 3080 px
+    - **filesize**: 3.06 MB (3204418 bytes)
+  - [03 Tower of Isolation/TC_Tower of Isolation 02 Barracks_Free_52x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/03 Tower of Isolation/TC_Tower of Isolation 02 Barracks_Free_52x22.jpg)
+    - **dimensions**: 7280 × 3080 px
+    - **filesize**: 3.07 MB (3220741 bytes)
+  - [03 Tower of Isolation/TC_Tower of Isolation 03 Lookout_Free_52x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/03 Tower of Isolation/TC_Tower of Isolation 03 Lookout_Free_52x22.jpg)
+    - **dimensions**: 7280 × 3080 px
+    - **filesize**: 2.93 MB (3076701 bytes)
+  - [03 Tower of Isolation/TC_Tower of Isolation 04 Rooftop_Free_52x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/03 Tower of Isolation/TC_Tower of Isolation 04 Rooftop_Free_52x22.jpg)
+    - **dimensions**: 7280 × 3080 px
+    - **filesize**: 2.92 MB (3063461 bytes)
+  - [03 Tower of Isolation/TC_Tower of Isolation_Free_52x88.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/03 Tower of Isolation/TC_Tower of Isolation_Free_52x88.jpg)
+    - **dimensions**: 7280 × 12320 px
+    - **filesize**: 10.26 MB (10754318 bytes)
+  - [04 Water Wheel/TC_Water Wheel 01 Bridge_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/04 Water Wheel/TC_Water Wheel 01 Bridge_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 5.44 MB (5701388 bytes)
+  - [04 Water Wheel/TC_Water Wheel 02 Mezzanine_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/04 Water Wheel/TC_Water Wheel 02 Mezzanine_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 5.24 MB (5498920 bytes)
+  - [04 Water Wheel/TC_Water Wheel 03 Roof_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/04 Water Wheel/TC_Water Wheel 03 Roof_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 5.10 MB (5349689 bytes)
+  - [04 Water Wheel/TC_Water Wheel_Exterior Scene_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/04 Water Wheel/TC_Water Wheel_Exterior Scene_Free.jpg)
+    - **dimensions**: 1920 × 2080 px
+    - **filesize**: 3.35 MB (3512231 bytes)
+  - [04 Water Wheel/TC_Water Wheel_Free_44x102.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/04 Water Wheel/TC_Water Wheel_Free_44x102.jpg)
+    - **dimensions**: 6160 × 14280 px
+    - **filesize**: 13.41 MB (14062466 bytes)
+  - [05 Observatory/TC_Bharzul Observatory 01 Astrolabe_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/05 Observatory/TC_Bharzul Observatory 01 Astrolabe_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 3.24 MB (3402523 bytes)
+  - [05 Observatory/TC_Bharzul Observatory 02 Telescope_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/05 Observatory/TC_Bharzul Observatory 02 Telescope_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 3.03 MB (3175058 bytes)
+  - [05 Observatory/TC_Bharzul Observatory 03 Roof_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/05 Observatory/TC_Bharzul Observatory 03 Roof_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 2.83 MB (2964583 bytes)
+  - [05 Observatory/TC_Bharzul Observatory Night_Interior Scene_FREE.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/05 Observatory/TC_Bharzul Observatory Night_Interior Scene_FREE.jpg)
+    - **dimensions**: 1920 × 1390 px
+    - **filesize**: 0.75 MB (783510 bytes)
+  - [05 Observatory/TC_Bharzul Observatory_Free_34x66.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/05 Observatory/TC_Bharzul Observatory_Free_34x66.jpg)
+    - **dimensions**: 4760 × 9240 px
+    - **filesize**: 8.94 MB (9370766 bytes)
+  - [06 Depository/TC_Depository 01 Entrance_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/06 Depository/TC_Depository 01 Entrance_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 2.88 MB (3022266 bytes)
+  - [06 Depository/TC_Depository 02 Mid Levels_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/06 Depository/TC_Depository 02 Mid Levels_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 2.93 MB (3067306 bytes)
+  - [06 Depository/TC_Depository 03 Archive_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/06 Depository/TC_Depository 03 Archive_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 3.35 MB (3511298 bytes)
+  - [06 Depository/TC_Depository_Free_34x66.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/06 Depository/TC_Depository_Free_34x66.jpg)
+    - **dimensions**: 4760 × 9240 px
+    - **filesize**: 8.89 MB (9320572 bytes)
+  - [07 Low City Streets/TC_Bharzul Low City 01 Lower Level_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/07 Low City Streets/TC_Bharzul Low City 01 Lower Level_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 4.67 MB (4898864 bytes)
+  - [07 Low City Streets/TC_Bharzul Low City 02 Upper Level_Grid_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/07 Low City Streets/TC_Bharzul Low City 02 Upper Level_Grid_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 4.96 MB (5197721 bytes)
+  - [07 Low City Streets/TC_Bharzul Low City 03 Rooftops_Grid_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/07 Low City Streets/TC_Bharzul Low City 03 Rooftops_Grid_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 5.03 MB (5271150 bytes)
+  - [07 Low City Streets/TC_Bharzul Low City_Free_34x66.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/07 Low City Streets/TC_Bharzul Low City_Free_34x66.jpg)
+    - **dimensions**: 2380 × 4620 px
+    - **filesize**: 4.90 MB (5142640 bytes)
+  - [08 Tales of Bharzul/TC_Tales of Bharzul 01 Market Place_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/08 Tales of Bharzul/TC_Tales of Bharzul 01 Market Place_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 3.10 MB (3255810 bytes)
+  - [08 Tales of Bharzul/TC_Tales of Bharzul 02 Lovers Bridge Padlocks_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/08 Tales of Bharzul/TC_Tales of Bharzul 02 Lovers Bridge Padlocks_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.40 MB (2517062 bytes)
+  - [08 Tales of Bharzul/TC_Tales of Bharzul 03 Outer Wall Lit_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/08 Tales of Bharzul/TC_Tales of Bharzul 03 Outer Wall Lit_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.88 MB (3024259 bytes)
+  - [09 Airship/TC_Bharzul Airship_Free_55x28.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/09 Airship/TC_Bharzul Airship_Free_55x28.jpg)
+    - **dimensions**: 7700 × 3920 px
+    - **filesize**: 4.90 MB (5141459 bytes)
+  - [10 Airship Dock/TC_Bharzul Airship Dock 01 Landing Pad_Free_66x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/10 Airship Dock/TC_Bharzul Airship Dock 01 Landing Pad_Free_66x34.jpg)
+    - **dimensions**: 9240 × 4760 px
+    - **filesize**: 7.64 MB (8012595 bytes)
+  - [10 Airship Dock/TC_Bharzul Airship Dock 02 Platform Airship_Free_66x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/10 Airship Dock/TC_Bharzul Airship Dock 02 Platform Airship_Free_66x34.jpg)
+    - **dimensions**: 9240 × 4760 px
+    - **filesize**: 7.92 MB (8301758 bytes)
+  - [10 Airship Dock/TC_Bharzul Airship Dock_Free_66x68.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/10 Airship Dock/TC_Bharzul Airship Dock_Free_66x68.jpg)
+    - **dimensions**: 9240 × 9520 px
+    - **filesize**: 13.43 MB (14080548 bytes)
+  - [11 Mines of Bharzul/TC_Mines of Bharzul 01 Entrance_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/11 Mines of Bharzul/TC_Mines of Bharzul 01 Entrance_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 8.15 MB (8548949 bytes)
+  - [12 Grand Lift/TC_Grand Lift 01 Lower Level_Free_34x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/12 Grand Lift/TC_Grand Lift 01 Lower Level_Free_34x44.jpg)
+    - **dimensions**: 4760 × 6160 px
+    - **filesize**: 4.31 MB (4519170 bytes)
+  - [12 Grand Lift/TC_Grand Lift 02 Upper Level_Free_34x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/12 Grand Lift/TC_Grand Lift 02 Upper Level_Free_34x44.jpg)
+    - **dimensions**: 4760 × 6160 px
+    - **filesize**: 4.37 MB (4578738 bytes)
+  - [12 Grand Lift/TC_Grand Lift 03 Ramparts_Free_34x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/12 Grand Lift/TC_Grand Lift 03 Ramparts_Free_34x44.jpg)
+    - **dimensions**: 4760 × 6160 px
+    - **filesize**: 4.98 MB (5220766 bytes)
+  - [12 Grand Lift/TC_Grand Lift_Free_102x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/12 Grand Lift/TC_Grand Lift_Free_102x44.jpg)
+    - **dimensions**: 7140 × 3080 px
+    - **filesize**: 4.64 MB (4864459 bytes)
+  - [13 Path to the Stone Palace/TC_Stone Palace Path 01 Staircase_Free_34x66.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/13 Path to the Stone Palace/TC_Stone Palace Path 01 Staircase_Free_34x66.jpg)
+    - **dimensions**: 4760 × 9240 px
+    - **filesize**: 6.04 MB (6329762 bytes)
+  - [13 Path to the Stone Palace/TC_Stone Palace Path 02 Ravine_Free_34x66.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/13 Path to the Stone Palace/TC_Stone Palace Path 02 Ravine_Free_34x66.jpg)
+    - **dimensions**: 4760 × 9240 px
+    - **filesize**: 9.56 MB (10027523 bytes)
+  - [13 Path to the Stone Palace/TC_Stone Palace Path 03 Rooftop_Free_34x66.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/13 Path to the Stone Palace/TC_Stone Palace Path 03 Rooftop_Free_34x66.jpg)
+    - **dimensions**: 4760 × 9240 px
+    - **filesize**: 9.58 MB (10049624 bytes)
+  - [13 Path to the Stone Palace/TC_Stone Palace Path_Free_68x66.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/13 Path to the Stone Palace/TC_Stone Palace Path_Free_68x66.jpg)
+    - **dimensions**: 4896 × 4752 px
+    - **filesize**: 5.21 MB (5464686 bytes)
+  - [14 Stone Palace Entrance Hall & Throne Room/TC_Stone Palace 01 Entrance Hall Lava_Grid_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/14 Stone Palace Entrance Hall & Throne Room/TC_Stone Palace 01 Entrance Hall Lava_Grid_34x22.jpg)
+    - **dimensions**: 4760 × 4620 px
+    - **filesize**: 4.54 MB (4756316 bytes)
+  - [14 Stone Palace Entrance Hall & Throne Room/TC_Stone Palace 02 Throne Room Lava_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/14 Stone Palace Entrance Hall & Throne Room/TC_Stone Palace 02 Throne Room Lava_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 5.48 MB (5745170 bytes)
+  - [15 Stone Palace Council Chambers/TC_Stone Palace 03 Council Chambers_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Bharzul Mountain City - Free/15 Stone Palace Council Chambers/TC_Stone Palace 03 Council Chambers_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 4.90 MB (5141041 bytes)
+- [Castles Forts & Keeps - Free](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/)
+  - [01 - Pirate Fort/TC_Pirate Fort 01 Courtyard_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/01 - Pirate Fort/TC_Pirate Fort 01 Courtyard_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 6.40 MB (6714308 bytes)
+  - [01 - Pirate Fort/TC_Pirate Fort 02 Ramparts_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/01 - Pirate Fort/TC_Pirate Fort 02 Ramparts_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 6.46 MB (6769161 bytes)
+  - [01 - Pirate Fort/TC_Pirate Fort Exterior Scene_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/01 - Pirate Fort/TC_Pirate Fort Exterior Scene_Free.jpg)
+    - **dimensions**: 1920 × 1200 px
+    - **filesize**: 1.97 MB (2070324 bytes)
+  - [01 - Pirate Fort/TC_Pirate Fort_Free_44x68.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/01 - Pirate Fort/TC_Pirate Fort_Free_44x68.jpg)
+    - **dimensions**: 6160 × 9520 px
+    - **filesize**: 12.60 MB (13212753 bytes)
+  - [02 - Ruined Gaol/TC_Ruined Gaol 01 Cells_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/02 - Ruined Gaol/TC_Ruined Gaol 01 Cells_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 3.27 MB (3433246 bytes)
+  - [02 - Ruined Gaol/TC_Ruined Gaol 02 Bailey_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/02 - Ruined Gaol/TC_Ruined Gaol 02 Bailey_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 5.96 MB (6245339 bytes)
+  - [02 - Ruined Gaol/TC_Ruined Gaol 03 Ramparts_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/02 - Ruined Gaol/TC_Ruined Gaol 03 Ramparts_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 5.95 MB (6235398 bytes)
+  - [02 - Ruined Gaol/TC_Ruined Gaol_Free_44x102.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/02 - Ruined Gaol/TC_Ruined Gaol_Free_44x102.jpg)
+    - **dimensions**: 6160 × 14280 px
+    - **filesize**: 15.01 MB (15738832 bytes)
+  - [03 - Relms Keep/TC_Relms Keep 01 Gateway_Free_77x51.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/03 - Relms Keep/TC_Relms Keep 01 Gateway_Free_77x51.jpg)
+    - **dimensions**: 10780 × 7140 px
+    - **filesize**: 9.42 MB (9880708 bytes)
+  - [03 - Relms Keep/TC_Relms Keep 02 Ramparts_Free_77x51.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/03 - Relms Keep/TC_Relms Keep 02 Ramparts_Free_77x51.jpg)
+    - **dimensions**: 10780 × 7140 px
+    - **filesize**: 8.66 MB (9084730 bytes)
+  - [03 - Relms Keep/TC_Relms Keep 03 Tower_Free_77x51.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/03 - Relms Keep/TC_Relms Keep 03 Tower_Free_77x51.jpg)
+    - **dimensions**: 10780 × 7140 px
+    - **filesize**: 10.56 MB (11068782 bytes)
+  - [03 - Relms Keep/TC_Relms Keep_Free_77x153.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/03 - Relms Keep/TC_Relms Keep_Free_77x153.jpg)
+    - **dimensions**: 5390 × 10710 px
+    - **filesize**: 11.17 MB (11709429 bytes)
+  - [04 - Warcamp/TC_Warcamp 01 Interior_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/04 - Warcamp/TC_Warcamp 01 Interior_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 6.47 MB (6779082 bytes)
+  - [04 - Warcamp/TC_Warcamp 02 Tent Canopy_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/04 - Warcamp/TC_Warcamp 02 Tent Canopy_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 6.07 MB (6369043 bytes)
+  - [04 - Warcamp/TC_Warcamp_Free_44x68.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/04 - Warcamp/TC_Warcamp_Free_44x68.jpg)
+    - **dimensions**: 6160 × 9520 px
+    - **filesize**: 12.37 MB (12972404 bytes)
+  - [05 - Viking Fort/TC_Viking Fort 01 Ground Floor_Free_44x51.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/05 - Viking Fort/TC_Viking Fort 01 Ground Floor_Free_44x51.jpg)
+    - **dimensions**: 6160 × 7140 px
+    - **filesize**: 8.60 MB (9017444 bytes)
+  - [05 - Viking Fort/TC_Viking Fort 02 Roof_Free_44x51.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/05 - Viking Fort/TC_Viking Fort 02 Roof_Free_44x51.jpg)
+    - **dimensions**: 6160 × 7140 px
+    - **filesize**: 9.03 MB (9467425 bytes)
+  - [06 - Swamp Fort/TC_Swamp Fort 01 Courtyard_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/06 - Swamp Fort/TC_Swamp Fort 01 Courtyard_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 6.33 MB (6636110 bytes)
+  - [06 - Swamp Fort/TC_Swamp Fort 02 Ramparts_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/06 - Swamp Fort/TC_Swamp Fort 02 Ramparts_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 6.37 MB (6684548 bytes)
+  - [06 - Swamp Fort/TC_Swamp Fort_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/06 - Swamp Fort/TC_Swamp Fort_Free.jpg)
+    - **dimensions**: 1920 × 2625 px
+    - **filesize**: 2.32 MB (2430901 bytes)
+  - [06 - Swamp Fort/TC_Swamp Fort_Free_44x68.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/06 - Swamp Fort/TC_Swamp Fort_Free_44x68.jpg)
+    - **dimensions**: 6160 × 9520 px
+    - **filesize**: 12.39 MB (12990873 bytes)
+  - [06 - Swamp Fort/TC_Swamp Fort_Free_Exterior Scene.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/06 - Swamp Fort/TC_Swamp Fort_Free_Exterior Scene.jpg)
+    - **dimensions**: 1920 × 1140 px
+    - **filesize**: 1.84 MB (1927107 bytes)
+  - [07 - Haunted Keep/TC_Haunted Keep 01 Dungeon_Free_34x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/07 - Haunted Keep/TC_Haunted Keep 01 Dungeon_Free_34x44.jpg)
+    - **dimensions**: 4760 × 6160 px
+    - **filesize**: 4.03 MB (4228774 bytes)
+  - [07 - Haunted Keep/TC_Haunted Keep 02 Courtyard_Free_34x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/07 - Haunted Keep/TC_Haunted Keep 02 Courtyard_Free_34x44.jpg)
+    - **dimensions**: 4760 × 6160 px
+    - **filesize**: 5.77 MB (6055044 bytes)
+  - [07 - Haunted Keep/TC_Haunted Keep 03 Quarters_Free_34x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/07 - Haunted Keep/TC_Haunted Keep 03 Quarters_Free_34x44.jpg)
+    - **dimensions**: 4760 × 6160 px
+    - **filesize**: 5.48 MB (5747774 bytes)
+  - [07 - Haunted Keep/TC_Haunted Keep 04 Rooftop_Free_34x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/07 - Haunted Keep/TC_Haunted Keep 04 Rooftop_Free_34x44.jpg)
+    - **dimensions**: 4760 × 6160 px
+    - **filesize**: 5.56 MB (5829073 bytes)
+  - [07 - Haunted Keep/TC_Haunted Keep_Free_34x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/07 - Haunted Keep/TC_Haunted Keep_Free_34x44.jpg)
+    - **dimensions**: 14280 × 6160 px
+    - **filesize**: 15.09 MB (15824015 bytes)
+  - [08 - Restored Keep/TC_Restored Keep 01 Dungeon_Free_34x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/08 - Restored Keep/TC_Restored Keep 01 Dungeon_Free_34x44.jpg)
+    - **dimensions**: 4760 × 6160 px
+    - **filesize**: 3.51 MB (3681928 bytes)
+  - [08 - Restored Keep/TC_Restored Keep 02 Courtyard_Free_34x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/08 - Restored Keep/TC_Restored Keep 02 Courtyard_Free_34x44.jpg)
+    - **dimensions**: 4760 × 6160 px
+    - **filesize**: 5.37 MB (5632769 bytes)
+  - [08 - Restored Keep/TC_Restored Keep 03 Quarters_Free_34x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/08 - Restored Keep/TC_Restored Keep 03 Quarters_Free_34x44.jpg)
+    - **dimensions**: 4760 × 6160 px
+    - **filesize**: 5.34 MB (5599888 bytes)
+  - [08 - Restored Keep/TC_Restored Keep 04 Rooftop_Free_34x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/08 - Restored Keep/TC_Restored Keep 04 Rooftop_Free_34x44.jpg)
+    - **dimensions**: 4760 × 6160 px
+    - **filesize**: 5.24 MB (5499727 bytes)
+  - [08 - Restored Keep/TC_Restored Keep_Free_34x102.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/08 - Restored Keep/TC_Restored Keep_Free_34x102.jpg)
+    - **dimensions**: 14280 × 6160 px
+    - **filesize**: 12.30 MB (12900492 bytes)
+  - [09 Gothic Tower/TC_Gothic Tower 01 Entrance_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/09 Gothic Tower/TC_Gothic Tower 01 Entrance_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 4.08 MB (4280819 bytes)
+  - [09 Gothic Tower/TC_Gothic Tower 02 Great Hall_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/09 Gothic Tower/TC_Gothic Tower 02 Great Hall_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 3.89 MB (4074047 bytes)
+  - [09 Gothic Tower/TC_Gothic Tower 03 Library_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/09 Gothic Tower/TC_Gothic Tower 03 Library_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 3.96 MB (4149838 bytes)
+  - [09 Gothic Tower/TC_Gothic Tower 04 Private Quarters_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/09 Gothic Tower/TC_Gothic Tower 04 Private Quarters_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 3.75 MB (3930922 bytes)
+  - [09 Gothic Tower/TC_Gothic Tower 05 Roof_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/09 Gothic Tower/TC_Gothic Tower 05 Roof_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 3.54 MB (3712776 bytes)
+  - [09 Gothic Tower/TC_Gothic Tower_Free_34x110.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/09 Gothic Tower/TC_Gothic Tower_Free_34x110.jpg)
+    - **dimensions**: 4760 × 15400 px
+    - **filesize**: 10.39 MB (10896216 bytes)
+  - [10 Santas Workshop/TC_Santas Workshop 01 Workshop_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/10 Santas Workshop/TC_Santas Workshop 01 Workshop_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 6.27 MB (6579349 bytes)
+  - [10 Santas Workshop/TC_Santas Workshop 02 Battlements_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/10 Santas Workshop/TC_Santas Workshop 02 Battlements_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 5.74 MB (6014529 bytes)
+  - [10 Santas Workshop/TC_Santas Workshop 03 Roof_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/10 Santas Workshop/TC_Santas Workshop 03 Roof_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 5.49 MB (5756221 bytes)
+  - [10 Santas Workshop/TC_Santas Workshop_Free_44x68.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Castles Forts & Keeps - Free/10 Santas Workshop/TC_Santas Workshop_Free_44x68.jpg)
+    - **dimensions**: 6160 × 9520 px
+    - **filesize**: 11.80 MB (12369065 bytes)
+- [Distant Shores - Free](/Users/grimes/Documents/dnd/maps/tom-cartos/Distant Shores - Free/)
+  - [01 Ziggurat of Cihua/TC_Ziggurat of Cihua 01 Roof_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Distant Shores - Free/01 Ziggurat of Cihua/TC_Ziggurat of Cihua 01 Roof_Free.jpg)
+    - **dimensions**: 1584 × 2448 px
+    - **filesize**: 2.43 MB (2552169 bytes)
+  - [01 Ziggurat of Cihua/TC_Ziggurat of Cihua 03 The Gauntlet_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Distant Shores - Free/01 Ziggurat of Cihua/TC_Ziggurat of Cihua 03 The Gauntlet_Free.jpg)
+    - **dimensions**: 1584 × 2448 px
+    - **filesize**: 1.14 MB (1196269 bytes)
+  - [01 Ziggurat of Cihua/TC_Ziggurat of Cihua 04 Serpent Gods Lair_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Distant Shores - Free/01 Ziggurat of Cihua/TC_Ziggurat of Cihua 04 Serpent Gods Lair_Free.jpg)
+    - **dimensions**: 1584 × 2448 px
+    - **filesize**: 0.86 MB (903801 bytes)
+  - [01 Ziggurat of Cihua/TC_Ziggurat of Cihua Characters_Exterior Scene Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Distant Shores - Free/01 Ziggurat of Cihua/TC_Ziggurat of Cihua Characters_Exterior Scene Free.jpg)
+    - **dimensions**: 1920 × 954 px
+    - **filesize**: 1.54 MB (1612783 bytes)
+  - [01 Ziggurat of Cihua/TC_Ziggurat of Cihua_Free (1).jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Distant Shores - Free/01 Ziggurat of Cihua/TC_Ziggurat of Cihua_Free (1).jpg)
+    - **dimensions**: 3080 × 6290 px
+    - **filesize**: 6.00 MB (6286710 bytes)
+  - [01 Ziggurat of Cihua/TC_Ziggurat of Cihua_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Distant Shores - Free/01 Ziggurat of Cihua/TC_Ziggurat of Cihua_Free.jpg)
+    - **dimensions**: 4752 × 2448 px
+    - **filesize**: 4.42 MB (4637448 bytes)
+  - [02 Cihua_tal Jungle Village/TC_Jungle Village 01 Ground Level_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Distant Shores - Free/02 Cihua_tal Jungle Village/TC_Jungle Village 01 Ground Level_Free.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 3.56 MB (3737781 bytes)
+  - [02 Cihua_tal Jungle Village/TC_Jungle Village 03 Tower_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Distant Shores - Free/02 Cihua_tal Jungle Village/TC_Jungle Village 03 Tower_Free.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 3.51 MB (3680788 bytes)
+  - [02 Cihua_tal Jungle Village/TC_Jungle Village_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Distant Shores - Free/02 Cihua_tal Jungle Village/TC_Jungle Village_Free.jpg)
+    - **dimensions**: 3168 × 4896 px
+    - **filesize**: 9.84 MB (10321494 bytes)
+  - [03 Djinguré Mud Fort/TC_Djingure Mud Fort Characters_Exterior Scene_FREE.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Distant Shores - Free/03 Djinguré Mud Fort/TC_Djingure Mud Fort Characters_Exterior Scene_FREE.jpg)
+    - **dimensions**: 1920 × 1200 px
+    - **filesize**: 1.29 MB (1349877 bytes)
+  - [03 Djinguré Mud Fort/TC_Djinguré Mud Fort 01 Ground Level_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Distant Shores - Free/03 Djinguré Mud Fort/TC_Djinguré Mud Fort 01 Ground Level_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.57 MB (1648116 bytes)
+  - [03 Djinguré Mud Fort/TC_Djinguré Mud Fort 02 Upper Level_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Distant Shores - Free/03 Djinguré Mud Fort/TC_Djinguré Mud Fort 02 Upper Level_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.53 MB (1607795 bytes)
+  - [03 Djinguré Mud Fort/TC_Djinguré Mud Fort 03 Roof_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Distant Shores - Free/03 Djinguré Mud Fort/TC_Djinguré Mud Fort 03 Roof_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.54 MB (1614112 bytes)
+  - [03 Djinguré Mud Fort/TC_Djinguré Mud Fort_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Distant Shores - Free/03 Djinguré Mud Fort/TC_Djinguré Mud Fort_Free.jpg)
+    - **dimensions**: 2448 × 4752 px
+    - **filesize**: 4.60 MB (4819131 bytes)
+  - [04 Todos Santos/TC_Todos Santos Fantasy 01 Ground Floor_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Distant Shores - Free/04 Todos Santos/TC_Todos Santos Fantasy 01 Ground Floor_Free.jpg)
+    - **dimensions**: 4320 × 3600 px
+    - **filesize**: 3.89 MB (4078391 bytes)
+  - [04 Todos Santos/TC_Todos Santos Fantasy 02 First Floor_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Distant Shores - Free/04 Todos Santos/TC_Todos Santos Fantasy 02 First Floor_Free.jpg)
+    - **dimensions**: 4320 × 3600 px
+    - **filesize**: 3.70 MB (3884585 bytes)
+  - [04 Todos Santos/TC_Todos Santos Fantasy 03 Master Suite_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Distant Shores - Free/04 Todos Santos/TC_Todos Santos Fantasy 03 Master Suite_Free.jpg)
+    - **dimensions**: 4320 × 3600 px
+    - **filesize**: 3.58 MB (3755022 bytes)
+  - [04 Todos Santos/TC_Todos Santos Fantasy 04 Roof_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Distant Shores - Free/04 Todos Santos/TC_Todos Santos Fantasy 04 Roof_Free.jpg)
+    - **dimensions**: 4320 × 3600 px
+    - **filesize**: 3.46 MB (3624449 bytes)
+  - [04 Todos Santos/TC_Todos Santos Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Distant Shores - Free/04 Todos Santos/TC_Todos Santos Free.jpg)
+    - **dimensions**: 4320 × 10800 px
+    - **filesize**: 11.00 MB (11534770 bytes)
+  - [05 Xandrias Sanctum/TC_Xandrias Sanctum Summer 01 Grove_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Distant Shores - Free/05 Xandrias Sanctum/TC_Xandrias Sanctum Summer 01 Grove_Free_44x34.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 4.00 MB (4192473 bytes)
+  - [05 Xandrias Sanctum/TC_Xandrias Sanctum Summer 02 Observatory_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Distant Shores - Free/05 Xandrias Sanctum/TC_Xandrias Sanctum Summer 02 Observatory_Free_44x34.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 3.70 MB (3876462 bytes)
+  - [05 Xandrias Sanctum/TC_Xandrias Sanctum Summer_Free_44x68.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Distant Shores - Free/05 Xandrias Sanctum/TC_Xandrias Sanctum Summer_Free_44x68.jpg)
+    - **dimensions**: 3168 × 4896 px
+    - **filesize**: 6.29 MB (6597171 bytes)
+  - [06 Tuath Tennen Fey Court/TC_Tuath Tennen Summer Night Rain_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Distant Shores - Free/06 Tuath Tennen Fey Court/TC_Tuath Tennen Summer Night Rain_Free.jpg)
+    - **dimensions**: 1584 × 2448 px
+    - **filesize**: 1.43 MB (1497385 bytes)
+  - [06 Tuath Tennen Fey Court/TC_Tuath Tennen Summer Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Distant Shores - Free/06 Tuath Tennen Fey Court/TC_Tuath Tennen Summer Night_Free.jpg)
+    - **dimensions**: 1584 × 2448 px
+    - **filesize**: 1.37 MB (1432828 bytes)
+  - [06 Tuath Tennen Fey Court/TC_Tuath Tennen Summer Rain_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Distant Shores - Free/06 Tuath Tennen Fey Court/TC_Tuath Tennen Summer Rain_Free.jpg)
+    - **dimensions**: 1584 × 2448 px
+    - **filesize**: 1.67 MB (1747600 bytes)
+  - [06 Tuath Tennen Fey Court/TC_Tuath Tennen Summer_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Distant Shores - Free/06 Tuath Tennen Fey Court/TC_Tuath Tennen Summer_Free.jpg)
+    - **dimensions**: 1584 × 2448 px
+    - **filesize**: 1.72 MB (1798714 bytes)
+- [Dorran City Complete - Free](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/)
+  - [00 Dorran City Map/TC_City of Dorran_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/00 Dorran City Map/TC_City of Dorran_Free.jpg)
+    - **dimensions**: 1900 × 2200 px
+    - **filesize**: 3.60 MB (3771231 bytes)
+  - [01 Archivists Sanctum Library/TC_Archivists Sanctum _Interior Scene_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/01 Archivists Sanctum Library/TC_Archivists Sanctum _Interior Scene_Free.jpg)
+    - **dimensions**: 1920 × 1080 px
+    - **filesize**: 1.62 MB (1698198 bytes)
+  - [01 Archivists Sanctum Library/TC_The Archivists Sanctum 01 Ground Floor_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/01 Archivists Sanctum Library/TC_The Archivists Sanctum 01 Ground Floor_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.91 MB (2001009 bytes)
+  - [01 Archivists Sanctum Library/TC_The Archivists Sanctum 02 Upper Floor_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/01 Archivists Sanctum Library/TC_The Archivists Sanctum 02 Upper Floor_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.83 MB (1916405 bytes)
+  - [01 Archivists Sanctum Library/TC_The Archivists Sanctum 04 Rooftop_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/01 Archivists Sanctum Library/TC_The Archivists Sanctum 04 Rooftop_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.59 MB (1672352 bytes)
+  - [02 Temple of Worship/TC_Large Greek Temple 01 Catacombs_Grid.pdf](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/02 Temple of Worship/TC_Large Greek Temple 01 Catacombs_Grid.pdf)
+    - **filesize**: 1.60 MB (1679280 bytes)
+  - [02 Temple of Worship/TC_Large Greek Temple 01 Catacombs_No Grid.pdf](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/02 Temple of Worship/TC_Large Greek Temple 01 Catacombs_No Grid.pdf)
+    - **filesize**: 1.46 MB (1534831 bytes)
+  - [02 Temple of Worship/TC_Large Greek Temple 02 Temple_Grid.pdf](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/02 Temple of Worship/TC_Large Greek Temple 02 Temple_Grid.pdf)
+    - **filesize**: 6.60 MB (6925248 bytes)
+  - [02 Temple of Worship/TC_Large Greek Temple 02 Temple_No Grid.pdf](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/02 Temple of Worship/TC_Large Greek Temple 02 Temple_No Grid.pdf)
+    - **filesize**: 6.25 MB (6552395 bytes)
+  - [02 Temple of Worship/TC_Large Greek Temple 03 Roof_Grid.pdf](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/02 Temple of Worship/TC_Large Greek Temple 03 Roof_Grid.pdf)
+    - **filesize**: 5.17 MB (5419421 bytes)
+  - [02 Temple of Worship/TC_Large Greek Temple 03 Roof_No Grid.pdf](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/02 Temple of Worship/TC_Large Greek Temple 03 Roof_No Grid.pdf)
+    - **filesize**: 4.68 MB (4903736 bytes)
+  - [03 Museum of Art & War/TC_Knight at the Museum 02 Ground Floor_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/03 Museum of Art & War/TC_Knight at the Museum 02 Ground Floor_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.00 MB (1050550 bytes)
+  - [03 Museum of Art & War/TC_Knight at the Museum 03 Upper Floor_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/03 Museum of Art & War/TC_Knight at the Museum 03 Upper Floor_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 0.98 MB (1027002 bytes)
+  - [03 Museum of Art & War/TC_Knight at the Museum 04 Rooftop_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/03 Museum of Art & War/TC_Knight at the Museum 04 Rooftop_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.02 MB (1072424 bytes)
+  - [04 The Baleine Casino/TC_Baleine Casino Interior Scene_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/04 The Baleine Casino/TC_Baleine Casino Interior Scene_Free.jpg)
+    - **dimensions**: 1960 × 1217 px
+    - **filesize**: 1.38 MB (1445726 bytes)
+  - [04 The Baleine Casino/TC_Casino 01 Ground Floor_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/04 The Baleine Casino/TC_Casino 01 Ground Floor_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 2.19 MB (2295664 bytes)
+  - [04 The Baleine Casino/TC_Casino 02 Upper Floor_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/04 The Baleine Casino/TC_Casino 02 Upper Floor_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 2.27 MB (2378065 bytes)
+  - [04 The Baleine Casino/TC_Casino 03 Roof_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/04 The Baleine Casino/TC_Casino 03 Roof_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 2.09 MB (2191629 bytes)
+  - [04 The Baleine Casino/TC_Casino_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/04 The Baleine Casino/TC_Casino_Free.jpg)
+    - **dimensions**: 2448 × 4752 px
+    - **filesize**: 5.17 MB (5421965 bytes)
+  - [05 Carnelian Hotel/TC_Carnelian Hotel 01 Ground Floor_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/05 Carnelian Hotel/TC_Carnelian Hotel 01 Ground Floor_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.99 MB (2086835 bytes)
+  - [05 Carnelian Hotel/TC_Carnelian Hotel 02 First Floor_Free.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/05 Carnelian Hotel/TC_Carnelian Hotel 02 First Floor_Free.png)
+    - **dimensions**: 1584 × 1224 px
+    - **pixel density**: 72 dpi
+    - **filesize**: 3.10 MB (3245398 bytes)
+  - [05 Carnelian Hotel/TC_Carnelian Hotel 03 Second Floor_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/05 Carnelian Hotel/TC_Carnelian Hotel 03 Second Floor_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.98 MB (2076457 bytes)
+  - [05 Carnelian Hotel/TC_Carnelian Hotel_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/05 Carnelian Hotel/TC_Carnelian Hotel_Free.jpg)
+    - **dimensions**: 1584 × 3672 px
+    - **filesize**: 5.83 MB (6115707 bytes)
+  - [06 Chimaera Grand Theatre/TC_Chimaera Grand 02 Ground Floor Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/06 Chimaera Grand Theatre/TC_Chimaera Grand 02 Ground Floor Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.51 MB (1581018 bytes)
+  - [06 Chimaera Grand Theatre/TC_Chimaera Grand 03 First Floor Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/06 Chimaera Grand Theatre/TC_Chimaera Grand 03 First Floor Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.56 MB (1637945 bytes)
+  - [08 Bifrond Bazaar/TC_The Bazaar 02 Ground Floor_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/08 Bifrond Bazaar/TC_The Bazaar 02 Ground Floor_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 3.59 MB (3767408 bytes)
+  - [08 Bifrond Bazaar/TC_The Bazaar 03 Rooftop_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/08 Bifrond Bazaar/TC_The Bazaar 03 Rooftop_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 4.11 MB (4305417 bytes)
+  - [09 Judicers Hall/TC_Judicers Hall 02 Prison_Hidden Secrets_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/09 Judicers Hall/TC_Judicers Hall 02 Prison_Hidden Secrets_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.78 MB (815228 bytes)
+  - [09 Judicers Hall/TC_Judicers Hall 03 Town Hall_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/09 Judicers Hall/TC_Judicers Hall 03 Town Hall_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.11 MB (1166667 bytes)
+  - [09 Judicers Hall/TC_Judicers Hall 04 Roof_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/09 Judicers Hall/TC_Judicers Hall 04 Roof_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.37 MB (1440954 bytes)
+  - [10 Pennerton Exchequer Bank/TC_Pennerton Exchequer 01 Vaults_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/10 Pennerton Exchequer Bank/TC_Pennerton Exchequer 01 Vaults_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.78 MB (823076 bytes)
+  - [10 Pennerton Exchequer Bank/TC_Pennerton Exchequer 02 Minting Room_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/10 Pennerton Exchequer Bank/TC_Pennerton Exchequer 02 Minting Room_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.86 MB (897228 bytes)
+  - [10 Pennerton Exchequer Bank/TC_Pennerton Exchequer 03 Ground Floor_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/10 Pennerton Exchequer Bank/TC_Pennerton Exchequer 03 Ground Floor_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.60 MB (1682596 bytes)
+  - [10 Pennerton Exchequer Bank/TC_Pennerton Exchequer 04 Roof_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/10 Pennerton Exchequer Bank/TC_Pennerton Exchequer 04 Roof_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.70 MB (1786040 bytes)
+  - [11 Hall of Heroes/TC_Hall of Heroes 02 Tholos Entrance_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/11 Hall of Heroes/TC_Hall of Heroes 02 Tholos Entrance_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.59 MB (1662559 bytes)
+  - [11 Hall of Heroes/TC_Hall of Heroes 03 Tholos Gallery_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/11 Hall of Heroes/TC_Hall of Heroes 03 Tholos Gallery_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.56 MB (1631538 bytes)
+  - [11 Hall of Heroes/TC_Hall of Heroes 04 Tholos Roof_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/11 Hall of Heroes/TC_Hall of Heroes 04 Tholos Roof_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.60 MB (1675118 bytes)
+  - [11 Hall of Heroes/TC_Hall of Heroes_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/11 Hall of Heroes/TC_Hall of Heroes_Free.jpg)
+    - **dimensions**: 2448 × 4752 px
+    - **filesize**: 4.68 MB (4911399 bytes)
+  - [12 Grand Western Station/TC_LR Car 01 Engine_14x5.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/12 Grand Western Station/TC_LR Car 01 Engine_14x5.png)
+    - **dimensions**: 1960 × 700 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 1.59 MB (1667986 bytes)
+  - [12 Grand Western Station/TC_LR Car 02 Crew Quarters_14x5.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/12 Grand Western Station/TC_LR Car 02 Crew Quarters_14x5.png)
+    - **dimensions**: 1960 × 700 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 1.62 MB (1697784 bytes)
+  - [12 Grand Western Station/TC_LR Car 04 Premium_14x5.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/12 Grand Western Station/TC_LR Car 04 Premium_14x5.png)
+    - **dimensions**: 1960 × 700 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 1.46 MB (1531670 bytes)
+  - [12 Grand Western Station/TC_LR Car 06 Dining_14x5.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/12 Grand Western Station/TC_LR Car 06 Dining_14x5.png)
+    - **dimensions**: 1960 × 700 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 1.46 MB (1528277 bytes)
+  - [12 Grand Western Station/TC_LR Car 12 First Class_14x5.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/12 Grand Western Station/TC_LR Car 12 First Class_14x5.png)
+    - **dimensions**: 1960 × 700 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 1.53 MB (1599587 bytes)
+  - [12 Grand Western Station/TC_LR Car 14 Steerage_14x5.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/12 Grand Western Station/TC_LR Car 14 Steerage_14x5.png)
+    - **dimensions**: 1960 × 700 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 1.46 MB (1529710 bytes)
+  - [12 Grand Western Station/TC_LR Car 18 Sleeper Basic_14x5.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/12 Grand Western Station/TC_LR Car 18 Sleeper Basic_14x5.png)
+    - **dimensions**: 1960 × 700 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 1.40 MB (1465517 bytes)
+  - [12 Grand Western Station/TC_LR Car 27 Cargo Crates_14x5.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/12 Grand Western Station/TC_LR Car 27 Cargo Crates_14x5.png)
+    - **dimensions**: 1960 × 700 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 1.50 MB (1575984 bytes)
+  - [12 Grand Western Station/TC_Lightning Rail Train_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/12 Grand Western Station/TC_Lightning Rail Train_Free.jpg)
+    - **dimensions**: 2520 × 8424 px
+    - **filesize**: 4.83 MB (5066872 bytes)
+  - [12 Grand Western Station/TC_Lightning Rail Train_Free.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/12 Grand Western Station/TC_Lightning Rail Train_Free.png)
+    - **dimensions**: 2520 × 8424 px
+    - **pixel density**: 72 dpi
+    - **filesize**: 25.57 MB (26808241 bytes)
+  - [12 Grand Western Station/TC_Train Station 01 Concourse_Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/12 Grand Western Station/TC_Train Station 01 Concourse_Grid.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 3.30 MB (3457170 bytes)
+  - [12 Grand Western Station/TC_Train Station 02 Bridge_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/12 Grand Western Station/TC_Train Station 02 Bridge_Free.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 3.26 MB (3420797 bytes)
+  - [12 Grand Western Station/TC_Train Station 03 Roof_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/12 Grand Western Station/TC_Train Station 03 Roof_Free.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 2.48 MB (2601543 bytes)
+  - [12 Grand Western Station/TC_Train Station_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/12 Grand Western Station/TC_Train Station_Free.jpg)
+    - **dimensions**: 3168 × 7344 px
+    - **filesize**: 8.98 MB (9417243 bytes)
+  - [13 Colosseum/TC_Colosseum 01 Ground Level_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/13 Colosseum/TC_Colosseum 01 Ground Level_Free.jpg)
+    - **dimensions**: 2160 × 1728 px
+    - **filesize**: 3.44 MB (3611628 bytes)
+  - [13 Colosseum/TC_Colosseum 02 Seats_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/13 Colosseum/TC_Colosseum 02 Seats_Free.jpg)
+    - **dimensions**: 2160 × 1728 px
+    - **filesize**: 3.36 MB (3521579 bytes)
+  - [13 Colosseum/TC_Colosseum_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/13 Colosseum/TC_Colosseum_Free.jpg)
+    - **dimensions**: 2160 × 3456 px
+    - **filesize**: 6.79 MB (7120119 bytes)
+  - [14 Mages College/TC_Mages College 01 Assembly Hall_Free_34x24.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/14 Mages College/TC_Mages College 01 Assembly Hall_Free_34x24.jpg)
+    - **dimensions**: 2448 × 1728 px
+    - **filesize**: 1.74 MB (1819436 bytes)
+  - [14 Mages College/TC_Mages College 02 Library_Free_34x24.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/14 Mages College/TC_Mages College 02 Library_Free_34x24.jpg)
+    - **dimensions**: 2448 × 1728 px
+    - **filesize**: 1.70 MB (1778643 bytes)
+  - [14 Mages College/TC_Mages College 03 Arena_Free_34x24.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/14 Mages College/TC_Mages College 03 Arena_Free_34x24.jpg)
+    - **dimensions**: 2448 × 1728 px
+    - **filesize**: 1.64 MB (1724827 bytes)
+  - [14 Mages College/TC_Mages College 04 Roof_Free_34x24.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/14 Mages College/TC_Mages College 04 Roof_Free_34x24.jpg)
+    - **dimensions**: 2448 × 1728 px
+    - **filesize**: 1.53 MB (1602758 bytes)
+  - [14 Mages College/TC_Mages College_Free_34x72.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/14 Mages College/TC_Mages College_Free_34x72.jpg)
+    - **dimensions**: 2448 × 5184 px
+    - **filesize**: 4.21 MB (4410581 bytes)
+  - [15 Anglers Wharf/TC_Anglers Wharf 01 Dock_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/15 Anglers Wharf/TC_Anglers Wharf 01 Dock_Free.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 3.97 MB (4162967 bytes)
+  - [15 Anglers Wharf/TC_Anglers Wharf Combo_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/15 Anglers Wharf/TC_Anglers Wharf Combo_Free.jpg)
+    - **dimensions**: 2605 × 3093 px
+    - **filesize**: 4.41 MB (4623308 bytes)
+  - [15 Anglers Wharf/TC_Anglers Wharf Exterior Scene_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/15 Anglers Wharf/TC_Anglers Wharf Exterior Scene_Free.jpg)
+    - **dimensions**: 2605 × 1080 px
+    - **filesize**: 1.19 MB (1244855 bytes)
+  - [16 Shilby Warehouse/TC_Warehouse 01 Basement_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/16 Shilby Warehouse/TC_Warehouse 01 Basement_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.95 MB (993193 bytes)
+  - [16 Shilby Warehouse/TC_Warehouse 02 Ground Floor Dock_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/16 Shilby Warehouse/TC_Warehouse 02 Ground Floor Dock_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.75 MB (1832507 bytes)
+  - [16 Shilby Warehouse/TC_Warehouse 03 Catwalk Dock_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/16 Shilby Warehouse/TC_Warehouse 03 Catwalk Dock_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.64 MB (1718257 bytes)
+  - [16 Shilby Warehouse/TC_Warehouse 04 Roof Dock_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/16 Shilby Warehouse/TC_Warehouse 04 Roof Dock_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.67 MB (1746287 bytes)
+  - [16 Shilby Warehouse/TC_Warehouse_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/16 Shilby Warehouse/TC_Warehouse_Free.jpg)
+    - **dimensions**: 1584 × 3672 px
+    - **filesize**: 4.28 MB (4491373 bytes)
+  - [17 The Mannered Bear Inn/TC_Mannered Bear Tavern_FREE_Interior Scene.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/17 The Mannered Bear Inn/TC_Mannered Bear Tavern_FREE_Interior Scene.jpg)
+    - **dimensions**: 1780 × 1080 px
+    - **filesize**: 1.42 MB (1483897 bytes)
+  - [17 The Mannered Bear Inn/TC_The Mannered Bear 01 Cellar_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/17 The Mannered Bear Inn/TC_The Mannered Bear 01 Cellar_Free.jpg)
+    - **dimensions**: 2660 × 2100 px
+    - **filesize**: 1.36 MB (1429970 bytes)
+  - [17 The Mannered Bear Inn/TC_The Mannered Bear 02 Tavern Grass_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/17 The Mannered Bear Inn/TC_The Mannered Bear 02 Tavern Grass_Free.jpg)
+    - **dimensions**: 2660 × 2100 px
+    - **filesize**: 2.52 MB (2640388 bytes)
+  - [17 The Mannered Bear Inn/TC_The Mannered Bear 03 Mezzanine Grass_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/17 The Mannered Bear Inn/TC_The Mannered Bear 03 Mezzanine Grass_Free.jpg)
+    - **dimensions**: 2660 × 2100 px
+    - **filesize**: 2.37 MB (2488413 bytes)
+  - [17 The Mannered Bear Inn/TC_The Mannered Bear 04 Roof Grass_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/17 The Mannered Bear Inn/TC_The Mannered Bear 04 Roof Grass_Free.jpg)
+    - **dimensions**: 2660 × 2100 px
+    - **filesize**: 3.53 MB (3702891 bytes)
+  - [17 The Mannered Bear Inn/TC_The Mannered Bear_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/17 The Mannered Bear Inn/TC_The Mannered Bear_Free.jpg)
+    - **dimensions**: 2660 × 6300 px
+    - **filesize**: 6.27 MB (6571534 bytes)
+  - [18 Palace of The Emperor/TC_Palace 01 Throne Room_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/18 Palace of The Emperor/TC_Palace 01 Throne Room_Free_44x34.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 3.27 MB (3423920 bytes)
+  - [18 Palace of The Emperor/TC_Palace 02 Gallery_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/18 Palace of The Emperor/TC_Palace 02 Gallery_Free_44x34.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 3.25 MB (3412862 bytes)
+  - [18 Palace of The Emperor/TC_Palace 03 Roof_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/18 Palace of The Emperor/TC_Palace 03 Roof_Free_44x34.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 2.93 MB (3067241 bytes)
+  - [18 Palace of The Emperor/TC_Palace Throne Room Interior Scene_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/18 Palace of The Emperor/TC_Palace Throne Room Interior Scene_Free.jpg)
+    - **dimensions**: 1920 × 1080 px
+    - **filesize**: 1.74 MB (1820592 bytes)
+  - [18 Palace of The Emperor/TC_Palace_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/18 Palace of The Emperor/TC_Palace_Free.jpg)
+    - **dimensions**: 3168 × 4896 px
+    - **filesize**: 5.44 MB (5709197 bytes)
+  - [19 Regents Villa/TC_Greek Villa 01 Interior_Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/19 Regents Villa/TC_Greek Villa 01 Interior_Grid.jpg)
+    - **dimensions**: 2380 × 3080 px
+    - **filesize**: 2.46 MB (2583577 bytes)
+  - [19 Regents Villa/TC_Greek Villa 01 Interior_No Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/19 Regents Villa/TC_Greek Villa 01 Interior_No Grid.jpg)
+    - **dimensions**: 2380 × 3080 px
+    - **filesize**: 2.40 MB (2515313 bytes)
+  - [19 Regents Villa/TC_Greek Villa 02 Roof_Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/19 Regents Villa/TC_Greek Villa 02 Roof_Grid.jpg)
+    - **dimensions**: 2380 × 3080 px
+    - **filesize**: 2.17 MB (2273278 bytes)
+  - [19 Regents Villa/TC_Greek Villa 02 Roof_No Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/19 Regents Villa/TC_Greek Villa 02 Roof_No Grid.jpg)
+    - **dimensions**: 2380 × 3080 px
+    - **filesize**: 2.03 MB (2129506 bytes)
+  - [20 Essenheim Manor/TC_Essenheim Manor 02 Ground Floor_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/20 Essenheim Manor/TC_Essenheim Manor 02 Ground Floor_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.64 MB (1723152 bytes)
+  - [20 Essenheim Manor/TC_Essenheim Manor 03 First Floor_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/20 Essenheim Manor/TC_Essenheim Manor 03 First Floor_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.56 MB (1635822 bytes)
+  - [20 Essenheim Manor/TC_Essenheim Manor 04 Roof_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/20 Essenheim Manor/TC_Essenheim Manor 04 Roof_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.57 MB (1649039 bytes)
+  - [20 Essenheim Manor/TC_Essenheim Manor Ruins 02 Ground Floor_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/20 Essenheim Manor/TC_Essenheim Manor Ruins 02 Ground Floor_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 0.94 MB (983227 bytes)
+  - [20 Essenheim Manor/TC_Essenheim Manor Ruins 03 First Floor_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/20 Essenheim Manor/TC_Essenheim Manor Ruins 03 First Floor_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 0.91 MB (952709 bytes)
+  - [20 Essenheim Manor/TC_Essenheim Manor Ruins 04 Roof_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/20 Essenheim Manor/TC_Essenheim Manor Ruins 04 Roof_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 0.90 MB (940135 bytes)
+  - [21 House of Elazar/TC_Elazar Vampire Lair_Free_Interior Scene.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/21 House of Elazar/TC_Elazar Vampire Lair_Free_Interior Scene.jpg)
+    - **dimensions**: 1920 × 1100 px
+    - **filesize**: 1.37 MB (1433872 bytes)
+  - [21 House of Elazar/TC_House of Elazar 01 Lair Night_Free_24x19.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/21 House of Elazar/TC_House of Elazar 01 Lair Night_Free_24x19.jpg)
+    - **dimensions**: 3360 × 2660 px
+    - **filesize**: 2.09 MB (2193227 bytes)
+  - [21 House of Elazar/TC_House of Elazar 02 Chapel Night_Free_24x19.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/21 House of Elazar/TC_House of Elazar 02 Chapel Night_Free_24x19.jpg)
+    - **dimensions**: 3360 × 2660 px
+    - **filesize**: 2.30 MB (2407469 bytes)
+  - [21 House of Elazar/TC_House of Elazar 03 Ground Floor Night_Free_24x19.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/21 House of Elazar/TC_House of Elazar 03 Ground Floor Night_Free_24x19.jpg)
+    - **dimensions**: 3360 × 2660 px
+    - **filesize**: 3.12 MB (3273240 bytes)
+  - [21 House of Elazar/TC_House of Elazar 03 Ground Floor_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/21 House of Elazar/TC_House of Elazar 03 Ground Floor_Free.jpg)
+    - **dimensions**: 1728 × 1368 px
+    - **filesize**: 1.17 MB (1229027 bytes)
+  - [21 House of Elazar/TC_House of Elazar 04 Upper Floor Night_Free_24x19.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/21 House of Elazar/TC_House of Elazar 04 Upper Floor Night_Free_24x19.jpg)
+    - **dimensions**: 3360 × 2660 px
+    - **filesize**: 3.07 MB (3215710 bytes)
+  - [21 House of Elazar/TC_House of Elazar 04 Upper Floor_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/21 House of Elazar/TC_House of Elazar 04 Upper Floor_Free.jpg)
+    - **dimensions**: 1728 × 1368 px
+    - **filesize**: 1.16 MB (1217440 bytes)
+  - [21 House of Elazar/TC_House of Elazar 05 Roof Night_Free_24x19.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/21 House of Elazar/TC_House of Elazar 05 Roof Night_Free_24x19.jpg)
+    - **dimensions**: 3360 × 2660 px
+    - **filesize**: 3.04 MB (3184524 bytes)
+  - [21 House of Elazar/TC_House of Elazar 05 Roof_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/21 House of Elazar/TC_House of Elazar 05 Roof_Free.jpg)
+    - **dimensions**: 1728 × 1368 px
+    - **filesize**: 1.13 MB (1180461 bytes)
+  - [21 House of Elazar/TC_House of Elazar Blood Moon_Free_Exterior Scene.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/21 House of Elazar/TC_House of Elazar Blood Moon_Free_Exterior Scene.jpg)
+    - **dimensions**: 1920 × 1220 px
+    - **filesize**: 1.87 MB (1959113 bytes)
+  - [21 House of Elazar/TC_House of Elazar_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/21 House of Elazar/TC_House of Elazar_Free.jpg)
+    - **dimensions**: 1728 × 4104 px
+    - **filesize**: 3.40 MB (3569761 bytes)
+  - [23 The Asylum/TC_The Asylum 02 Ground Floor_Hidden Secrets_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/23 The Asylum/TC_The Asylum 02 Ground Floor_Hidden Secrets_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.47 MB (1536889 bytes)
+  - [23 The Asylum/TC_The Asylum 03 Upper Floor_Hidden Secrets_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/23 The Asylum/TC_The Asylum 03 Upper Floor_Hidden Secrets_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.35 MB (1416347 bytes)
+  - [23 The Asylum/TC_The Asylum 04 Tower_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/23 The Asylum/TC_The Asylum 04 Tower_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.20 MB (1260530 bytes)
+  - [23 The Asylum/TC_The Asylum_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/23 The Asylum/TC_The Asylum_Free.jpg)
+    - **dimensions**: 2448 × 4752 px
+    - **filesize**: 3.97 MB (4167620 bytes)
+  - [24 Adventurers Guildhall/TC_Adventurers Guildhall Interior Scene - Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/24 Adventurers Guildhall/TC_Adventurers Guildhall Interior Scene - Free.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 2.72 MB (2850511 bytes)
+  - [24 Adventurers Guildhall/TC_Guildhall 01_Training Hall_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/24 Adventurers Guildhall/TC_Guildhall 01_Training Hall_Free_34x22.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 0.97 MB (1015998 bytes)
+  - [24 Adventurers Guildhall/TC_Guildhall 02_Grand Hall Grass_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/24 Adventurers Guildhall/TC_Guildhall 02_Grand Hall Grass_Free_34x22.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.37 MB (1438576 bytes)
+  - [24 Adventurers Guildhall/TC_Guildhall 03_Library Grass_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/24 Adventurers Guildhall/TC_Guildhall 03_Library Grass_Free_34x22.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.28 MB (1339974 bytes)
+  - [24 Adventurers Guildhall/TC_Guildhall 04_Roof Grass_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/24 Adventurers Guildhall/TC_Guildhall 04_Roof Grass_Free_34x22.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.21 MB (1268157 bytes)
+  - [24 Adventurers Guildhall/TC_Guildhall_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/24 Adventurers Guildhall/TC_Guildhall_Free.jpg)
+    - **dimensions**: 2448 × 6336 px
+    - **filesize**: 4.76 MB (4990669 bytes)
+  - [25 Midhsommar Modular Suburbs/TC_Midhsommar 01 Ground Floor_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/25 Midhsommar Modular Suburbs/TC_Midhsommar 01 Ground Floor_Free.jpg)
+    - **dimensions**: 2880 × 2304 px
+    - **filesize**: 2.93 MB (3067681 bytes)
+  - [25 Midhsommar Modular Suburbs/TC_Midhsommar 02 First Floor_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/25 Midhsommar Modular Suburbs/TC_Midhsommar 02 First Floor_Free.jpg)
+    - **dimensions**: 2880 × 2304 px
+    - **filesize**: 2.97 MB (3113972 bytes)
+  - [25 Midhsommar Modular Suburbs/TC_Midhsommar 03 Rooftop_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/25 Midhsommar Modular Suburbs/TC_Midhsommar 03 Rooftop_Free.jpg)
+    - **dimensions**: 2880 × 2304 px
+    - **filesize**: 3.01 MB (3155377 bytes)
+  - [26 Modular Sewers/TC_City Sewers_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/26 Modular Sewers/TC_City Sewers_Free.jpg)
+    - **dimensions**: 2880 × 2304 px
+    - **filesize**: 3.26 MB (3419499 bytes)
+  - [26 Modular Sewers/TC_Sewers Modular Tile 01_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/26 Modular Sewers/TC_Sewers Modular Tile 01_Free.jpg)
+    - **dimensions**: 576 × 576 px
+    - **filesize**: 0.14 MB (150316 bytes)
+  - [26 Modular Sewers/TC_Sewers Modular Tile 02_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/26 Modular Sewers/TC_Sewers Modular Tile 02_Free.jpg)
+    - **dimensions**: 576 × 576 px
+    - **filesize**: 0.12 MB (129885 bytes)
+  - [26 Modular Sewers/TC_Sewers Modular Tile 03_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/26 Modular Sewers/TC_Sewers Modular Tile 03_Free.jpg)
+    - **dimensions**: 576 × 576 px
+    - **filesize**: 0.17 MB (181886 bytes)
+  - [26 Modular Sewers/TC_Sewers Modular Tile 04_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/26 Modular Sewers/TC_Sewers Modular Tile 04_Free.jpg)
+    - **dimensions**: 576 × 576 px
+    - **filesize**: 0.12 MB (130903 bytes)
+  - [26 Modular Sewers/TC_Sewers Modular Tile 05_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/26 Modular Sewers/TC_Sewers Modular Tile 05_Free.jpg)
+    - **dimensions**: 576 × 576 px
+    - **filesize**: 0.15 MB (156152 bytes)
+  - [27 City Gates/TC_City Gates 01 Gate House Moat_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/27 City Gates/TC_City Gates 01 Gate House Moat_Free.jpg)
+    - **dimensions**: 2448 × 3168 px
+    - **filesize**: 2.96 MB (3107003 bytes)
+  - [27 City Gates/TC_City Gates 02 Ramparts Moat_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/27 City Gates/TC_City Gates 02 Ramparts Moat_Free.jpg)
+    - **dimensions**: 2448 × 3168 px
+    - **filesize**: 3.03 MB (3178411 bytes)
+  - [27 City Gates/TC_City Gates_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/27 City Gates/TC_City Gates_Free.jpg)
+    - **dimensions**: 2448 × 6336 px
+    - **filesize**: 5.01 MB (5258011 bytes)
+  - [28 Urban Random Encounters/TC_ItW Urban 01 Bridge Lower_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/28 Urban Random Encounters/TC_ItW Urban 01 Bridge Lower_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.40 MB (420694 bytes)
+  - [28 Urban Random Encounters/TC_ItW Urban 01 Bridge Upper_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/28 Urban Random Encounters/TC_ItW Urban 01 Bridge Upper_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.77 MB (807022 bytes)
+  - [28 Urban Random Encounters/TC_ItW Urban 01 Bridge_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/28 Urban Random Encounters/TC_ItW Urban 01 Bridge_Free.jpg)
+    - **dimensions**: 1584 × 2448 px
+    - **filesize**: 1.15 MB (1202229 bytes)
+  - [28 Urban Random Encounters/TC_ItW Urban 02 Streets Lower Class_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/28 Urban Random Encounters/TC_ItW Urban 02 Streets Lower Class_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.84 MB (885713 bytes)
+  - [28 Urban Random Encounters/TC_ItW Urban 03 Streets Middle Class_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/28 Urban Random Encounters/TC_ItW Urban 03 Streets Middle Class_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.92 MB (965292 bytes)
+  - [28 Urban Random Encounters/TC_ItW Urban 04 Streets Upper Class_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/28 Urban Random Encounters/TC_ItW Urban 04 Streets Upper Class_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.03 MB (1075202 bytes)
+  - [28 Urban Random Encounters/TC_ItW Urban 05 Hedge Maze Snow_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/28 Urban Random Encounters/TC_ItW Urban 05 Hedge Maze Snow_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.06 MB (1110819 bytes)
+  - [29 Gothic Mansion/TC_Gothic Mansion 01 Ground Floor_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/29 Gothic Mansion/TC_Gothic Mansion 01 Ground Floor_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.75 MB (2884515 bytes)
+  - [29 Gothic Mansion/TC_Gothic Mansion 02 Upper Floor_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/29 Gothic Mansion/TC_Gothic Mansion 02 Upper Floor_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.51 MB (2628332 bytes)
+  - [29 Gothic Mansion/TC_Gothic Mansion 03 Roof_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/29 Gothic Mansion/TC_Gothic Mansion 03 Roof_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.21 MB (2321289 bytes)
+  - [29 Gothic Mansion/TC_Gothic Mansion_Free_22x34jpg.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Dorran City Complete - Free/29 Gothic Mansion/TC_Gothic Mansion_Free_22x34jpg.jpg)
+    - **dimensions**: 3080 × 4760 px
+    - **filesize**: 5.25 MB (5505576 bytes)
+- [Driftwood Frontier Town Complete - Free](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/)
+  - [00 The Town of Driftwood/TC_Driftwood 01 Ground Floor_Free_34x88.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/00 The Town of Driftwood/TC_Driftwood 01 Ground Floor_Free_34x88.jpg)
+    - **dimensions**: 2448 × 6336 px
+    - **filesize**: 7.41 MB (7774329 bytes)
+  - [00 The Town of Driftwood/TC_Driftwood 02 Upper Floor_Free_34x88.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/00 The Town of Driftwood/TC_Driftwood 02 Upper Floor_Free_34x88.jpg)
+    - **dimensions**: 2448 × 6336 px
+    - **filesize**: 7.41 MB (7766266 bytes)
+  - [00 The Town of Driftwood/TC_Driftwood 03 Roof_Free_34x88.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/00 The Town of Driftwood/TC_Driftwood 03 Roof_Free_34x88.jpg)
+    - **dimensions**: 2448 × 6336 px
+    - **filesize**: 7.19 MB (7537513 bytes)
+  - [00 The Town of Driftwood/TC_Driftwood Caverns_Free_34x88.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/00 The Town of Driftwood/TC_Driftwood Caverns_Free_34x88.jpg)
+    - **dimensions**: 2448 × 6336 px
+    - **filesize**: 7.60 MB (7969647 bytes)
+  - [00 The Town of Driftwood/TC_Driftwood Characters_Exterior Scene Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/00 The Town of Driftwood/TC_Driftwood Characters_Exterior Scene Free.jpg)
+    - **dimensions**: 1920 × 1080 px
+    - **filesize**: 1.46 MB (1532272 bytes)
+  - [01 Driftwood Church/TC_Driftwood Church 01 Graveyard_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/01 Driftwood Church/TC_Driftwood Church 01 Graveyard_Free_34x22.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.34 MB (1408444 bytes)
+  - [01 Driftwood Church/TC_Driftwood Church 02 Rafters_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/01 Driftwood Church/TC_Driftwood Church 02 Rafters_Free_34x22.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.35 MB (1413111 bytes)
+  - [01 Driftwood Church/TC_Driftwood Church 03 Roof_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/01 Driftwood Church/TC_Driftwood Church 03 Roof_Free_34x22.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.34 MB (1407509 bytes)
+  - [01 Driftwood Church/TC_Driftwood Church_Free_34x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/01 Driftwood Church/TC_Driftwood Church_Free_34x44.jpg)
+    - **dimensions**: 2448 × 3168 px
+    - **filesize**: 4.03 MB (4224370 bytes)
+  - [02 Deadeye Saloon/TC_Deadeye Saloon 01 Bar_Free_17x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/02 Deadeye Saloon/TC_Deadeye Saloon 01 Bar_Free_17x22.jpg)
+    - **dimensions**: 1224 × 1584 px
+    - **filesize**: 1.59 MB (1666194 bytes)
+  - [02 Deadeye Saloon/TC_Deadeye Saloon 02 Gallery_Free_17x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/02 Deadeye Saloon/TC_Deadeye Saloon 02 Gallery_Free_17x22.jpg)
+    - **dimensions**: 1224 × 1584 px
+    - **filesize**: 1.57 MB (1646981 bytes)
+  - [02 Deadeye Saloon/TC_Deadeye Saloon 03 Roof_Free_17x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/02 Deadeye Saloon/TC_Deadeye Saloon 03 Roof_Free_17x22.jpg)
+    - **dimensions**: 1224 × 1584 px
+    - **filesize**: 1.53 MB (1602410 bytes)
+  - [02 Deadeye Saloon/TC_Deadeye Saloon_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/02 Deadeye Saloon/TC_Deadeye Saloon_Free_34x22.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 3.14 MB (3293291 bytes)
+  - [02 Deadeye Saloon/TC_Deadeye Saloon_Interior Scene Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/02 Deadeye Saloon/TC_Deadeye Saloon_Interior Scene Free.jpg)
+    - **dimensions**: 1920 × 1020 px
+    - **filesize**: 1.52 MB (1591710 bytes)
+  - [02 Deadeye Saloon/TC_Deadeye Saloon_Scene and Map.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/02 Deadeye Saloon/TC_Deadeye Saloon_Scene and Map.jpg)
+    - **dimensions**: 1920 × 2330 px
+    - **filesize**: 3.81 MB (3994908 bytes)
+  - [03 Lockstar Hotel/TC_Lockstar Hotel 01 Lobby_Free_17x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/03 Lockstar Hotel/TC_Lockstar Hotel 01 Lobby_Free_17x22.jpg)
+    - **dimensions**: 1224 × 1584 px
+    - **filesize**: 1.51 MB (1584666 bytes)
+  - [03 Lockstar Hotel/TC_Lockstar Hotel 02 Rooms_Free_17x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/03 Lockstar Hotel/TC_Lockstar Hotel 02 Rooms_Free_17x22.jpg)
+    - **dimensions**: 1224 × 1584 px
+    - **filesize**: 1.53 MB (1603192 bytes)
+  - [03 Lockstar Hotel/TC_Lockstar Hotel 03 Roof_Free_17x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/03 Lockstar Hotel/TC_Lockstar Hotel 03 Roof_Free_17x22.jpg)
+    - **dimensions**: 1224 × 1584 px
+    - **filesize**: 1.48 MB (1554207 bytes)
+  - [03 Lockstar Hotel/TC_Lockstar Hotel_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/03 Lockstar Hotel/TC_Lockstar Hotel_Free_34x22.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 3.02 MB (3166896 bytes)
+  - [04 Colters Hardware Emporium/TC_Colters Hardware 01 Store_Free_17x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/04 Colters Hardware Emporium/TC_Colters Hardware 01 Store_Free_17x22.jpg)
+    - **dimensions**: 1224 × 1584 px
+    - **filesize**: 1.52 MB (1598523 bytes)
+  - [04 Colters Hardware Emporium/TC_Colters Hardware 02 Living Quarters_Free_17x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/04 Colters Hardware Emporium/TC_Colters Hardware 02 Living Quarters_Free_17x22.jpg)
+    - **dimensions**: 1224 × 1584 px
+    - **filesize**: 1.52 MB (1594778 bytes)
+  - [04 Colters Hardware Emporium/TC_Colters Hardware 03 Roof_Free_17x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/04 Colters Hardware Emporium/TC_Colters Hardware 03 Roof_Free_17x22.jpg)
+    - **dimensions**: 1224 × 1584 px
+    - **filesize**: 1.45 MB (1518000 bytes)
+  - [04 Colters Hardware Emporium/TC_Colters Hardware_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/04 Colters Hardware Emporium/TC_Colters Hardware_Free_34x22.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 3.03 MB (3173154 bytes)
+  - [05 Driftwood Bank/TC_Bank 01 Tellers_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/05 Driftwood Bank/TC_Bank 01 Tellers_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.76 MB (799467 bytes)
+  - [05 Driftwood Bank/TC_Bank 02 Offices_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/05 Driftwood Bank/TC_Bank 02 Offices_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.77 MB (810959 bytes)
+  - [05 Driftwood Bank/TC_Bank 03 Roof_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/05 Driftwood Bank/TC_Bank 03 Roof_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.72 MB (755134 bytes)
+  - [05 Driftwood Bank/TC_Bank_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/05 Driftwood Bank/TC_Bank_Free.jpg)
+    - **dimensions**: 1224 × 1584 px
+    - **filesize**: 1.45 MB (1523942 bytes)
+  - [06 Sheriffs Office/TC_Sheriff 01 Cells_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/06 Sheriffs Office/TC_Sheriff 01 Cells_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.76 MB (796960 bytes)
+  - [06 Sheriffs Office/TC_Sheriff 02 Living Quarters_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/06 Sheriffs Office/TC_Sheriff 02 Living Quarters_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.76 MB (793501 bytes)
+  - [06 Sheriffs Office/TC_Sheriff 03 Roof_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/06 Sheriffs Office/TC_Sheriff 03 Roof_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.66 MB (695265 bytes)
+  - [06 Sheriffs Office/TC_Sheriffs Office_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/06 Sheriffs Office/TC_Sheriffs Office_Free.jpg)
+    - **dimensions**: 1224 × 1584 px
+    - **filesize**: 1.43 MB (1503314 bytes)
+  - [07 Doctors Surgery/TC_Surgery 01 Operating Rooms_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/07 Doctors Surgery/TC_Surgery 01 Operating Rooms_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.76 MB (801781 bytes)
+  - [07 Doctors Surgery/TC_Surgery 02 Living Quarters_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/07 Doctors Surgery/TC_Surgery 02 Living Quarters_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.77 MB (804145 bytes)
+  - [07 Doctors Surgery/TC_Surgery 03 Roof_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/07 Doctors Surgery/TC_Surgery 03 Roof_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.75 MB (785272 bytes)
+  - [07 Doctors Surgery/TC_Surgery_Free_17x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/07 Doctors Surgery/TC_Surgery_Free_17x22.jpg)
+    - **dimensions**: 1224 × 1584 px
+    - **filesize**: 1.45 MB (1522054 bytes)
+  - [08 Civic Bureau/TC_Civic Bureau 01 Post Room_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/08 Civic Bureau/TC_Civic Bureau 01 Post Room_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.76 MB (797842 bytes)
+  - [08 Civic Bureau/TC_Civic Bureau 02 Offices_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/08 Civic Bureau/TC_Civic Bureau 02 Offices_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.76 MB (796713 bytes)
+  - [08 Civic Bureau/TC_Civic Bureau 03 Roof_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/08 Civic Bureau/TC_Civic Bureau 03 Roof_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.79 MB (829613 bytes)
+  - [08 Civic Bureau/TC_Civic Bureau_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/08 Civic Bureau/TC_Civic Bureau_Free.jpg)
+    - **dimensions**: 1224 × 1584 px
+    - **filesize**: 1.44 MB (1507779 bytes)
+  - [09 Drahomirs Stables/TC_Stables 01 Farrier_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/09 Drahomirs Stables/TC_Stables 01 Farrier_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.78 MB (815256 bytes)
+  - [09 Drahomirs Stables/TC_Stables 02 Storage_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/09 Drahomirs Stables/TC_Stables 02 Storage_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.77 MB (806476 bytes)
+  - [09 Drahomirs Stables/TC_Stables 03 Roof_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/09 Drahomirs Stables/TC_Stables 03 Roof_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.81 MB (850348 bytes)
+  - [09 Drahomirs Stables/TC_Stables_Free_17x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/09 Drahomirs Stables/TC_Stables_Free_17x22.jpg)
+    - **dimensions**: 1224 × 1584 px
+    - **filesize**: 1.47 MB (1540995 bytes)
+  - [10 Big Sams Sundries/TC_Sundries 01 Shops_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/10 Big Sams Sundries/TC_Sundries 01 Shops_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.81 MB (850161 bytes)
+  - [10 Big Sams Sundries/TC_Sundries 02 Apartments_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/10 Big Sams Sundries/TC_Sundries 02 Apartments_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.79 MB (827715 bytes)
+  - [10 Big Sams Sundries/TC_Sundries 03 Roof_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/10 Big Sams Sundries/TC_Sundries 03 Roof_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.69 MB (724297 bytes)
+  - [10 Big Sams Sundries/TC_Sundries_Free_17x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/10 Big Sams Sundries/TC_Sundries_Free_17x22.jpg)
+    - **dimensions**: 1224 × 1584 px
+    - **filesize**: 1.52 MB (1591933 bytes)
+  - [11 Silverspring Mine/TC_Silverspring Mine 01 Entrance_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/11 Silverspring Mine/TC_Silverspring Mine 01 Entrance_Free.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 3.89 MB (4074289 bytes)
+  - [11 Silverspring Mine/TC_Silverspring Mine_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/11 Silverspring Mine/TC_Silverspring Mine_Free.jpg)
+    - **dimensions**: 4760 × 6160 px
+    - **filesize**: 7.64 MB (8005882 bytes)
+  - [11 Silverspring Mine/TC_Silverspring Mines 02 Lower Level Crystals_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/11 Silverspring Mine/TC_Silverspring Mines 02 Lower Level Crystals_Free.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 3.78 MB (3960816 bytes)
+  - [12 Bandit Hideout/TC_Bandit Camp Characters_Free_Scene.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/12 Bandit Hideout/TC_Bandit Camp Characters_Free_Scene.jpg)
+    - **dimensions**: 1920 × 910 px
+    - **filesize**: 1.53 MB (1599238 bytes)
+  - [12 Bandit Hideout/TC_Bandit Hideout 01 Caverns_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/12 Bandit Hideout/TC_Bandit Hideout 01 Caverns_Free_34x22.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.90 MB (1996030 bytes)
+  - [12 Bandit Hideout/TC_Bandit Hideout 02 Fort Snow_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/12 Bandit Hideout/TC_Bandit Hideout 02 Fort Snow_Free_34x22.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 2.42 MB (2535190 bytes)
+  - [12 Bandit Hideout/TC_Bandit Hideout 02 Fort_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/12 Bandit Hideout/TC_Bandit Hideout 02 Fort_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 4.54 MB (4761958 bytes)
+  - [12 Bandit Hideout/TC_Bandit Hideout_Free_34x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/12 Bandit Hideout/TC_Bandit Hideout_Free_34x44.jpg)
+    - **dimensions**: 2448 × 3168 px
+    - **filesize**: 4.30 MB (4508991 bytes)
+  - [13 Train Bridge/TC_Train Bridge_Free_34x88.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/13 Train Bridge/TC_Train Bridge_Free_34x88.jpg)
+    - **dimensions**: 2448 × 6336 px
+    - **filesize**: 4.24 MB (4450262 bytes)
+  - [13 Train Bridge/TC_Train Bridge_Free_88x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/13 Train Bridge/TC_Train Bridge_Free_88x34.jpg)
+    - **dimensions**: 6336 × 2448 px
+    - **filesize**: 4.33 MB (4544126 bytes)
+  - [14 Canyon Outpost/TC_Canyon Outpost 01 Courtyard_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/14 Canyon Outpost/TC_Canyon Outpost 01 Courtyard_Free.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 3.07 MB (3224009 bytes)
+  - [14 Canyon Outpost/TC_Canyon Outpost 02 Ramparts_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/14 Canyon Outpost/TC_Canyon Outpost 02 Ramparts_Free.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 3.58 MB (3749818 bytes)
+  - [14 Canyon Outpost/TC_Canyon Outpost_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/14 Canyon Outpost/TC_Canyon Outpost_Free.jpg)
+    - **dimensions**: 3168 × 4896 px
+    - **filesize**: 3.32 MB (3483734 bytes)
+  - [15 Hofsteder Ranch/TC_Hofsteder Ranch 01 Farm_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/15 Hofsteder Ranch/TC_Hofsteder Ranch 01 Farm_Free.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 4.41 MB (4624058 bytes)
+  - [15 Hofsteder Ranch/TC_Hofsteder Ranch 02 Barns_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/15 Hofsteder Ranch/TC_Hofsteder Ranch 02 Barns_Free.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 4.31 MB (4521456 bytes)
+  - [15 Hofsteder Ranch/TC_Hofsteder Ranch 03 Roof_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/15 Hofsteder Ranch/TC_Hofsteder Ranch 03 Roof_Free.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 4.29 MB (4503620 bytes)
+  - [15 Hofsteder Ranch/TC_Hofsteder Ranch_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/15 Hofsteder Ranch/TC_Hofsteder Ranch_Free.jpg)
+    - **dimensions**: 3168 × 4896 px
+    - **filesize**: 4.40 MB (4617349 bytes)
+  - [16 Burial Mounds/TC_Burial Mounds 01 Crypt Bandits_Free_34x22.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/16 Burial Mounds/TC_Burial Mounds 01 Crypt Bandits_Free_34x22.png)
+    - **dimensions**: 2448 × 1584 px
+    - **pixel density**: 72 dpi
+    - **filesize**: 6.48 MB (6799543 bytes)
+  - [16 Burial Mounds/TC_Burial Mounds 02 Mausoleum_Free_34x22.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/16 Burial Mounds/TC_Burial Mounds 02 Mausoleum_Free_34x22.png)
+    - **dimensions**: 2448 × 1584 px
+    - **pixel density**: 72 dpi
+    - **filesize**: 6.97 MB (7310029 bytes)
+  - [16 Burial Mounds/TC_Burial Mounds 03 Roof_Free_34x22.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/16 Burial Mounds/TC_Burial Mounds 03 Roof_Free_34x22.png)
+    - **dimensions**: 2448 × 1584 px
+    - **pixel density**: 72 dpi
+    - **filesize**: 7.14 MB (7489186 bytes)
+  - [16 Burial Mounds/TC_Burial Mounds_Free_34x66.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/16 Burial Mounds/TC_Burial Mounds_Free_34x66.jpg)
+    - **dimensions**: 2448 × 4752 px
+    - **filesize**: 4.65 MB (4872567 bytes)
+  - [17 Militia Camp/TC_Militia Camp 01 Camp_Free_30x25.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/17 Militia Camp/TC_Militia Camp 01 Camp_Free_30x25.jpg)
+    - **dimensions**: 2160 × 1800 px
+    - **filesize**: 1.51 MB (1588546 bytes)
+  - [17 Militia Camp/TC_Militia Camp 02 Canopy_Free_30x25.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/17 Militia Camp/TC_Militia Camp 02 Canopy_Free_30x25.jpg)
+    - **dimensions**: 2160 × 1800 px
+    - **filesize**: 1.64 MB (1723715 bytes)
+  - [17 Militia Camp/TC_Militia Camp_Free_30x50.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Driftwood Frontier Town Complete - Free/17 Militia Camp/TC_Militia Camp_Free_30x50.jpg)
+    - **dimensions**: 2160 × 3600 px
+    - **filesize**: 3.13 MB (3278561 bytes)
+- [Hideouts & Lairs - Free](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/)
+  - [01 Cultists Temple/TC_Cultists Temple_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/01 Cultists Temple/TC_Cultists Temple_Free.jpg)
+    - **dimensions**: 4176 × 2880 px
+    - **filesize**: 7.34 MB (7692942 bytes)
+  - [02 Tower of Araphel/TC_Dark Wizards Tower Desert 02 Storage_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/02 Tower of Araphel/TC_Dark Wizards Tower Desert 02 Storage_Free.jpg)
+    - **dimensions**: 1296 × 864 px
+    - **filesize**: 0.38 MB (393344 bytes)
+  - [02 Tower of Araphel/TC_Dark Wizards Tower Desert 03 Entrance Hall_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/02 Tower of Araphel/TC_Dark Wizards Tower Desert 03 Entrance Hall_Free.jpg)
+    - **dimensions**: 1296 × 864 px
+    - **filesize**: 0.95 MB (991766 bytes)
+  - [02 Tower of Araphel/TC_Dark Wizards Tower Desert 04 Library_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/02 Tower of Araphel/TC_Dark Wizards Tower Desert 04 Library_Free.jpg)
+    - **dimensions**: 1296 × 864 px
+    - **filesize**: 0.95 MB (998916 bytes)
+  - [02 Tower of Araphel/TC_Dark Wizards Tower Desert 05 Study_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/02 Tower of Araphel/TC_Dark Wizards Tower Desert 05 Study_Free.jpg)
+    - **dimensions**: 1296 × 864 px
+    - **filesize**: 0.95 MB (994187 bytes)
+  - [02 Tower of Araphel/TC_Dark Wizards Tower Desert 06 Specimen Room_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/02 Tower of Araphel/TC_Dark Wizards Tower Desert 06 Specimen Room_Free.jpg)
+    - **dimensions**: 1296 × 864 px
+    - **filesize**: 0.92 MB (962596 bytes)
+  - [02 Tower of Araphel/TC_Dark Wizards Tower Desert 07 Bedroom_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/02 Tower of Araphel/TC_Dark Wizards Tower Desert 07 Bedroom_Free.jpg)
+    - **dimensions**: 1296 × 864 px
+    - **filesize**: 0.89 MB (935988 bytes)
+  - [02 Tower of Araphel/TC_Dark Wizards Tower Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/02 Tower of Araphel/TC_Dark Wizards Tower Free.jpg)
+    - **dimensions**: 1296 × 5040 px
+    - **filesize**: 4.63 MB (4858125 bytes)
+  - [03 Volcanic Lair/TC_Volcanic Lair 01 Lower Level_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/03 Volcanic Lair/TC_Volcanic Lair 01 Lower Level_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.60 MB (1674971 bytes)
+  - [03 Volcanic Lair/TC_Volcanic Lair 02 Upper Level_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/03 Volcanic Lair/TC_Volcanic Lair 02 Upper Level_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.62 MB (1697611 bytes)
+  - [04 The Hunting Lodge/TC_Hunting Lodge 01 Basement_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/04 The Hunting Lodge/TC_Hunting Lodge 01 Basement_Free.jpg)
+    - **dimensions**: 2160 × 2016 px
+    - **filesize**: 1.16 MB (1211153 bytes)
+  - [04 The Hunting Lodge/TC_Hunting Lodge 02 Ground Floor_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/04 The Hunting Lodge/TC_Hunting Lodge 02 Ground Floor_Free.jpg)
+    - **dimensions**: 2160 × 2016 px
+    - **filesize**: 4.15 MB (4354946 bytes)
+  - [04 The Hunting Lodge/TC_Hunting Lodge 03 First Floor_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/04 The Hunting Lodge/TC_Hunting Lodge 03 First Floor_Free.jpg)
+    - **dimensions**: 2160 × 2016 px
+    - **filesize**: 4.21 MB (4414128 bytes)
+  - [04 The Hunting Lodge/TC_Hunting Lodge_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/04 The Hunting Lodge/TC_Hunting Lodge_Free.jpg)
+    - **dimensions**: 2160 × 5184 px
+    - **filesize**: 9.15 MB (9592851 bytes)
+  - [05 The Temple of Hydra Island/Creature Tokens by Toy Tokens/Capricorn.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Creature Tokens by Toy Tokens/Capricorn.png)
+    - **dimensions**: 282 × 282 px
+    - **pixel density**: 300 dpi
+    - **filesize**: 0.20 MB (214659 bytes)
+  - [05 The Temple of Hydra Island/Creature Tokens by Toy Tokens/Capricorn_statue.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Creature Tokens by Toy Tokens/Capricorn_statue.png)
+    - **dimensions**: 361 × 361 px
+    - **pixel density**: 300 dpi
+    - **filesize**: 0.37 MB (393041 bytes)
+  - [05 The Temple of Hydra Island/Creature Tokens by Toy Tokens/Gorgon.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Creature Tokens by Toy Tokens/Gorgon.png)
+    - **dimensions**: 282 × 282 px
+    - **pixel density**: 300 dpi
+    - **filesize**: 0.19 MB (197482 bytes)
+  - [05 The Temple of Hydra Island/Creature Tokens by Toy Tokens/Gorgon_statue.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Creature Tokens by Toy Tokens/Gorgon_statue.png)
+    - **dimensions**: 361 × 361 px
+    - **pixel density**: 300 dpi
+    - **filesize**: 0.39 MB (404819 bytes)
+  - [05 The Temple of Hydra Island/Creature Tokens by Toy Tokens/Gryphon.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Creature Tokens by Toy Tokens/Gryphon.png)
+    - **dimensions**: 560 × 560 px
+    - **pixel density**: 300 dpi
+    - **filesize**: 0.70 MB (731568 bytes)
+  - [05 The Temple of Hydra Island/Creature Tokens by Toy Tokens/Gryphon_statue.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Creature Tokens by Toy Tokens/Gryphon_statue.png)
+    - **dimensions**: 644 × 644 px
+    - **pixel density**: 300 dpi
+    - **filesize**: 1.15 MB (1207633 bytes)
+  - [05 The Temple of Hydra Island/Creature Tokens by Toy Tokens/Hydra_2h_statue.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Creature Tokens by Toy Tokens/Hydra_2h_statue.png)
+    - **dimensions**: 644 × 644 px
+    - **pixel density**: 300 dpi
+    - **filesize**: 1.09 MB (1138145 bytes)
+  - [05 The Temple of Hydra Island/Creature Tokens by Toy Tokens/Hydra_2heads.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Creature Tokens by Toy Tokens/Hydra_2heads.png)
+    - **dimensions**: 560 × 560 px
+    - **pixel density**: 300 dpi
+    - **filesize**: 0.55 MB (580776 bytes)
+  - [05 The Temple of Hydra Island/Creature Tokens by Toy Tokens/Hydra_4H_statue.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Creature Tokens by Toy Tokens/Hydra_4H_statue.png)
+    - **dimensions**: 844 × 844 px
+    - **pixel density**: 300 dpi
+    - **filesize**: 2.24 MB (2353728 bytes)
+  - [05 The Temple of Hydra Island/Creature Tokens by Toy Tokens/Hydra_4heads.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Creature Tokens by Toy Tokens/Hydra_4heads.png)
+    - **dimensions**: 842 × 842 px
+    - **pixel density**: 300 dpi
+    - **filesize**: 1.28 MB (1345611 bytes)
+  - [05 The Temple of Hydra Island/Creature Tokens by Toy Tokens/Manticore.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Creature Tokens by Toy Tokens/Manticore.png)
+    - **dimensions**: 842 × 842 px
+    - **pixel density**: 300 dpi
+    - **filesize**: 1.56 MB (1634354 bytes)
+  - [05 The Temple of Hydra Island/Creature Tokens by Toy Tokens/Manticore_statue.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Creature Tokens by Toy Tokens/Manticore_statue.png)
+    - **dimensions**: 844 × 844 px
+    - **pixel density**: 300 dpi
+    - **filesize**: 2.46 MB (2577762 bytes)
+  - [05 The Temple of Hydra Island/Creature Tokens by Toy Tokens/Minotaur.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Creature Tokens by Toy Tokens/Minotaur.png)
+    - **dimensions**: 560 × 560 px
+    - **pixel density**: 300 dpi
+    - **filesize**: 0.60 MB (624329 bytes)
+  - [05 The Temple of Hydra Island/Creature Tokens by Toy Tokens/Minotaur_statue.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Creature Tokens by Toy Tokens/Minotaur_statue.png)
+    - **dimensions**: 644 × 644 px
+    - **pixel density**: 300 dpi
+    - **filesize**: 1.24 MB (1303155 bytes)
+  - [05 The Temple of Hydra Island/Creature Tokens by Toy Tokens/QueenoftheGorgons.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Creature Tokens by Toy Tokens/QueenoftheGorgons.png)
+    - **dimensions**: 560 × 560 px
+    - **pixel density**: 300 dpi
+    - **filesize**: 0.99 MB (1035007 bytes)
+  - [05 The Temple of Hydra Island/Creature Tokens by Toy Tokens/QueenoftheGorgons_statue.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Creature Tokens by Toy Tokens/QueenoftheGorgons_statue.png)
+    - **dimensions**: 644 × 644 px
+    - **pixel density**: 300 dpi
+    - **filesize**: 1.45 MB (1521491 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Day - Print/Temple of Hydra Island 01 Catacombs_Grid.pdf](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Day - Print/Temple of Hydra Island 01 Catacombs_Grid.pdf)
+    - **filesize**: 2.39 MB (2508048 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Day - Print/Temple of Hydra Island 01 Catacombs_No Grid.pdf](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Day - Print/Temple of Hydra Island 01 Catacombs_No Grid.pdf)
+    - **filesize**: 2.37 MB (2479995 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Day - Print/Temple of Hydra Island 02 Temple Ruins_Grid.pdf](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Day - Print/Temple of Hydra Island 02 Temple Ruins_Grid.pdf)
+    - **filesize**: 15.45 MB (16199209 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Day - Print/Temple of Hydra Island 02 Temple Ruins_No Grid.pdf](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Day - Print/Temple of Hydra Island 02 Temple Ruins_No Grid.pdf)
+    - **filesize**: 13.68 MB (14340213 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Day - Print/Temple of Hydra Island 03 Temple Roof_Grid.pdf](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Day - Print/Temple of Hydra Island 03 Temple Roof_Grid.pdf)
+    - **filesize**: 15.16 MB (15897985 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Day - Print/Temple of Hydra Island 03 Temple Roof_No Grid.pdf](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Day - Print/Temple of Hydra Island 03 Temple Roof_No Grid.pdf)
+    - **filesize**: 12.91 MB (13541911 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Night - Print/Temple of Hydra Island 01 Catacombs Night_Grid.pdf](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Night - Print/Temple of Hydra Island 01 Catacombs Night_Grid.pdf)
+    - **filesize**: 1.93 MB (2022587 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Night - Print/Temple of Hydra Island 01 Catacombs Night_No Grid.pdf](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Night - Print/Temple of Hydra Island 01 Catacombs Night_No Grid.pdf)
+    - **filesize**: 1.91 MB (1997989 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Night - Print/Temple of Hydra Island 02 Temple Ruins Night_Grid.pdf](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Night - Print/Temple of Hydra Island 02 Temple Ruins Night_Grid.pdf)
+    - **filesize**: 13.37 MB (14023857 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Night - Print/Temple of Hydra Island 02 Temple Ruins Night_No Grid.pdf](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Night - Print/Temple of Hydra Island 02 Temple Ruins Night_No Grid.pdf)
+    - **filesize**: 11.59 MB (12152495 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Night - Print/Temple of Hydra Island 03 Temple Roof Night_Grid.pdf](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Night - Print/Temple of Hydra Island 03 Temple Roof Night_Grid.pdf)
+    - **filesize**: 12.13 MB (12722817 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Night - Print/Temple of Hydra Island 03 Temple Roof Night_No Grid.pdf](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Night - Print/Temple of Hydra Island 03 Temple Roof Night_No Grid.pdf)
+    - **filesize**: 10.23 MB (10731005 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Storm - Print/Temple of Hydra Island 02 Temple Ruins Storm_Grid.pdf](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Storm - Print/Temple of Hydra Island 02 Temple Ruins Storm_Grid.pdf)
+    - **filesize**: 16.01 MB (16785706 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Storm - Print/Temple of Hydra Island 02 Temple Ruins Storm_No Grid.pdf](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Storm - Print/Temple of Hydra Island 02 Temple Ruins Storm_No Grid.pdf)
+    - **filesize**: 14.71 MB (15420793 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Storm - Print/Temple of Hydra Island 03 Temple Roof Storm_Grid.pdf](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Storm - Print/Temple of Hydra Island 03 Temple Roof Storm_Grid.pdf)
+    - **filesize**: 15.37 MB (16120468 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Storm - Print/Temple of Hydra Island 03 Temple Roof Storm_No Grid.pdf](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Storm - Print/Temple of Hydra Island 03 Temple Roof Storm_No Grid.pdf)
+    - **filesize**: 13.97 MB (14650922 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Stormy Night - Print/Temple of Hydra Island 02 Temple Ruins Storm Night_Grid.pdf](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Stormy Night - Print/Temple of Hydra Island 02 Temple Ruins Storm Night_Grid.pdf)
+    - **filesize**: 13.75 MB (14416652 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Stormy Night - Print/Temple of Hydra Island 02 Temple Ruins Storm Night_No Grid.pdf](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Stormy Night - Print/Temple of Hydra Island 02 Temple Ruins Storm Night_No Grid.pdf)
+    - **filesize**: 12.46 MB (13065301 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Stormy Night - Print/Temple of Hydra Island 03 Temple Roof Storm Night_Grid.pdf](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Stormy Night - Print/Temple of Hydra Island 03 Temple Roof Storm Night_Grid.pdf)
+    - **filesize**: 12.67 MB (13286790 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Stormy Night - Print/Temple of Hydra Island 03 Temple Roof Storm Night_No Grid.pdf](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - Print/Temple of Hydra Island Stormy Night - Print/Temple of Hydra Island 03 Temple Roof Storm Night_No Grid.pdf)
+    - **filesize**: 11.26 MB (11808020 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Day - VTT/Temple of Hydra Island 01 Catacombs_Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Day - VTT/Temple of Hydra Island 01 Catacombs_Grid.jpg)
+    - **dimensions**: 3080 × 2240 px
+    - **filesize**: 1.79 MB (1875593 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Day - VTT/Temple of Hydra Island 01 Catacombs_No Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Day - VTT/Temple of Hydra Island 01 Catacombs_No Grid.jpg)
+    - **dimensions**: 3080 × 2240 px
+    - **filesize**: 1.78 MB (1861412 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Day - VTT/Temple of Hydra Island 02 Temple Ruins_Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Day - VTT/Temple of Hydra Island 02 Temple Ruins_Grid.jpg)
+    - **dimensions**: 7420 × 6160 px
+    - **filesize**: 5.06 MB (5302350 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Day - VTT/Temple of Hydra Island 02 Temple Ruins_No Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Day - VTT/Temple of Hydra Island 02 Temple Ruins_No Grid.jpg)
+    - **dimensions**: 7420 × 6160 px
+    - **filesize**: 4.45 MB (4671275 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Day - VTT/Temple of Hydra Island 03 Temple Roof_Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Day - VTT/Temple of Hydra Island 03 Temple Roof_Grid.jpg)
+    - **dimensions**: 7420 × 6160 px
+    - **filesize**: 5.13 MB (5378847 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Day - VTT/Temple of Hydra Island 03 Temple Roof_No Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Day - VTT/Temple of Hydra Island 03 Temple Roof_No Grid.jpg)
+    - **dimensions**: 7420 × 6160 px
+    - **filesize**: 4.38 MB (4590814 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Night - VTT/Temple of Hydra Island 01 Catacombs Night_Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Night - VTT/Temple of Hydra Island 01 Catacombs Night_Grid.jpg)
+    - **dimensions**: 3080 × 2240 px
+    - **filesize**: 1.59 MB (1664224 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Night - VTT/Temple of Hydra Island 01 Catacombs Night_No Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Night - VTT/Temple of Hydra Island 01 Catacombs Night_No Grid.jpg)
+    - **dimensions**: 3080 × 2240 px
+    - **filesize**: 1.57 MB (1642824 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Night - VTT/Temple of Hydra Island 02 Temple Ruins Night_Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Night - VTT/Temple of Hydra Island 02 Temple Ruins Night_Grid.jpg)
+    - **dimensions**: 7420 × 6160 px
+    - **filesize**: 4.44 MB (4657885 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Night - VTT/Temple of Hydra Island 02 Temple Ruins Night_No Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Night - VTT/Temple of Hydra Island 02 Temple Ruins Night_No Grid.jpg)
+    - **dimensions**: 7420 × 6160 px
+    - **filesize**: 3.79 MB (3977757 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Night - VTT/Temple of Hydra Island 03 Temple Roof Night_Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Night - VTT/Temple of Hydra Island 03 Temple Roof Night_Grid.jpg)
+    - **dimensions**: 7420 × 6160 px
+    - **filesize**: 4.24 MB (4448438 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Night - VTT/Temple of Hydra Island 03 Temple Roof Night_No Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Night - VTT/Temple of Hydra Island 03 Temple Roof Night_No Grid.jpg)
+    - **dimensions**: 7420 × 6160 px
+    - **filesize**: 3.55 MB (3719172 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Storm - VTT/Temple of Hydra Island 02 Temple Ruins Storm_Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Storm - VTT/Temple of Hydra Island 02 Temple Ruins Storm_Grid.jpg)
+    - **dimensions**: 7420 × 6160 px
+    - **filesize**: 5.27 MB (5524454 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Storm - VTT/Temple of Hydra Island 02 Temple Ruins Storm_No Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Storm - VTT/Temple of Hydra Island 02 Temple Ruins Storm_No Grid.jpg)
+    - **dimensions**: 7420 × 6160 px
+    - **filesize**: 4.90 MB (5133863 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Storm - VTT/Temple of Hydra Island 03 Temple Roof Storm_Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Storm - VTT/Temple of Hydra Island 03 Temple Roof Storm_Grid.jpg)
+    - **dimensions**: 7420 × 6160 px
+    - **filesize**: 5.22 MB (5477208 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Storm - VTT/Temple of Hydra Island 03 Temple Roof Storm_No Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Storm - VTT/Temple of Hydra Island 03 Temple Roof Storm_No Grid.jpg)
+    - **dimensions**: 7420 × 6160 px
+    - **filesize**: 4.82 MB (5050943 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Stormy Night - VTT/Temple of Hydra Island 02 Temple Ruins Storm Night_Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Stormy Night - VTT/Temple of Hydra Island 02 Temple Ruins Storm Night_Grid.jpg)
+    - **dimensions**: 7420 × 6160 px
+    - **filesize**: 4.74 MB (4967467 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Stormy Night - VTT/Temple of Hydra Island 02 Temple Ruins Storm Night_No Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Stormy Night - VTT/Temple of Hydra Island 02 Temple Ruins Storm Night_No Grid.jpg)
+    - **dimensions**: 7420 × 6160 px
+    - **filesize**: 4.28 MB (4487399 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Stormy Night - VTT/Temple of Hydra Island 03 Temple Roof Storm Night_Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Stormy Night - VTT/Temple of Hydra Island 03 Temple Roof Storm Night_Grid.jpg)
+    - **dimensions**: 7420 × 6160 px
+    - **filesize**: 4.54 MB (4760615 bytes)
+  - [05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Stormy Night - VTT/Temple of Hydra Island 03 Temple Roof Storm Night_No Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/05 The Temple of Hydra Island/Maps by Domille_s Wondrous Works & Tom Cartos/The Temple of Hydra Island - VTT/Temple of Hydra Island Stormy Night - VTT/Temple of Hydra Island 03 Temple Roof Storm Night_No Grid.jpg)
+    - **dimensions**: 7420 × 6160 px
+    - **filesize**: 4.05 MB (4244364 bytes)
+  - [06 Cloning Lab/TC_Cloning Lab 01 Landing Platform Blizzard_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/06 Cloning Lab/TC_Cloning Lab 01 Landing Platform Blizzard_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 3.54 MB (3708854 bytes)
+  - [06 Cloning Lab/TC_Cloning Lab 02 Elder Brain Pool Full_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/06 Cloning Lab/TC_Cloning Lab 02 Elder Brain Pool Full_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 2.37 MB (2483666 bytes)
+  - [06 Cloning Lab/TC_Cloning Lab 03 Testing Lab_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/06 Cloning Lab/TC_Cloning Lab 03 Testing Lab_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 3.00 MB (3146155 bytes)
+  - [06 Cloning Lab/TC_Cloning Lab Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/06 Cloning Lab/TC_Cloning Lab Free.jpg)
+    - **dimensions**: 2448 × 4752 px
+    - **filesize**: 8.88 MB (9307253 bytes)
+  - [07 Primordial Forge/TC_Primordial Forge 01 Apprentice Forge Night_Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/07 Primordial Forge/TC_Primordial Forge 01 Apprentice Forge Night_Grid.jpg)
+    - **dimensions**: 1224 × 1584 px
+    - **filesize**: 1.43 MB (1503236 bytes)
+  - [07 Primordial Forge/TC_Primordial Forge 02 Master Forge Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/07 Primordial Forge/TC_Primordial Forge 02 Master Forge Night_Free.jpg)
+    - **dimensions**: 1224 × 1584 px
+    - **filesize**: 1.67 MB (1750787 bytes)
+  - [07 Primordial Forge/TC_Primordial Forge Interior Scene_Free Version.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/07 Primordial Forge/TC_Primordial Forge Interior Scene_Free Version.jpg)
+    - **dimensions**: 1920 × 974 px
+    - **filesize**: 1.26 MB (1317417 bytes)
+  - [07 Primordial Forge/TC_Primordial Forge Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/07 Primordial Forge/TC_Primordial Forge Night_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 3.09 MB (3237672 bytes)
+  - [08 Dragon Cult Temple/TC_Dragon Cult Temple 01 Grand Hall_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/08 Dragon Cult Temple/TC_Dragon Cult Temple 01 Grand Hall_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.96 MB (2059714 bytes)
+  - [08 Dragon Cult Temple/TC_Dragon Cult Temple 02 Inner Temple_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/08 Dragon Cult Temple/TC_Dragon Cult Temple 02 Inner Temple_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.73 MB (1812383 bytes)
+  - [08 Dragon Cult Temple/TC_Dragon Cult Temple 03 Great Burial Chamber_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/08 Dragon Cult Temple/TC_Dragon Cult Temple 03 Great Burial Chamber_Free.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 2.96 MB (3103187 bytes)
+  - [08 Dragon Cult Temple/TC_Dragon Cult Temple_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/08 Dragon Cult Temple/TC_Dragon Cult Temple_Free.jpg)
+    - **dimensions**: 2448 × 3168 px
+    - **filesize**: 2.90 MB (3038423 bytes)
+  - [09 Frozen Waterfall/TC_Frozen Waterfall 01 Lake_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/09 Frozen Waterfall/TC_Frozen Waterfall 01 Lake_Free.jpg)
+    - **dimensions**: 2160 × 2160 px
+    - **filesize**: 2.15 MB (2259668 bytes)
+  - [09 Frozen Waterfall/TC_Frozen Waterfall 02 Ice Caverns_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/09 Frozen Waterfall/TC_Frozen Waterfall 02 Ice Caverns_Free.jpg)
+    - **dimensions**: 2160 × 2160 px
+    - **filesize**: 2.12 MB (2225789 bytes)
+  - [09 Frozen Waterfall/TC_Frozen Waterfall_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/09 Frozen Waterfall/TC_Frozen Waterfall_Free.jpg)
+    - **dimensions**: 2160 × 4320 px
+    - **filesize**: 4.23 MB (4439772 bytes)
+  - [10 Merritts Keep/TC_Merritts Keep 02 Ward_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/10 Merritts Keep/TC_Merritts Keep 02 Ward_Free_44x34.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 3.13 MB (3278197 bytes)
+  - [10 Merritts Keep/TC_Merritts Keep 03 Ramparts_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/10 Merritts Keep/TC_Merritts Keep 03 Ramparts_Free_44x34.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 2.87 MB (3004688 bytes)
+  - [10 Merritts Keep/TC_Merritts Keep 04 Tower_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/10 Merritts Keep/TC_Merritts Keep 04 Tower_Free_44x34.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 2.82 MB (2956939 bytes)
+  - [10 Merritts Keep/TC_Merritts Keep_Free_44x102.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/10 Merritts Keep/TC_Merritts Keep_Free_44x102.jpg)
+    - **dimensions**: 3168 × 7344 px
+    - **filesize**: 7.41 MB (7767482 bytes)
+  - [11 Thieves Guild/TC_Thieves Guild 02 The Cistern_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/11 Thieves Guild/TC_Thieves Guild 02 The Cistern_Free_44x34.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 3.14 MB (3290731 bytes)
+  - [12 Long Shadow Casino/TC_Long Shadow Casino 01 Vault_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/12 Long Shadow Casino/TC_Long Shadow Casino 01 Vault_Free_34x22.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.22 MB (1276696 bytes)
+  - [12 Long Shadow Casino/TC_Long Shadow Casino 02 Game Floor_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/12 Long Shadow Casino/TC_Long Shadow Casino 02 Game Floor_Free_34x22.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.60 MB (1680814 bytes)
+  - [12 Long Shadow Casino/TC_Long Shadow Casino 03 Mezzanine_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/12 Long Shadow Casino/TC_Long Shadow Casino 03 Mezzanine_Free_34x22.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.61 MB (1691700 bytes)
+  - [12 Long Shadow Casino/TC_Long Shadow Casino 04 Roof_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/12 Long Shadow Casino/TC_Long Shadow Casino 04 Roof_Free_34x22.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.41 MB (1483710 bytes)
+  - [12 Long Shadow Casino/TC_Long Shadow Casino_Free_34x66.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/12 Long Shadow Casino/TC_Long Shadow Casino_Free_34x66.jpg)
+    - **dimensions**: 2448 × 4752 px
+    - **filesize**: 4.38 MB (4592199 bytes)
+  - [13 Tower of Burshai/TC_Tower of Burshai 01 Entrance Hall_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/13 Tower of Burshai/TC_Tower of Burshai 01 Entrance Hall_Free_34x22.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.71 MB (1789935 bytes)
+  - [13 Tower of Burshai/TC_Tower of Burshai 02 Cryo Pods_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/13 Tower of Burshai/TC_Tower of Burshai 02 Cryo Pods_Free_34x22.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.58 MB (1654936 bytes)
+  - [13 Tower of Burshai/TC_Tower of Burshai 03 Laboratory_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/13 Tower of Burshai/TC_Tower of Burshai 03 Laboratory_Free_34x22.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.58 MB (1658368 bytes)
+  - [13 Tower of Burshai/TC_Tower of Burshai 04 Landing Pad_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/13 Tower of Burshai/TC_Tower of Burshai 04 Landing Pad_Free_34x22.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.61 MB (1689220 bytes)
+  - [13 Tower of Burshai/TC_Tower of Burshai 05 Lookout_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/13 Tower of Burshai/TC_Tower of Burshai 05 Lookout_Free_34x22.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.52 MB (1594121 bytes)
+  - [13 Tower of Burshai/TC_Tower of Burshai 06 Pylon_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/13 Tower of Burshai/TC_Tower of Burshai 06 Pylon_Free_34x22.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.51 MB (1585118 bytes)
+  - [13 Tower of Burshai/TC_Tower of Burshai_Free_34x132.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/13 Tower of Burshai/TC_Tower of Burshai_Free_34x132.jpg)
+    - **dimensions**: 2448 × 9504 px
+    - **filesize**: 9.38 MB (9832239 bytes)
+  - [14 Dr Krankensteins House/TC_Dr Krankensteins House 01 Lab_Free_11x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/14 Dr Krankensteins House/TC_Dr Krankensteins House 01 Lab_Free_11x17.jpg)
+    - **dimensions**: 792 × 1224 px
+    - **filesize**: 0.54 MB (568262 bytes)
+  - [14 Dr Krankensteins House/TC_Dr Krankensteins House 02 Parlour_Free_11x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/14 Dr Krankensteins House/TC_Dr Krankensteins House 02 Parlour_Free_11x17.jpg)
+    - **dimensions**: 792 × 1224 px
+    - **filesize**: 0.88 MB (927031 bytes)
+  - [14 Dr Krankensteins House/TC_Dr Krankensteins House 03 Bedrooms_Free_11x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/14 Dr Krankensteins House/TC_Dr Krankensteins House 03 Bedrooms_Free_11x17.jpg)
+    - **dimensions**: 792 × 1224 px
+    - **filesize**: 0.84 MB (886019 bytes)
+  - [14 Dr Krankensteins House/TC_Dr Krankensteins House 04 Roof_Free_11x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/14 Dr Krankensteins House/TC_Dr Krankensteins House 04 Roof_Free_11x17.jpg)
+    - **dimensions**: 792 × 1224 px
+    - **filesize**: 0.79 MB (827596 bytes)
+  - [15 Red Dragons Lair/TC_Red Dragons Lair 01 Caldera_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/15 Red Dragons Lair/TC_Red Dragons Lair 01 Caldera_Free_44x34.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 3.32 MB (3477996 bytes)
+  - [15 Red Dragons Lair/TC_Red Dragons Lair 02 Temple_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/15 Red Dragons Lair/TC_Red Dragons Lair 02 Temple_Free_44x34.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 2.68 MB (2813166 bytes)
+  - [15 Red Dragons Lair/TC_Red Dragons Lair_Free_44x68.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/15 Red Dragons Lair/TC_Red Dragons Lair_Free_44x68.jpg)
+    - **dimensions**: 3168 × 4896 px
+    - **filesize**: 5.98 MB (6269170 bytes)
+  - [16 White Dragons Lair/TC_White Dragons Lair 01 Frozen Stream_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/16 White Dragons Lair/TC_White Dragons Lair 01 Frozen Stream_Free_44x34.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 3.23 MB (3391579 bytes)
+  - [16 White Dragons Lair/TC_White Dragons Lair 02 Ice Chamber_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/16 White Dragons Lair/TC_White Dragons Lair 02 Ice Chamber_Free_44x34.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 3.12 MB (3273504 bytes)
+  - [16 White Dragons Lair/TC_White Dragons Lair_Free_44x68.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/16 White Dragons Lair/TC_White Dragons Lair_Free_44x68.jpg)
+    - **dimensions**: 3168 × 4896 px
+    - **filesize**: 8.40 MB (8811564 bytes)
+  - [17 Orc Stronghold/TC_Orc Stronghold 01 Caves_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/17 Orc Stronghold/TC_Orc Stronghold 01 Caves_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 4.71 MB (4936109 bytes)
+  - [17 Orc Stronghold/TC_Orc Stronghold 02 Watchtowers_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/17 Orc Stronghold/TC_Orc Stronghold 02 Watchtowers_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 4.82 MB (5050749 bytes)
+  - [17 Orc Stronghold/TC_Orc Stronghold Exterior Scene_Free Version.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/17 Orc Stronghold/TC_Orc Stronghold Exterior Scene_Free Version.jpg)
+    - **dimensions**: 1940 × 1195 px
+    - **filesize**: 2.13 MB (2229323 bytes)
+  - [17 Orc Stronghold/TC_Orc Stronghold_Free_44x68.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/17 Orc Stronghold/TC_Orc Stronghold_Free_44x68.jpg)
+    - **dimensions**: 6160 × 9520 px
+    - **filesize**: 9.47 MB (9932740 bytes)
+  - [18 Thestwick Watch Ruins/TC_Thestwick Watch Ruins 01 Gatehouse_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/18 Thestwick Watch Ruins/TC_Thestwick Watch Ruins 01 Gatehouse_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 6.39 MB (6704376 bytes)
+  - [18 Thestwick Watch Ruins/TC_Thestwick Watch Ruins 02 Great Hall_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/18 Thestwick Watch Ruins/TC_Thestwick Watch Ruins 02 Great Hall_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 5.62 MB (5895514 bytes)
+  - [18 Thestwick Watch Ruins/TC_Thestwick Watch Ruins 03 War Room_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/18 Thestwick Watch Ruins/TC_Thestwick Watch Ruins 03 War Room_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 5.56 MB (5830056 bytes)
+  - [18 Thestwick Watch Ruins/TC_Thestwick Watch Ruins 04 Lookout_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/18 Thestwick Watch Ruins/TC_Thestwick Watch Ruins 04 Lookout_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 5.31 MB (5570765 bytes)
+  - [18 Thestwick Watch Ruins/TC_Thestwick Watch Ruins_Free_44x136.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/18 Thestwick Watch Ruins/TC_Thestwick Watch Ruins_Free_44x136.jpg)
+    - **dimensions**: 6160 × 19040 px
+    - **filesize**: 19.30 MB (20240461 bytes)
+  - [19 Kobold Caverns/Magic Items by Night Owl Odysseys/Belt Buckle of Instant Armor.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/19 Kobold Caverns/Magic Items by Night Owl Odysseys/Belt Buckle of Instant Armor.jpg)
+    - **dimensions**: 827 × 1418 px
+    - **pixel density**: 300 dpi
+    - **filesize**: 1.22 MB (1277290 bytes)
+  - [19 Kobold Caverns/Magic Items by Night Owl Odysseys/Bow of Firepower.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/19 Kobold Caverns/Magic Items by Night Owl Odysseys/Bow of Firepower.jpg)
+    - **dimensions**: 827 × 1418 px
+    - **pixel density**: 300 dpi
+    - **filesize**: 1.19 MB (1246610 bytes)
+  - [19 Kobold Caverns/Magic Items by Night Owl Odysseys/Fang of the Prismatic Dragon.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/19 Kobold Caverns/Magic Items by Night Owl Odysseys/Fang of the Prismatic Dragon.jpg)
+    - **dimensions**: 827 × 1418 px
+    - **pixel density**: 300 dpi
+    - **filesize**: 1.19 MB (1245191 bytes)
+  - [19 Kobold Caverns/Magic Items by Night Owl Odysseys/Go Go Kobold Rangers - Magic Item Cards.pdf](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/19 Kobold Caverns/Magic Items by Night Owl Odysseys/Go Go Kobold Rangers - Magic Item Cards.pdf)
+    - **filesize**: 3.61 MB (3781337 bytes)
+  - [19 Kobold Caverns/Magic Items by Night Owl Odysseys/Go Go Kobold Rangers - Magic Items pg1.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/19 Kobold Caverns/Magic Items by Night Owl Odysseys/Go Go Kobold Rangers - Magic Items pg1.jpg)
+    - **dimensions**: 1275 × 1650 px
+    - **pixel density**: 150 dpi
+    - **filesize**: 0.41 MB (425733 bytes)
+  - [19 Kobold Caverns/Magic Items by Night Owl Odysseys/Go Go Kobold Rangers - Magic Items pg2.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/19 Kobold Caverns/Magic Items by Night Owl Odysseys/Go Go Kobold Rangers - Magic Items pg2.jpg)
+    - **dimensions**: 1275 × 1650 px
+    - **pixel density**: 150 dpi
+    - **filesize**: 0.26 MB (267393 bytes)
+  - [19 Kobold Caverns/Magic Items by Night Owl Odysseys/Go Go Kobold Rangers - Magic Items.pdf](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/19 Kobold Caverns/Magic Items by Night Owl Odysseys/Go Go Kobold Rangers - Magic Items.pdf)
+    - **filesize**: 0.24 MB (249449 bytes)
+  - [19 Kobold Caverns/TC_Kobold Caverns 01 Labyrinth_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/19 Kobold Caverns/TC_Kobold Caverns 01 Labyrinth_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 4.22 MB (4420782 bytes)
+  - [19 Kobold Caverns/TC_Kobold Caverns 02 Inner Sanctum_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/19 Kobold Caverns/TC_Kobold Caverns 02 Inner Sanctum_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 4.81 MB (5039512 bytes)
+  - [19 Kobold Caverns/TC_Kobold Caverns_Free_34x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/19 Kobold Caverns/TC_Kobold Caverns_Free_34x44.jpg)
+    - **dimensions**: 4760 × 6160 px
+    - **filesize**: 6.15 MB (6444700 bytes)
+  - [20 Troll Lair/TC_Troll Bridge_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/20 Troll Lair/TC_Troll Bridge_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.26 MB (1322773 bytes)
+  - [20 Troll Lair/TC_Troll Lair_Free_34x33.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/20 Troll Lair/TC_Troll Lair_Free_34x33.jpg)
+    - **dimensions**: 4760 × 4620 px
+    - **filesize**: 4.24 MB (4445095 bytes)
+  - [21 Thestwick Watch/TC_Thestwick Watch 01 Gatehouse River_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/21 Thestwick Watch/TC_Thestwick Watch 01 Gatehouse River_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 4.90 MB (5140489 bytes)
+  - [21 Thestwick Watch/TC_Thestwick Watch 02 Great Hall River_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/21 Thestwick Watch/TC_Thestwick Watch 02 Great Hall River_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 4.66 MB (4887592 bytes)
+  - [21 Thestwick Watch/TC_Thestwick Watch 03 War Room River_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/21 Thestwick Watch/TC_Thestwick Watch 03 War Room River_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 4.63 MB (4858745 bytes)
+  - [21 Thestwick Watch/TC_Thestwick Watch 04 Lookout River_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/21 Thestwick Watch/TC_Thestwick Watch 04 Lookout River_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 4.56 MB (4783754 bytes)
+  - [21 Thestwick Watch/TC_Thestwick Watch 05 Roof River_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/21 Thestwick Watch/TC_Thestwick Watch 05 Roof River_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 4.62 MB (4844239 bytes)
+  - [21 Thestwick Watch/TC_Thestwick Watch Exterior Scene_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/21 Thestwick Watch/TC_Thestwick Watch Exterior Scene_Free.jpg)
+    - **dimensions**: 1920 × 1130 px
+    - **filesize**: 0.74 MB (777910 bytes)
+  - [21 Thestwick Watch/TC_Thestwick Watch_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/21 Thestwick Watch/TC_Thestwick Watch_Free.jpg)
+    - **dimensions**: 3080 × 9520 px
+    - **filesize**: 7.73 MB (8106561 bytes)
+  - [22 Green Dragon Lair/TC_Green Dragon Lair 01 Burrow_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/22 Green Dragon Lair/TC_Green Dragon Lair 01 Burrow_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 7.80 MB (8174411 bytes)
+  - [22 Green Dragon Lair/TC_Green Dragon Lair 02 Canopy_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/22 Green Dragon Lair/TC_Green Dragon Lair 02 Canopy_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 6.14 MB (6435222 bytes)
+  - [22 Green Dragon Lair/TC_Green Dragon Lair_Free_44x68.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/22 Green Dragon Lair/TC_Green Dragon Lair_Free_44x68.jpg)
+    - **dimensions**: 3168 × 4896 px
+    - **filesize**: 5.24 MB (5490796 bytes)
+  - [23 Black Dragon Lair/TC_Black Dragon Lair 01 Basement_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/23 Black Dragon Lair/TC_Black Dragon Lair 01 Basement_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 3.10 MB (3255311 bytes)
+  - [23 Black Dragon Lair/TC_Black Dragon Lair 02 Ground Floor_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/23 Black Dragon Lair/TC_Black Dragon Lair 02 Ground Floor_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 7.58 MB (7943791 bytes)
+  - [23 Black Dragon Lair/TC_Black Dragon Lair 03 First Floor_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/23 Black Dragon Lair/TC_Black Dragon Lair 03 First Floor_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 7.26 MB (7609434 bytes)
+  - [23 Black Dragon Lair/TC_Black Dragon Lair 04 Top Floor_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/23 Black Dragon Lair/TC_Black Dragon Lair 04 Top Floor_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 7.46 MB (7826986 bytes)
+  - [23 Black Dragon Lair/TC_Black Dragon Lair_Free_44x136.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/23 Black Dragon Lair/TC_Black Dragon Lair_Free_44x136.jpg)
+    - **dimensions**: 3168 × 9792 px
+    - **filesize**: 9.02 MB (9455198 bytes)
+  - [24 Blue Dragon Lair/TC_Blue Dragon Lair 01 Cave Day Glass_Grid_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/24 Blue Dragon Lair/TC_Blue Dragon Lair 01 Cave Day Glass_Grid_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 5.83 MB (6113951 bytes)
+  - [24 Blue Dragon Lair/TC_Blue Dragon Lair 02 Plateau Day_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/24 Blue Dragon Lair/TC_Blue Dragon Lair 02 Plateau Day_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 7.82 MB (8196456 bytes)
+  - [24 Blue Dragon Lair/TC_Blue Dragon Lair_Free_44x68.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/24 Blue Dragon Lair/TC_Blue Dragon Lair_Free_44x68.jpg)
+    - **dimensions**: 3168 × 4896 px
+    - **filesize**: 6.48 MB (6791687 bytes)
+  - [25 Axzigas Lair/TC_Axzigas Lair Interior Scene_Free Version.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/25 Axzigas Lair/TC_Axzigas Lair Interior Scene_Free Version.jpg)
+    - **dimensions**: 1920 × 974 px
+    - **filesize**: 1.26 MB (1318404 bytes)
+  - [25 Axzigas Lair/TC_Axzigas Lair_Grid_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/25 Axzigas Lair/TC_Axzigas Lair_Grid_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 5.60 MB (5871181 bytes)
+  - [26 Bronze Dragon Lair/TC_Bronze Dragon Lair 01 Lower_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/26 Bronze Dragon Lair/TC_Bronze Dragon Lair 01 Lower_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 4.28 MB (4487001 bytes)
+  - [26 Bronze Dragon Lair/TC_Bronze Dragon Lair 02 Upper_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/26 Bronze Dragon Lair/TC_Bronze Dragon Lair 02 Upper_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 4.98 MB (5219768 bytes)
+  - [26 Bronze Dragon Lair/TC_Bronze Dragon Lair_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/26 Bronze Dragon Lair/TC_Bronze Dragon Lair_Free_44x34.jpg)
+    - **dimensions**: 3080 × 4760 px
+    - **filesize**: 5.04 MB (5285465 bytes)
+  - [27 Copper Dragon Lair/TC_Copper Dragon Lair 01 Underground_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/27 Copper Dragon Lair/TC_Copper Dragon Lair 01 Underground_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 4.47 MB (4684177 bytes)
+  - [27 Copper Dragon Lair/TC_Copper Dragon Lair 02 Hills_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/27 Copper Dragon Lair/TC_Copper Dragon Lair 02 Hills_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 5.86 MB (6149087 bytes)
+  - [27 Copper Dragon Lair/TC_Copper Dragon Lair_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/27 Copper Dragon Lair/TC_Copper Dragon Lair_Free_44x34.jpg)
+    - **dimensions**: 3080 × 4760 px
+    - **filesize**: 5.51 MB (5777011 bytes)
+  - [28 Silver Dragon Lair/TC_Silver Dragon Lair_01 Basement Day Clouds Bridge_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/28 Silver Dragon Lair/TC_Silver Dragon Lair_01 Basement Day Clouds Bridge_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 6.28 MB (6589246 bytes)
+  - [28 Silver Dragon Lair/TC_Silver Dragon Lair_02 Ground Floor Day Cloud Bridge_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/28 Silver Dragon Lair/TC_Silver Dragon Lair_02 Ground Floor Day Cloud Bridge_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 8.09 MB (8482482 bytes)
+  - [28 Silver Dragon Lair/TC_Silver Dragon Lair_03 First Floor Day Clouds Bridge_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/28 Silver Dragon Lair/TC_Silver Dragon Lair_03 First Floor Day Clouds Bridge_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 8.52 MB (8934429 bytes)
+  - [28 Silver Dragon Lair/TC_Silver Dragon Lair_Free_44x102.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/28 Silver Dragon Lair/TC_Silver Dragon Lair_Free_44x102.jpg)
+    - **dimensions**: 3080 × 7140 px
+    - **filesize**: 7.18 MB (7531294 bytes)
+  - [29 Brass Dragon Lair/TC_Brass Dragon Lair 01 Labyrinth_Free_34x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/29 Brass Dragon Lair/TC_Brass Dragon Lair 01 Labyrinth_Free_34x44.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 5.86 MB (6146315 bytes)
+  - [29 Brass Dragon Lair/TC_Brass Dragon Lair 02 Plateau_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/29 Brass Dragon Lair/TC_Brass Dragon Lair 02 Plateau_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 6.26 MB (6568029 bytes)
+  - [29 Brass Dragon Lair/TC_Brass Dragon Lair_Free_68x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/29 Brass Dragon Lair/TC_Brass Dragon Lair_Free_68x44.jpg)
+    - **dimensions**: 3080 × 4760 px
+    - **filesize**: 6.20 MB (6504890 bytes)
+  - [30 Gold Dragon Lair/TC_Gold Dragon Lair 01 Ground Floor Day_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/30 Gold Dragon Lair/TC_Gold Dragon Lair 01 Ground Floor Day_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 4.82 MB (5051583 bytes)
+  - [30 Gold Dragon Lair/TC_Gold Dragon Lair 02 First Floor Day_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/30 Gold Dragon Lair/TC_Gold Dragon Lair 02 First Floor Day_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 5.40 MB (5661855 bytes)
+  - [30 Gold Dragon Lair/TC_Gold Dragon Lair_Free_44x68.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/30 Gold Dragon Lair/TC_Gold Dragon Lair_Free_44x68.jpg)
+    - **dimensions**: 6160 × 9520 px
+    - **filesize**: 10.18 MB (10672079 bytes)
+  - [31 Mindflayer Colony/TC_Mindflayer Colony 01 Pods_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/31 Mindflayer Colony/TC_Mindflayer Colony 01 Pods_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 1.73 MB (1809277 bytes)
+  - [31 Mindflayer Colony/TC_Mindflayer Colony 02 Lab_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/31 Mindflayer Colony/TC_Mindflayer Colony 02 Lab_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 2.23 MB (2342659 bytes)
+  - [31 Mindflayer Colony/TC_Mindflayer Colony 03 Theatre_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/31 Mindflayer Colony/TC_Mindflayer Colony 03 Theatre_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 1.85 MB (1941404 bytes)
+  - [31 Mindflayer Colony/TC_Mindflayer Colony 04 Quarters_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/31 Mindflayer Colony/TC_Mindflayer Colony 04 Quarters_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 1.69 MB (1768343 bytes)
+  - [31 Mindflayer Colony/TC_Mindflayer Colony_Free_34x88.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/31 Mindflayer Colony/TC_Mindflayer Colony_Free_34x88.jpg)
+    - **dimensions**: 4760 × 12320 px
+    - **filesize**: 7.35 MB (7712117 bytes)
+  - [32 Sea Hag Lair/TC_Sea Hag Lair 01 Sea Floor High Tide_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/32 Sea Hag Lair/TC_Sea Hag Lair 01 Sea Floor High Tide_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 3.27 MB (3427842 bytes)
+  - [32 Sea Hag Lair/TC_Sea Hag Lair 02 Ship Deck High Tide_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/32 Sea Hag Lair/TC_Sea Hag Lair 02 Ship Deck High Tide_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 3.90 MB (4092563 bytes)
+  - [32 Sea Hag Lair/TC_Sea Hag Lair 03 Sea Arch High Tide_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/32 Sea Hag Lair/TC_Sea Hag Lair 03 Sea Arch High Tide_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 5.07 MB (5321184 bytes)
+  - [32 Sea Hag Lair/TC_Sea Hag Lair_Free_34x66.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/32 Sea Hag Lair/TC_Sea Hag Lair_Free_34x66.jpg)
+    - **dimensions**: 4760 × 9240 px
+    - **filesize**: 9.84 MB (10317581 bytes)
+  - [33 Green Hag Lair/TC_Green Hag Lair 01 Cavern_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/33 Green Hag Lair/TC_Green Hag Lair 01 Cavern_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 1.95 MB (2049908 bytes)
+  - [33 Green Hag Lair/TC_Green Hag Lair 02 Swamp_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/33 Green Hag Lair/TC_Green Hag Lair 02 Swamp_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 2.19 MB (2300226 bytes)
+  - [33 Green Hag Lair/TC_Green Hag Lair 03 Treetops_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/33 Green Hag Lair/TC_Green Hag Lair 03 Treetops_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 2.77 MB (2907259 bytes)
+  - [33 Green Hag Lair/TC_Green Hag Lair_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/33 Green Hag Lair/TC_Green Hag Lair_Free_34x22.jpg)
+    - **dimensions**: 4760 × 9240 px
+    - **filesize**: 6.83 MB (7161179 bytes)
+  - [34 Ice Hag Lair/TC_Ice Hag Lair 01 Gorge_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/34 Ice Hag Lair/TC_Ice Hag Lair 01 Gorge_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 3.04 MB (3189463 bytes)
+  - [34 Ice Hag Lair/TC_Ice Hag Lair 02 Lair_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/34 Ice Hag Lair/TC_Ice Hag Lair 02 Lair_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 3.04 MB (3185071 bytes)
+  - [34 Ice Hag Lair/TC_Ice Hag Lair 03 Ice River_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/34 Ice Hag Lair/TC_Ice Hag Lair 03 Ice River_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 2.31 MB (2426108 bytes)
+  - [34 Ice Hag Lair/TC_Ice Hag Lair_Free_34x66.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/34 Ice Hag Lair/TC_Ice Hag Lair_Free_34x66.jpg)
+    - **dimensions**: 4760 × 9240 px
+    - **filesize**: 8.25 MB (8654171 bytes)
+  - [35 Cloud Temple/TC_Cloud Temple 01 Shrine_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/35 Cloud Temple/TC_Cloud Temple 01 Shrine_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 4.32 MB (4531852 bytes)
+  - [35 Cloud Temple/TC_Cloud Temple 02 Temple Complex_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/35 Cloud Temple/TC_Cloud Temple 02 Temple Complex_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 4.65 MB (4877692 bytes)
+  - [35 Cloud Temple/TC_Cloud Temple 03 Hilltop_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/35 Cloud Temple/TC_Cloud Temple 03 Hilltop_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 4.64 MB (4867179 bytes)
+  - [35 Cloud Temple/TC_Cloud Temple_Free_34x66.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/35 Cloud Temple/TC_Cloud Temple_Free_34x66.jpg)
+    - **dimensions**: 4760 × 9240 px
+    - **filesize**: 7.99 MB (8378564 bytes)
+  - [36 Dryads Lair/TC_Dryad Lair 01 Ritual Site Fae_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/36 Dryads Lair/TC_Dryad Lair 01 Ritual Site Fae_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 3.07 MB (3222124 bytes)
+  - [36 Dryads Lair/TC_Dryad Lair 02 Treetop_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/36 Dryads Lair/TC_Dryad Lair 02 Treetop_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 3.40 MB (3567378 bytes)
+  - [36 Dryads Lair/TC_Dryad Lair_Free_34x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/36 Dryads Lair/TC_Dryad Lair_Free_34x44.jpg)
+    - **dimensions**: 4760 × 6160 px
+    - **filesize**: 6.33 MB (6642143 bytes)
+  - [37 Phase Spider Lair/TC_Phase Spider Lair 01 Entrance_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/37 Phase Spider Lair/TC_Phase Spider Lair 01 Entrance_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 3.31 MB (3468439 bytes)
+  - [37 Phase Spider Lair/TC_Phase Spider Lair 02 Side Chambers_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/37 Phase Spider Lair/TC_Phase Spider Lair 02 Side Chambers_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 2.64 MB (2768037 bytes)
+  - [37 Phase Spider Lair/TC_Phase Spider Lair 03 Pit_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/37 Phase Spider Lair/TC_Phase Spider Lair 03 Pit_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 2.30 MB (2409689 bytes)
+  - [37 Phase Spider Lair/TC_Phase Spider Lair_Free_34x66.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/37 Phase Spider Lair/TC_Phase Spider Lair_Free_34x66.jpg)
+    - **dimensions**: 4760 × 9240 px
+    - **filesize**: 8.08 MB (8475386 bytes)
+  - [38 Aboleth Lair/TC_Aboleth Lair 01 Ruins_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/38 Aboleth Lair/TC_Aboleth Lair 01 Ruins_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 2.95 MB (3089039 bytes)
+  - [38 Aboleth Lair/TC_Aboleth Lair 02 Tunnels_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/38 Aboleth Lair/TC_Aboleth Lair 02 Tunnels_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 2.16 MB (2261702 bytes)
+  - [38 Aboleth Lair/TC_Aboleth Lair 03 Shrine_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/38 Aboleth Lair/TC_Aboleth Lair 03 Shrine_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 2.41 MB (2526908 bytes)
+  - [38 Aboleth Lair/TC_Aboleth Lair_Free_34x66.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/38 Aboleth Lair/TC_Aboleth Lair_Free_34x66.jpg)
+    - **dimensions**: 4760 × 9240 px
+    - **filesize**: 7.37 MB (7726758 bytes)
+  - [39 Medusa Lair/TC_Medusa Lair 01 Tidal Cavern_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/39 Medusa Lair/TC_Medusa Lair 01 Tidal Cavern_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 2.83 MB (2965330 bytes)
+  - [39 Medusa Lair/TC_Medusa Lair 02 Temple Ground_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/39 Medusa Lair/TC_Medusa Lair 02 Temple Ground_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 3.79 MB (3978039 bytes)
+  - [39 Medusa Lair/TC_Medusa Lair 03 Roof_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/39 Medusa Lair/TC_Medusa Lair 03 Roof_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 3.92 MB (4113960 bytes)
+  - [39 Medusa Lair/TC_Medusa Lair_Free_34x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/39 Medusa Lair/TC_Medusa Lair_Free_34x44.jpg)
+    - **dimensions**: 4760 × 6160 px
+    - **filesize**: 6.52 MB (6832878 bytes)
+  - [40 Sphinx Lair/TC_Sphinx Lair 01 Entrance_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/40 Sphinx Lair/TC_Sphinx Lair 01 Entrance_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 3.62 MB (3792579 bytes)
+  - [40 Sphinx Lair/TC_Sphinx Lair 02 Balcony_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/40 Sphinx Lair/TC_Sphinx Lair 02 Balcony_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 3.65 MB (3831074 bytes)
+  - [40 Sphinx Lair/TC_Sphinx Lair 03 Overlook_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/40 Sphinx Lair/TC_Sphinx Lair 03 Overlook_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 3.65 MB (3824269 bytes)
+  - [40 Sphinx Lair/TC_Sphinx Lair_Free_34x66.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Hideouts & Lairs - Free/40 Sphinx Lair/TC_Sphinx Lair_Free_34x66.jpg)
+    - **dimensions**: 4760 × 9240 px
+    - **filesize**: 10.67 MB (11183127 bytes)
+- [High Seas - Free](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/)
+  - [01 Sinbarr Island Town Map/TC_Sinbarr Island_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/01 Sinbarr Island Town Map/TC_Sinbarr Island_Free.jpg)
+    - **dimensions**: 3508 × 2480 px
+    - **filesize**: 2.94 MB (3086857 bytes)
+  - [02 Endless Horizon Airship & Galleon/TC_Airship 01_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/02 Endless Horizon Airship & Galleon/TC_Airship 01_Free.jpg)
+    - **dimensions**: 4176 × 1584 px
+    - **filesize**: 4.24 MB (4447849 bytes)
+  - [02 Endless Horizon Airship & Galleon/TC_Galleon 01_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/02 Endless Horizon Airship & Galleon/TC_Galleon 01_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 3.71 MB (3894137 bytes)
+  - [03 Arcane Lighthouse/TC_Arcane Lighthouse 01 Cellar Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/03 Arcane Lighthouse/TC_Arcane Lighthouse 01 Cellar Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.70 MB (734849 bytes)
+  - [03 Arcane Lighthouse/TC_Arcane Lighthouse 02 Living Quarters Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/03 Arcane Lighthouse/TC_Arcane Lighthouse 02 Living Quarters Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.79 MB (833257 bytes)
+  - [03 Arcane Lighthouse/TC_Arcane Lighthouse 03 Artificers Workshop Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/03 Arcane Lighthouse/TC_Arcane Lighthouse 03 Artificers Workshop Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.83 MB (868634 bytes)
+  - [03 Arcane Lighthouse/TC_Arcane Lighthouse 04 Stairs Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/03 Arcane Lighthouse/TC_Arcane Lighthouse 04 Stairs Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.83 MB (873139 bytes)
+  - [03 Arcane Lighthouse/TC_Arcane Lighthouse 05 Viewing Platform Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/03 Arcane Lighthouse/TC_Arcane Lighthouse 05 Viewing Platform Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.83 MB (868309 bytes)
+  - [03 Arcane Lighthouse/TC_Arcane Lighthouse 06 Crystal Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/03 Arcane Lighthouse/TC_Arcane Lighthouse 06 Crystal Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.85 MB (892531 bytes)
+  - [03 Arcane Lighthouse/TC_Arcane Lighthouse Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/03 Arcane Lighthouse/TC_Arcane Lighthouse Free.jpg)
+    - **dimensions**: 1584 × 7344 px
+    - **filesize**: 4.71 MB (4941812 bytes)
+  - [04 Storms Call Airship & Galleon/TC_The Storms Call_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/04 Storms Call Airship & Galleon/TC_The Storms Call_Free.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 3.95 MB (4143558 bytes)
+  - [05 Skull Cove/TC_Skull Cove 01 Dock_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/05 Skull Cove/TC_Skull Cove 01 Dock_Free.jpg)
+    - **dimensions**: 1584 × 2520 px
+    - **filesize**: 1.42 MB (1490405 bytes)
+  - [05 Skull Cove/TC_Skull Cove 02 Tavern_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/05 Skull Cove/TC_Skull Cove 02 Tavern_Free.jpg)
+    - **dimensions**: 1584 × 2520 px
+    - **filesize**: 1.44 MB (1511609 bytes)
+  - [05 Skull Cove/TC_Skull Cove 03 Clifftop_Key.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/05 Skull Cove/TC_Skull Cove 03 Clifftop_Key.jpg)
+    - **dimensions**: 1584 × 2520 px
+    - **filesize**: 1.46 MB (1535801 bytes)
+  - [05 Skull Cove/TC_Skull Cove_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/05 Skull Cove/TC_Skull Cove_Free.jpg)
+    - **dimensions**: 4752 × 2520 px
+    - **filesize**: 4.29 MB (4496326 bytes)
+  - [06 Viking Ships/TC_Viking Ships 01 Longship_Free_11x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/06 Viking Ships/TC_Viking Ships 01 Longship_Free_11x17.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 1.18 MB (1236148 bytes)
+  - [06 Viking Ships/TC_Viking Ships 02 Cargo Ship_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/06 Viking Ships/TC_Viking Ships 02 Cargo Ship_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.24 MB (2350840 bytes)
+  - [06 Viking Ships/TC_Viking Ships 03 Cog_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/06 Viking Ships/TC_Viking Ships 03 Cog_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.29 MB (2405249 bytes)
+  - [07 Maebelle Riverboat/TC_Riverboat 01 Engine Room_Free_34x24.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/07 Maebelle Riverboat/TC_Riverboat 01 Engine Room_Free_34x24.jpg)
+    - **dimensions**: 4760 × 3360 px
+    - **filesize**: 3.59 MB (3765082 bytes)
+  - [07 Maebelle Riverboat/TC_Riverboat 02 Dining Room_Free_34x24.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/07 Maebelle Riverboat/TC_Riverboat 02 Dining Room_Free_34x24.jpg)
+    - **dimensions**: 4760 × 3360 px
+    - **filesize**: 3.54 MB (3711322 bytes)
+  - [07 Maebelle Riverboat/TC_Riverboat 03 Cabins_Free_34x24.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/07 Maebelle Riverboat/TC_Riverboat 03 Cabins_Free_34x24.jpg)
+    - **dimensions**: 4760 × 3360 px
+    - **filesize**: 3.30 MB (3458834 bytes)
+  - [07 Maebelle Riverboat/TC_Riverboat 04 Helm_Free_34x24.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/07 Maebelle Riverboat/TC_Riverboat 04 Helm_Free_34x24.jpg)
+    - **dimensions**: 4760 × 3360 px
+    - **filesize**: 3.42 MB (3581198 bytes)
+  - [07 Maebelle Riverboat/TC_Riverboat_Free_34x96.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/07 Maebelle Riverboat/TC_Riverboat_Free_34x96.jpg)
+    - **dimensions**: 2380 × 6720 px
+    - **filesize**: 4.68 MB (4910393 bytes)
+  - [08 Trireme/TC_Trireme 01 Oars_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/08 Trireme/TC_Trireme 01 Oars_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 2.76 MB (2890679 bytes)
+  - [08 Trireme/TC_Trireme 02 Deck_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/08 Trireme/TC_Trireme 02 Deck_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 2.74 MB (2871679 bytes)
+  - [08 Trireme/TC_Trireme 03 Sails_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/08 Trireme/TC_Trireme 03 Sails_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 2.88 MB (3017044 bytes)
+  - [08 Trireme/TC_Trireme_Free_34x66.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/08 Trireme/TC_Trireme_Free_34x66.jpg)
+    - **dimensions**: 4760 × 9240 px
+    - **filesize**: 8.23 MB (8630664 bytes)
+  - [09 Atakebune/TC_Atakebune 01 Cargo Hold_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/09 Atakebune/TC_Atakebune 01 Cargo Hold_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 4.23 MB (4435562 bytes)
+  - [09 Atakebune/TC_Atakebune 02 Oardeck_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/09 Atakebune/TC_Atakebune 02 Oardeck_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 4.40 MB (4617559 bytes)
+  - [09 Atakebune/TC_Atakebune 03 Gundeck_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/09 Atakebune/TC_Atakebune 03 Gundeck_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 4.32 MB (4531249 bytes)
+  - [09 Atakebune/TC_Atakebune 04 Top Deck_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/09 Atakebune/TC_Atakebune 04 Top Deck_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 4.65 MB (4877150 bytes)
+  - [09 Atakebune/TC_Atakebune 05 Roof_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/09 Atakebune/TC_Atakebune 05 Roof_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 4.44 MB (4651778 bytes)
+  - [09 Atakebune/TC_Atakebune_Free_44x170.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/09 Atakebune/TC_Atakebune_Free_44x170.jpg)
+    - **dimensions**: 3080 × 11900 px
+    - **filesize**: 7.40 MB (7760359 bytes)
+  - [10 Geobukseon/TC_Geobukseon 01 Lower Deck_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/10 Geobukseon/TC_Geobukseon 01 Lower Deck_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 2.44 MB (2557110 bytes)
+  - [10 Geobukseon/TC_Geobukseon 02 Gun Deck_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/10 Geobukseon/TC_Geobukseon 02 Gun Deck_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 2.48 MB (2603865 bytes)
+  - [10 Geobukseon/TC_Geobukseon 03 Upper Deck_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/10 Geobukseon/TC_Geobukseon 03 Upper Deck_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 2.41 MB (2529331 bytes)
+  - [10 Geobukseon/TC_Geobukseon 04 Armoured Roof_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/10 Geobukseon/TC_Geobukseon 04 Armoured Roof_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 2.39 MB (2501501 bytes)
+  - [10 Geobukseon/TC_Geobukseon_Free_34x88.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/10 Geobukseon/TC_Geobukseon_Free_34x88.jpg)
+    - **dimensions**: 4760 × 12320 px
+    - **filesize**: 9.60 MB (10070558 bytes)
+  - [11 Chain Ferry/TC_Chain Ferry 01 Deck_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/11 Chain Ferry/TC_Chain Ferry 01 Deck_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 4.25 MB (4461400 bytes)
+  - [11 Chain Ferry/TC_Chain Ferry 02 Canopy_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/11 Chain Ferry/TC_Chain Ferry 02 Canopy_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 4.16 MB (4366799 bytes)
+  - [11 Chain Ferry/TC_Chain Ferry_Free_34x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/11 Chain Ferry/TC_Chain Ferry_Free_34x44.jpg)
+    - **dimensions**: 4760 × 6160 px
+    - **filesize**: 7.14 MB (7488602 bytes)
+  - [12 Schooner/TC_Schooner 01 Lower Deck_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/12 Schooner/TC_Schooner 01 Lower Deck_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 4.47 MB (4687836 bytes)
+  - [12 Schooner/TC_Schooner 02 Main Deck_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/12 Schooner/TC_Schooner 02 Main Deck_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 4.55 MB (4767325 bytes)
+  - [12 Schooner/TC_Schooner 03 Sails_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/12 Schooner/TC_Schooner 03 Sails_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 4.54 MB (4765006 bytes)
+  - [12 Schooner/TC_Schooner_Free_34x66.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/12 Schooner/TC_Schooner_Free_34x66.jpg)
+    - **dimensions**: 4760 × 9240 px
+    - **filesize**: 13.51 MB (14163412 bytes)
+  - [13 Man O War/TC_Man O War 01 Cargo_Free_66x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/13 Man O War/TC_Man O War 01 Cargo_Free_66x34.jpg)
+    - **dimensions**: 9240 × 4760 px
+    - **filesize**: 6.40 MB (6705811 bytes)
+  - [13 Man O War/TC_Man O War 02 Orlop Deck_Free_66x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/13 Man O War/TC_Man O War 02 Orlop Deck_Free_66x34.jpg)
+    - **dimensions**: 9240 × 4760 px
+    - **filesize**: 6.36 MB (6673976 bytes)
+  - [13 Man O War/TC_Man O War 03 Lower Gun Deck_Free_66x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/13 Man O War/TC_Man O War 03 Lower Gun Deck_Free_66x34.jpg)
+    - **dimensions**: 9240 × 4760 px
+    - **filesize**: 6.34 MB (6651049 bytes)
+  - [13 Man O War/TC_Man O War 04 Upper Gun Deck_Free_66x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/13 Man O War/TC_Man O War 04 Upper Gun Deck_Free_66x34.jpg)
+    - **dimensions**: 9240 × 4760 px
+    - **filesize**: 6.36 MB (6666149 bytes)
+  - [13 Man O War/TC_Man O War 05 Main Deck_Free_66x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/13 Man O War/TC_Man O War 05 Main Deck_Free_66x34.jpg)
+    - **dimensions**: 9240 × 4760 px
+    - **filesize**: 6.32 MB (6623205 bytes)
+  - [13 Man O War/TC_Man O War 06 Quarter Deck_Free_66x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/13 Man O War/TC_Man O War 06 Quarter Deck_Free_66x34.jpg)
+    - **dimensions**: 9240 × 4760 px
+    - **filesize**: 6.42 MB (6728600 bytes)
+  - [13 Man O War/TC_Man O War 07 Sails_Free_66x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/13 Man O War/TC_Man O War 07 Sails_Free_66x34.jpg)
+    - **dimensions**: 9240 × 4760 px
+    - **filesize**: 6.88 MB (7213448 bytes)
+  - [13 Man O War/TC_Man O War_Free_66x142.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/High Seas - Free/13 Man O War/TC_Man O War_Free_66x142.jpg)
+    - **dimensions**: 4620 × 9940 px
+    - **filesize**: 9.93 MB (10413566 bytes)
+- [Iido Feudal Japanese Town Complete - Free](/Users/grimes/Documents/dnd/maps/tom-cartos/Iido Feudal Japanese Town Complete - Free/)
+  - [00 Town Map/TC_Iido Town Map Grid_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Iido Feudal Japanese Town Complete - Free/00 Town Map/TC_Iido Town Map Grid_Free.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 2.77 MB (2905160 bytes)
+  - [00 Town Map/TC_Iido Town Map_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Iido Feudal Japanese Town Complete - Free/00 Town Map/TC_Iido Town Map_Free.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 2.67 MB (2798373 bytes)
+  - [01 Folk House/TC_Folk House 01 Ground Floor Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Iido Feudal Japanese Town Complete - Free/01 Folk House/TC_Folk House 01 Ground Floor Night_Free.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 0.94 MB (981901 bytes)
+  - [01 Folk House/TC_Folk House 01 Ground Floor Snow_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Iido Feudal Japanese Town Complete - Free/01 Folk House/TC_Folk House 01 Ground Floor Snow_Free.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 1.36 MB (1424657 bytes)
+  - [01 Folk House/TC_Folk House 01 Ground Floor_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Iido Feudal Japanese Town Complete - Free/01 Folk House/TC_Folk House 01 Ground Floor_Free.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 1.21 MB (1270694 bytes)
+  - [01 Folk House/TC_Folk House 02 Roof Night_Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Iido Feudal Japanese Town Complete - Free/01 Folk House/TC_Folk House 02 Roof Night_Grid.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 1.36 MB (1422665 bytes)
+  - [01 Folk House/TC_Folk House 02 Roof Snow_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Iido Feudal Japanese Town Complete - Free/01 Folk House/TC_Folk House 02 Roof Snow_Free.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 1.42 MB (1491173 bytes)
+  - [01 Folk House/TC_Folk House 02 Roof_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Iido Feudal Japanese Town Complete - Free/01 Folk House/TC_Folk House 02 Roof_Free.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 1.71 MB (1794364 bytes)
+  - [01 Folk House/TC_Folk House Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Iido Feudal Japanese Town Complete - Free/01 Folk House/TC_Folk House Night_Free.jpg)
+    - **dimensions**: 1224 × 1584 px
+    - **filesize**: 0.62 MB (652869 bytes)
+  - [01 Folk House/TC_Folk House Snow_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Iido Feudal Japanese Town Complete - Free/01 Folk House/TC_Folk House Snow_Free.jpg)
+    - **dimensions**: 1224 × 1584 px
+    - **filesize**: 0.90 MB (947059 bytes)
+  - [01 Folk House/TC_Folk House_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Iido Feudal Japanese Town Complete - Free/01 Folk House/TC_Folk House_Free.jpg)
+    - **dimensions**: 1224 × 1584 px
+    - **filesize**: 0.80 MB (841855 bytes)
+  - [05 Hetmans House/TC_Hetmans House 01 Ground Floor_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Iido Feudal Japanese Town Complete - Free/05 Hetmans House/TC_Hetmans House 01 Ground Floor_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.70 MB (1780147 bytes)
+  - [05 Hetmans House/TC_Hetmans House 02 Roof_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Iido Feudal Japanese Town Complete - Free/05 Hetmans House/TC_Hetmans House 02 Roof_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.49 MB (1563214 bytes)
+  - [05 Hetmans House/TC_Hetmans House_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Iido Feudal Japanese Town Complete - Free/05 Hetmans House/TC_Hetmans House_Free.jpg)
+    - **dimensions**: 1584 × 2448 px
+    - **filesize**: 3.17 MB (3323308 bytes)
+  - [07 Tea House/TC_Tea House 01 Ground Floor_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Iido Feudal Japanese Town Complete - Free/07 Tea House/TC_Tea House 01 Ground Floor_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.95 MB (2048834 bytes)
+  - [07 Tea House/TC_Tea House 02 Roof_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Iido Feudal Japanese Town Complete - Free/07 Tea House/TC_Tea House 02 Roof_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.74 MB (1826423 bytes)
+  - [07 Tea House/TC_Tea House_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Iido Feudal Japanese Town Complete - Free/07 Tea House/TC_Tea House_Free.jpg)
+    - **dimensions**: 1584 × 2448 px
+    - **filesize**: 3.67 MB (3849291 bytes)
+  - [09 Inn & Bath House/TC_Inn & Bath House 01 Ground Floor_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Iido Feudal Japanese Town Complete - Free/09 Inn & Bath House/TC_Inn & Bath House 01 Ground Floor_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 3.38 MB (3547110 bytes)
+  - [09 Inn & Bath House/TC_Inn & Bath House 02 Upper Floor_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Iido Feudal Japanese Town Complete - Free/09 Inn & Bath House/TC_Inn & Bath House 02 Upper Floor_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 3.31 MB (3473490 bytes)
+  - [09 Inn & Bath House/TC_Inn & Bath House 03 Roof_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Iido Feudal Japanese Town Complete - Free/09 Inn & Bath House/TC_Inn & Bath House 03 Roof_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 3.01 MB (3161132 bytes)
+  - [09 Inn & Bath House/TC_Inn & Bath House_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Iido Feudal Japanese Town Complete - Free/09 Inn & Bath House/TC_Inn & Bath House_Free.jpg)
+    - **dimensions**: 2448 × 4752 px
+    - **filesize**: 9.68 MB (10153455 bytes)
+  - [10 Pagoda/TC_Pagoda 01 Ground Level_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Iido Feudal Japanese Town Complete - Free/10 Pagoda/TC_Pagoda 01 Ground Level_Free.jpg)
+    - **dimensions**: 1584 × 2448 px
+    - **filesize**: 1.95 MB (2048687 bytes)
+  - [10 Pagoda/TC_Pagoda 02 First Floor_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Iido Feudal Japanese Town Complete - Free/10 Pagoda/TC_Pagoda 02 First Floor_Free.jpg)
+    - **dimensions**: 1584 × 2448 px
+    - **filesize**: 2.04 MB (2137745 bytes)
+  - [10 Pagoda/TC_Pagoda 03 Second Floor_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Iido Feudal Japanese Town Complete - Free/10 Pagoda/TC_Pagoda 03 Second Floor_Free.jpg)
+    - **dimensions**: 1584 × 2448 px
+    - **filesize**: 1.98 MB (2079967 bytes)
+  - [10 Pagoda/TC_Pagoda 04 Third Floor_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Iido Feudal Japanese Town Complete - Free/10 Pagoda/TC_Pagoda 04 Third Floor_Free.jpg)
+    - **dimensions**: 1584 × 2448 px
+    - **filesize**: 1.93 MB (2024364 bytes)
+  - [10 Pagoda/TC_Pagoda 05 Top Floor_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Iido Feudal Japanese Town Complete - Free/10 Pagoda/TC_Pagoda 05 Top Floor_Free.jpg)
+    - **dimensions**: 1584 × 2448 px
+    - **filesize**: 1.94 MB (2032820 bytes)
+  - [10 Pagoda/TC_Pagoda 06 Roof_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Iido Feudal Japanese Town Complete - Free/10 Pagoda/TC_Pagoda 06 Roof_Free.jpg)
+    - **dimensions**: 1584 × 2448 px
+    - **filesize**: 1.97 MB (2062009 bytes)
+  - [10 Pagoda/TC_Pagoda_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Iido Feudal Japanese Town Complete - Free/10 Pagoda/TC_Pagoda_Free.jpg)
+    - **dimensions**: 4752 × 4896 px
+    - **filesize**: 11.69 MB (12261022 bytes)
+  - [11 Castle/TC_Japanese Castle 01 Throne Room_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Iido Feudal Japanese Town Complete - Free/11 Castle/TC_Japanese Castle 01 Throne Room_Free.jpg)
+    - **dimensions**: 3600 × 2880 px
+    - **filesize**: 3.73 MB (3907163 bytes)
+  - [11 Castle/TC_Japanese Castle 02 Councillors Chambers_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Iido Feudal Japanese Town Complete - Free/11 Castle/TC_Japanese Castle 02 Councillors Chambers_Free.jpg)
+    - **dimensions**: 3600 × 2880 px
+    - **filesize**: 3.57 MB (3748590 bytes)
+  - [11 Castle/TC_Japanese Castle 03 Roof_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Iido Feudal Japanese Town Complete - Free/11 Castle/TC_Japanese Castle 03 Roof_Free.jpg)
+    - **dimensions**: 3600 × 2880 px
+    - **filesize**: 3.18 MB (3330363 bytes)
+  - [11 Castle/TC_Japanese Castle_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Iido Feudal Japanese Town Complete - Free/11 Castle/TC_Japanese Castle_Free.jpg)
+    - **dimensions**: 3600 × 8640 px
+    - **filesize**: 10.43 MB (10935033 bytes)
+- [Inns Taverns & Hotels - Free](/Users/grimes/Documents/dnd/maps/tom-cartos/Inns Taverns & Hotels - Free/)
+  - [01 Silver Gauntlet Tavern/TC_SIlver Gauntlet Tavern Interior Scene_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Inns Taverns & Hotels - Free/01 Silver Gauntlet Tavern/TC_SIlver Gauntlet Tavern Interior Scene_Free.jpg)
+    - **dimensions**: 1920 × 974 px
+    - **filesize**: 1.46 MB (1528070 bytes)
+  - [01 Silver Gauntlet Tavern/TC_Silver Gauntlet 01 Bar_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Inns Taverns & Hotels - Free/01 Silver Gauntlet Tavern/TC_Silver Gauntlet 01 Bar_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 2.32 MB (2429570 bytes)
+  - [01 Silver Gauntlet Tavern/TC_Silver Gauntlet 02 Entrance_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Inns Taverns & Hotels - Free/01 Silver Gauntlet Tavern/TC_Silver Gauntlet 02 Entrance_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 3.22 MB (3371573 bytes)
+  - [01 Silver Gauntlet Tavern/TC_Silver Gauntlet_Free_34x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Inns Taverns & Hotels - Free/01 Silver Gauntlet Tavern/TC_Silver Gauntlet_Free_34x44.jpg)
+    - **dimensions**: 4760 × 6160 px
+    - **filesize**: 5.46 MB (5726617 bytes)
+  - [02 Crossed Arms Inn/TC_Crossed Arms 01 Crossroads_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Inns Taverns & Hotels - Free/02 Crossed Arms Inn/TC_Crossed Arms 01 Crossroads_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 5.53 MB (5794719 bytes)
+  - [02 Crossed Arms Inn/TC_Crossed Arms 02 Saloon_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Inns Taverns & Hotels - Free/02 Crossed Arms Inn/TC_Crossed Arms 02 Saloon_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 5.56 MB (5833271 bytes)
+  - [02 Crossed Arms Inn/TC_Crossed Arms 03 Rooms_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Inns Taverns & Hotels - Free/02 Crossed Arms Inn/TC_Crossed Arms 03 Rooms_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 5.81 MB (6095065 bytes)
+  - [02 Crossed Arms Inn/TC_Crossed Arms 04 Rooftop_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Inns Taverns & Hotels - Free/02 Crossed Arms Inn/TC_Crossed Arms 04 Rooftop_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 5.56 MB (5826927 bytes)
+  - [02 Crossed Arms Inn/TC_Crossed Arms Inn Exterior Scene_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Inns Taverns & Hotels - Free/02 Crossed Arms Inn/TC_Crossed Arms Inn Exterior Scene_Free.jpg)
+    - **dimensions**: 1920 × 974 px
+    - **filesize**: 1.68 MB (1756663 bytes)
+  - [02 Crossed Arms Inn/TC_Crossed Arms_Free_44x102.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Inns Taverns & Hotels - Free/02 Crossed Arms Inn/TC_Crossed Arms_Free_44x102.jpg)
+    - **dimensions**: 3080 × 7140 px
+    - **filesize**: 5.29 MB (5542575 bytes)
+  - [03 Inn the Mountain/TC_Inn the Mountain 01 Great Hall_Free_22x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Inns Taverns & Hotels - Free/03 Inn the Mountain/TC_Inn the Mountain 01 Great Hall_Free_22x34.jpg)
+    - **dimensions**: 3080 × 4760 px
+    - **filesize**: 2.47 MB (2591468 bytes)
+  - [04 Snowed Inn/TC_Snowed Inn 01 Thermal Spring_Free_22x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Inns Taverns & Hotels - Free/04 Snowed Inn/TC_Snowed Inn 01 Thermal Spring_Free_22x34.jpg)
+    - **dimensions**: 3080 × 4760 px
+    - **filesize**: 3.00 MB (3150545 bytes)
+  - [04 Snowed Inn/TC_Snowed Inn 02 Snow Drifts_Free_22x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Inns Taverns & Hotels - Free/04 Snowed Inn/TC_Snowed Inn 02 Snow Drifts_Free_22x34.jpg)
+    - **dimensions**: 3080 × 4760 px
+    - **filesize**: 3.17 MB (3320351 bytes)
+  - [04 Snowed Inn/TC_Snowed Inn_Free_22x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Inns Taverns & Hotels - Free/04 Snowed Inn/TC_Snowed Inn_Free_22x44.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 6.07 MB (6362744 bytes)
+- [Into The Wilds - Free](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/)
+  - [Castles & Keeps 02 - Free/TC_ItW Castles 05 Military Camp_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Castles & Keeps 02 - Free/TC_ItW Castles 05 Military Camp_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.83 MB (2970940 bytes)
+  - [Castles & Keeps 02 - Free/TC_ItW Castles 06 Canyon Gateway_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Castles & Keeps 02 - Free/TC_ItW Castles 06 Canyon Gateway_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.69 MB (2825291 bytes)
+  - [Castles & Keeps 02 - Free/TC_ItW Castles 07 Fortified Bridge_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Castles & Keeps 02 - Free/TC_ItW Castles 07 Fortified Bridge_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.58 MB (2709290 bytes)
+  - [Castles & Keeps 02 - Free/TC_ItW Castles 08 Hilltop Pallisade Camp_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Castles & Keeps 02 - Free/TC_ItW Castles 08 Hilltop Pallisade Camp_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.87 MB (3014538 bytes)
+  - [ITW Ruins Tactical Tiles 01 - Free Version/ItW Ruins Tactical Tiles Example Layout_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ITW Ruins Tactical Tiles 01 - Free Version/ItW Ruins Tactical Tiles Example Layout_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 5.36 MB (5617030 bytes)
+  - [ITW Ruins Tactical Tiles 01 - Free Version/TC_ItW Ruins Tactical Tile 01_10x6.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ITW Ruins Tactical Tiles 01 - Free Version/TC_ItW Ruins Tactical Tile 01_10x6.png)
+    - **dimensions**: 1400 × 840 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 1.35 MB (1412558 bytes)
+  - [ITW Ruins Tactical Tiles 01 - Free Version/TC_ItW Ruins Tactical Tile 05_10x8.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ITW Ruins Tactical Tiles 01 - Free Version/TC_ItW Ruins Tactical Tile 05_10x8.png)
+    - **dimensions**: 1400 × 1120 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 2.30 MB (2415287 bytes)
+  - [ITW Ruins Tactical Tiles 01 - Free Version/TC_ItW Ruins Tactical Tile 07_7x6.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ITW Ruins Tactical Tiles 01 - Free Version/TC_ItW Ruins Tactical Tile 07_7x6.png)
+    - **dimensions**: 980 × 840 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 1.02 MB (1073815 bytes)
+  - [ITW Ruins Tactical Tiles 01 - Free Version/TC_ItW Ruins Tactical Tile 09_13x7.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ITW Ruins Tactical Tiles 01 - Free Version/TC_ItW Ruins Tactical Tile 09_13x7.png)
+    - **dimensions**: 1820 × 980 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 1.77 MB (1853052 bytes)
+  - [ITW Ruins Tactical Tiles 01 - Free Version/TC_ItW Ruins Tactical Tile 18_4x6.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ITW Ruins Tactical Tiles 01 - Free Version/TC_ItW Ruins Tactical Tile 18_4x6.png)
+    - **dimensions**: 560 × 840 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.54 MB (566394 bytes)
+  - [Into The Wilds Mountains 01 - Free/TC_ItW Mountains 02 Guarded Path_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into The Wilds Mountains 01 - Free/TC_ItW Mountains 02 Guarded Path_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.63 MB (1705457 bytes)
+  - [Into The Wilds Mountains 01 - Free/TC_ItW Mountains 03 Cave Entrance_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into The Wilds Mountains 01 - Free/TC_ItW Mountains 03 Cave Entrance_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.55 MB (1629125 bytes)
+  - [Into The Wilds Mountains 01 - Free/TC_ItW Mountains 04 Crevasse Lower_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into The Wilds Mountains 01 - Free/TC_ItW Mountains 04 Crevasse Lower_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.30 MB (1364950 bytes)
+  - [Into The Wilds Mountains 01 - Free/TC_ItW Mountains 04 Crevasse_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into The Wilds Mountains 01 - Free/TC_ItW Mountains 04 Crevasse_Free.jpg)
+    - **dimensions**: 1584 × 2448 px
+    - **filesize**: 2.71 MB (2836479 bytes)
+  - [Into The Wilds Mountains 01 - Free/TC_ItW Mountains 05 Crevasse Upper_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into The Wilds Mountains 01 - Free/TC_ItW Mountains 05 Crevasse Upper_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.48 MB (1547863 bytes)
+  - [Into The Wilds Mountains 01 - Free/TC_ItW Mountains 05 Mountains Edge_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into The Wilds Mountains 01 - Free/TC_ItW Mountains 05 Mountains Edge_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.54 MB (1614795 bytes)
+  - [Into the Wilds Coastal 01 - Free/TC_ItW Coastal 01 Smugglers Cave_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Coastal 01 - Free/TC_ItW Coastal 01 Smugglers Cave_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.91 MB (952222 bytes)
+  - [Into the Wilds Coastal 01 - Free/TC_ItW Coastal 02 Hidden Bay_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Coastal 01 - Free/TC_ItW Coastal 02 Hidden Bay_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.08 MB (1135444 bytes)
+  - [Into the Wilds Coastal 01 - Free/TC_ItW Coastal 03 Long Shore Wreck_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Coastal 01 - Free/TC_ItW Coastal 03 Long Shore Wreck_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.21 MB (1272377 bytes)
+  - [Into the Wilds Coastal 01 - Free/TC_ItW Coastal 04 Estuary_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Coastal 01 - Free/TC_ItW Coastal 04 Estuary_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.07 MB (1118949 bytes)
+  - [Into the Wilds Coastal 01 - Free/TC_ItW Coastal 05 Reef Island_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Coastal 01 - Free/TC_ItW Coastal 05 Reef Island_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.12 MB (1178273 bytes)
+  - [Into the Wilds Desert 01 - Free/TC_ItW Desert 01 Arid Sands Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Desert 01 - Free/TC_ItW Desert 01 Arid Sands Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.27 MB (1333838 bytes)
+  - [Into the Wilds Desert 01 - Free/TC_ItW Desert 01 Arid Sands_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Desert 01 - Free/TC_ItW Desert 01 Arid Sands_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.11 MB (1165682 bytes)
+  - [Into the Wilds Desert 01 - Free/TC_ItW Desert 02 Dunes Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Desert 01 - Free/TC_ItW Desert 02 Dunes Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.92 MB (969081 bytes)
+  - [Into the Wilds Desert 01 - Free/TC_ItW Desert 02 Dunes_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Desert 01 - Free/TC_ItW Desert 02 Dunes_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.01 MB (1064080 bytes)
+  - [Into the Wilds Desert 01 - Free/TC_ItW Desert 03 Oasis Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Desert 01 - Free/TC_ItW Desert 03 Oasis Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.30 MB (1359883 bytes)
+  - [Into the Wilds Desert 01 - Free/TC_ItW Desert 03 Oasis_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Desert 01 - Free/TC_ItW Desert 03 Oasis_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.23 MB (1294886 bytes)
+  - [Into the Wilds Desert 01 - Free/TC_ItW Desert 04 Canyon Crossing Bridge Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Desert 01 - Free/TC_ItW Desert 04 Canyon Crossing Bridge Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.98 MB (1027501 bytes)
+  - [Into the Wilds Desert 01 - Free/TC_ItW Desert 04 Canyon Crossing Bridge_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Desert 01 - Free/TC_ItW Desert 04 Canyon Crossing Bridge_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.96 MB (1010951 bytes)
+  - [Into the Wilds Desert 01 - Free/TC_ItW Desert 06 Boneyard Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Desert 01 - Free/TC_ItW Desert 06 Boneyard Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.11 MB (1167457 bytes)
+  - [Into the Wilds Desert 01 - Free/TC_ItW Desert 06 Boneyard_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Desert 01 - Free/TC_ItW Desert 06 Boneyard_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.20 MB (1254064 bytes)
+  - [Into the Wilds Desert 01 - Free/TC_ItW Desert 07 Sandworm Nest Mound Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Desert 01 - Free/TC_ItW Desert 07 Sandworm Nest Mound Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.03 MB (1081147 bytes)
+  - [Into the Wilds Desert 01 - Free/TC_ItW Desert 07 Sandworm Nest Mound_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Desert 01 - Free/TC_ItW Desert 07 Sandworm Nest Mound_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.03 MB (1081027 bytes)
+  - [Into the Wilds Desert 01 - Free/TC_ItW Desert 07 Sandworm Nest Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Desert 01 - Free/TC_ItW Desert 07 Sandworm Nest Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.09 MB (1138380 bytes)
+  - [Into the Wilds Desert 01 - Free/TC_ItW Desert 07 Sandworm Nest_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Desert 01 - Free/TC_ItW Desert 07 Sandworm Nest_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.12 MB (1178294 bytes)
+  - [Into the Wilds Desert 01 - Free/TC_ItW Desert 08 Cliff Face Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Desert 01 - Free/TC_ItW Desert 08 Cliff Face Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.07 MB (1116836 bytes)
+  - [Into the Wilds Desert 01 - Free/TC_ItW Desert 08 Cliff Face_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Desert 01 - Free/TC_ItW Desert 08 Cliff Face_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.08 MB (1136603 bytes)
+  - [Into the Wilds Dungeons 01 - Free/TC_ItW Dungeons 01 Entrance Hall_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Dungeons 01 - Free/TC_ItW Dungeons 01 Entrance Hall_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.16 MB (1220266 bytes)
+  - [Into the Wilds Dungeons 01 - Free/TC_ItW Dungeons 02 Crypt_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Dungeons 01 - Free/TC_ItW Dungeons 02 Crypt_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.03 MB (1083042 bytes)
+  - [Into the Wilds Dungeons 01 - Free/TC_ItW Dungeons 03 Endless Stair Bottom_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Dungeons 01 - Free/TC_ItW Dungeons 03 Endless Stair Bottom_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.84 MB (879417 bytes)
+  - [Into the Wilds Dungeons 01 - Free/TC_ItW Dungeons 03 Endless Stair Centre_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Dungeons 01 - Free/TC_ItW Dungeons 03 Endless Stair Centre_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.64 MB (674370 bytes)
+  - [Into the Wilds Dungeons 01 - Free/TC_ItW Dungeons 03 Endless Stair Top Clean_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Dungeons 01 - Free/TC_ItW Dungeons 03 Endless Stair Top Clean_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.68 MB (708225 bytes)
+  - [Into the Wilds Dungeons 01 - Free/TC_ItW Dungeons 03 Endless Stair_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Dungeons 01 - Free/TC_ItW Dungeons 03 Endless Stair_Free.jpg)
+    - **dimensions**: 1584 × 3672 px
+    - **filesize**: 2.10 MB (2202310 bytes)
+  - [Into the Wilds Dungeons 01 - Free/TC_ItW Dungeons 04 Prison & Guard Room_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Dungeons 01 - Free/TC_ItW Dungeons 04 Prison & Guard Room_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.03 MB (1084678 bytes)
+  - [Into the Wilds Dungeons 01 - Free/TC_ItW Dungeons 05 Throne Room_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Dungeons 01 - Free/TC_ItW Dungeons 05 Throne Room_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.21 MB (1267262 bytes)
+  - [Into the Wilds Forest 01 - Free/TC_ItW Forest 01 Forked Path Canopy_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forest 01 - Free/TC_ItW Forest 01 Forked Path Canopy_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.95 MB (998020 bytes)
+  - [Into the Wilds Forest 01 - Free/TC_ItW Forest 01 Forked Path Night Canopy_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forest 01 - Free/TC_ItW Forest 01 Forked Path Night Canopy_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.59 MB (623382 bytes)
+  - [Into the Wilds Forest 01 - Free/TC_ItW Forest 01 Forked Path Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forest 01 - Free/TC_ItW Forest 01 Forked Path Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.52 MB (545360 bytes)
+  - [Into the Wilds Forest 01 - Free/TC_ItW Forest 01 Forked Path_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forest 01 - Free/TC_ItW Forest 01 Forked Path_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.81 MB (844157 bytes)
+  - [Into the Wilds Forest 01 - Free/TC_ItW Forest 02 Bears Cave Canopy Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forest 01 - Free/TC_ItW Forest 02 Bears Cave Canopy Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.50 MB (520282 bytes)
+  - [Into the Wilds Forest 01 - Free/TC_ItW Forest 02 Bears Cave Canopy_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forest 01 - Free/TC_ItW Forest 02 Bears Cave Canopy_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.79 MB (826215 bytes)
+  - [Into the Wilds Forest 01 - Free/TC_ItW Forest 02 Bears Cave Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forest 01 - Free/TC_ItW Forest 02 Bears Cave Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.47 MB (489615 bytes)
+  - [Into the Wilds Forest 01 - Free/TC_ItW Forest 02 Bears Cave_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forest 01 - Free/TC_ItW Forest 02 Bears Cave_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.69 MB (721551 bytes)
+  - [Into the Wilds Forest 01 - Free/TC_ItW Forest 03 Cabin Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forest 01 - Free/TC_ItW Forest 03 Cabin Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.49 MB (517428 bytes)
+  - [Into the Wilds Forest 01 - Free/TC_ItW Forest 03 Cabin Roof Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forest 01 - Free/TC_ItW Forest 03 Cabin Roof Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.53 MB (550927 bytes)
+  - [Into the Wilds Forest 01 - Free/TC_ItW Forest 03 Cabin Roof_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forest 01 - Free/TC_ItW Forest 03 Cabin Roof_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.76 MB (797214 bytes)
+  - [Into the Wilds Forest 01 - Free/TC_ItW Forest 03 Cabin_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forest 01 - Free/TC_ItW Forest 03 Cabin_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.70 MB (731693 bytes)
+  - [Into the Wilds Forest 01 - Free/TC_ItW Forest 04 Temple Ruins Altar Canopy Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forest 01 - Free/TC_ItW Forest 04 Temple Ruins Altar Canopy Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.57 MB (602060 bytes)
+  - [Into the Wilds Forest 01 - Free/TC_ItW Forest 04 Temple Ruins Altar Canopy_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forest 01 - Free/TC_ItW Forest 04 Temple Ruins Altar Canopy_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.84 MB (878180 bytes)
+  - [Into the Wilds Forest 01 - Free/TC_ItW Forest 04 Temple Ruins Altar Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forest 01 - Free/TC_ItW Forest 04 Temple Ruins Altar Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.53 MB (555290 bytes)
+  - [Into the Wilds Forest 01 - Free/TC_ItW Forest 04 Temple Ruins Altar_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forest 01 - Free/TC_ItW Forest 04 Temple Ruins Altar_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.76 MB (801512 bytes)
+  - [Into the Wilds Forest 01 - Free/TC_ItW Forest 04 Temple Ruins Portal Canopy Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forest 01 - Free/TC_ItW Forest 04 Temple Ruins Portal Canopy Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.58 MB (607809 bytes)
+  - [Into the Wilds Forest 01 - Free/TC_ItW Forest 04 Temple Ruins Portal Canopy_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forest 01 - Free/TC_ItW Forest 04 Temple Ruins Portal Canopy_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.84 MB (878299 bytes)
+  - [Into the Wilds Forest 01 - Free/TC_ItW Forest 04 Temple Ruins Portal Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forest 01 - Free/TC_ItW Forest 04 Temple Ruins Portal Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.54 MB (561055 bytes)
+  - [Into the Wilds Forest 01 - Free/TC_ItW Forest 04 Temple Ruins Portal_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forest 01 - Free/TC_ItW Forest 04 Temple Ruins Portal_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.76 MB (802005 bytes)
+  - [Into the Wilds Forest 01 - Free/TC_ItW Forest 05 Fae Pond Canopy Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forest 01 - Free/TC_ItW Forest 05 Fae Pond Canopy Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.69 MB (721116 bytes)
+  - [Into the Wilds Forest 01 - Free/TC_ItW Forest 05 Fae Pond Canopy_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forest 01 - Free/TC_ItW Forest 05 Fae Pond Canopy_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.88 MB (927920 bytes)
+  - [Into the Wilds Forest 01 - Free/TC_ItW Forest 05 Fae Pond Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forest 01 - Free/TC_ItW Forest 05 Fae Pond Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.53 MB (553210 bytes)
+  - [Into the Wilds Forest 01 - Free/TC_ItW Forest 05 Fae Pond_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forest 01 - Free/TC_ItW Forest 05 Fae Pond_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.65 MB (684269 bytes)
+  - [Into the Wilds Forest 01 - Free/TC_ItW Forest 06 Clearing Canopy Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forest 01 - Free/TC_ItW Forest 06 Clearing Canopy Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.64 MB (674333 bytes)
+  - [Into the Wilds Forest 01 - Free/TC_ItW Forest 06 Clearing Canopy_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forest 01 - Free/TC_ItW Forest 06 Clearing Canopy_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.88 MB (924918 bytes)
+  - [Into the Wilds Forest 01 - Free/TC_ItW Forest 06 Clearing Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forest 01 - Free/TC_ItW Forest 06 Clearing Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.48 MB (506728 bytes)
+  - [Into the Wilds Forest 01 - Free/TC_ItW Forest 06 Clearing_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forest 01 - Free/TC_ItW Forest 06 Clearing_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.65 MB (680105 bytes)
+  - [Into the Wilds Forest 01 - Free/TC_ItW Forest 07 Campsite Canopy Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forest 01 - Free/TC_ItW Forest 07 Campsite Canopy Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.64 MB (673151 bytes)
+  - [Into the Wilds Forest 01 - Free/TC_ItW Forest 07 Campsite Canopy_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forest 01 - Free/TC_ItW Forest 07 Campsite Canopy_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.88 MB (926990 bytes)
+  - [Into the Wilds Forest 01 - Free/TC_ItW Forest 07 Campsite Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forest 01 - Free/TC_ItW Forest 07 Campsite Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.48 MB (505553 bytes)
+  - [Into the Wilds Forest 01 - Free/TC_ItW Forest 07 Campsite_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forest 01 - Free/TC_ItW Forest 07 Campsite_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.65 MB (683133 bytes)
+  - [Into the Wilds Forests 02 - Free/TC_ItW Forest 08 Copse Canopy_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forests 02 - Free/TC_ItW Forest 08 Copse Canopy_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.39 MB (1460048 bytes)
+  - [Into the Wilds Forests 02 - Free/TC_ItW Forest 08 Copse_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forests 02 - Free/TC_ItW Forest 08 Copse_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.26 MB (1318059 bytes)
+  - [Into the Wilds Forests 02 - Free/TC_ItW Forest 08 Copse_Free_22x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forests 02 - Free/TC_ItW Forest 08 Copse_Free_22x34.jpg)
+    - **dimensions**: 1584 × 2448 px
+    - **filesize**: 2.57 MB (2697866 bytes)
+  - [Into the Wilds Forests 02 - Free/TC_ItW Forest 09 Blight Woods Webs Night_No Grid_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forests 02 - Free/TC_ItW Forest 09 Blight Woods Webs Night_No Grid_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.97 MB (1013446 bytes)
+  - [Into the Wilds Forests 02 - Free/TC_ItW Forest 10 Lumber Camp Roof_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forests 02 - Free/TC_ItW Forest 10 Lumber Camp Roof_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.24 MB (1295024 bytes)
+  - [Into the Wilds Forests 02 - Free/TC_ItW Forest 10 Lumber Camp_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forests 02 - Free/TC_ItW Forest 10 Lumber Camp_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.22 MB (1283824 bytes)
+  - [Into the Wilds Forests 02 - Free/TC_ItW Forest 10 Lumber Camp_Free_22x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forests 02 - Free/TC_ItW Forest 10 Lumber Camp_Free_22x34.jpg)
+    - **dimensions**: 1584 × 2448 px
+    - **filesize**: 2.39 MB (2500999 bytes)
+  - [Into the Wilds Forests 02 - Free/TC_ItW Forest 11 Forest Fire Phase 1 Night_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forests 02 - Free/TC_ItW Forest 11 Forest Fire Phase 1 Night_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.18 MB (1240336 bytes)
+  - [Into the Wilds Forests 02 - Free/TC_ItW Forest 11 Forest Fire Phase 2 Night_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forests 02 - Free/TC_ItW Forest 11 Forest Fire Phase 2 Night_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.37 MB (1440530 bytes)
+  - [Into the Wilds Forests 02 - Free/TC_ItW Forest 11 Forest Fire Phase 3 Night_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forests 02 - Free/TC_ItW Forest 11 Forest Fire Phase 3 Night_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.58 MB (1652946 bytes)
+  - [Into the Wilds Forests 02 - Free/TC_ItW Forest 11 Forest Fire Phase_Free_22x51.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Forests 02 - Free/TC_ItW Forest 11 Forest Fire Phase_Free_22x51.jpg)
+    - **dimensions**: 1584 × 3672 px
+    - **filesize**: 3.98 MB (4173694 bytes)
+  - [Into the Wilds Houses & Homesteads 01 - Free/TC_Luxury Homes 01_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Houses & Homesteads 01 - Free/TC_Luxury Homes 01_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.84 MB (882228 bytes)
+  - [Into the Wilds Houses & Homesteads 01 - Free/TC_Traders Home 01 Baker_Free_11x8.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Houses & Homesteads 01 - Free/TC_Traders Home 01 Baker_Free_11x8.jpg)
+    - **dimensions**: 792 × 576 px
+    - **filesize**: 0.44 MB (458713 bytes)
+  - [Into the Wilds Houses & Homesteads 01 - Free/TC_Traders Home 04 Healer_Free_11x8.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Houses & Homesteads 01 - Free/TC_Traders Home 04 Healer_Free_11x8.jpg)
+    - **dimensions**: 792 × 576 px
+    - **filesize**: 0.44 MB (458444 bytes)
+  - [Into the Wilds Houses & Homesteads 01 - Free/TC_Village Homes 3 Bed_Free_11x8.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Houses & Homesteads 01 - Free/TC_Village Homes 3 Bed_Free_11x8.jpg)
+    - **dimensions**: 792 × 576 px
+    - **filesize**: 0.41 MB (432314 bytes)
+  - [Into the Wilds Houses & Homesteads 01 - Free/TC_Village Homes Hall_Free_11x8.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Houses & Homesteads 01 - Free/TC_Village Homes Hall_Free_11x8.jpg)
+    - **dimensions**: 792 × 576 px
+    - **filesize**: 0.41 MB (427318 bytes)
+  - [Into the Wilds Houses & Homesteads 01 - Free/TC_Village Homes Large 1_Free_11x9.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Houses & Homesteads 01 - Free/TC_Village Homes Large 1_Free_11x9.jpg)
+    - **dimensions**: 792 × 648 px
+    - **filesize**: 0.45 MB (472224 bytes)
+  - [Into the Wilds Houses & Homesteads 01 - Free/TC_Village Homes Large 2_Free_11x9.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Houses & Homesteads 01 - Free/TC_Village Homes Large 2_Free_11x9.jpg)
+    - **dimensions**: 792 × 648 px
+    - **filesize**: 0.45 MB (475586 bytes)
+  - [Into the Wilds Houses & Homesteads 01 - Free/TC_Village Homes Stable_Free_7x8.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Houses & Homesteads 01 - Free/TC_Village Homes Stable_Free_7x8.jpg)
+    - **dimensions**: 504 × 576 px
+    - **filesize**: 0.28 MB (298410 bytes)
+  - [Into the Wilds Jungle 01 - Free/TC_ItW Jungle 01 Primitive Village Roof_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Jungle 01 - Free/TC_ItW Jungle 01 Primitive Village Roof_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 2.10 MB (2201729 bytes)
+  - [Into the Wilds Jungle 01 - Free/TC_ItW Jungle 01 Primitive Village_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Jungle 01 - Free/TC_ItW Jungle 01 Primitive Village_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.99 MB (2087388 bytes)
+  - [Into the Wilds Jungle 01 - Free/TC_ItW Jungle 02 Clearing_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Jungle 01 - Free/TC_ItW Jungle 02 Clearing_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.93 MB (2024622 bytes)
+  - [Into the Wilds Jungle 01 - Free/TC_ItW Jungle 03 Three Heads_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Jungle 01 - Free/TC_ItW Jungle 03 Three Heads_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.99 MB (2088176 bytes)
+  - [Into the Wilds Jungle 01 - Free/TC_ItW Jungle 04 Waterfall Cave_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Jungle 01 - Free/TC_ItW Jungle 04 Waterfall Cave_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.69 MB (1776560 bytes)
+  - [Into the Wilds Jungle 01 - Free/TC_ItW Jungle 04 Waterfall_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Jungle 01 - Free/TC_ItW Jungle 04 Waterfall_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.79 MB (1876752 bytes)
+  - [Into the Wilds Jungle 01 - Free/TC_ItW Jungle 05 Jungle Ruin_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Jungle 01 - Free/TC_ItW Jungle 05 Jungle Ruin_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.91 MB (2007101 bytes)
+  - [Into the Wilds Jungle 01 - Free/TC_ItW Jungle 06 Beach Wreck_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Jungle 01 - Free/TC_ItW Jungle 06 Beach Wreck_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.71 MB (1788888 bytes)
+  - [Into the Wilds Ruins 01 - Free/TC_ItW Ruins 01 Castle_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Ruins 01 - Free/TC_ItW Ruins 01 Castle_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.69 MB (726503 bytes)
+  - [Into the Wilds Ruins 01 - Free/TC_ItW Ruins 02 Watchtower_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Ruins 01 - Free/TC_ItW Ruins 02 Watchtower_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.67 MB (707556 bytes)
+  - [Into the Wilds Ruins 01 - Free/TC_ItW Ruins 03 Temple_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Ruins 01 - Free/TC_ItW Ruins 03 Temple_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.69 MB (727143 bytes)
+  - [Into the Wilds Ruins 01 - Free/TC_ItW Ruins 04 Village_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Ruins 01 - Free/TC_ItW Ruins 04 Village_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.75 MB (783822 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 01 Ambush Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 01 Ambush Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.47 MB (489781 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 01 Ambush Rain_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 01 Ambush Rain_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.78 MB (819267 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 01 Ambush_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 01 Ambush_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.73 MB (768956 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 02 Crossroads Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 02 Crossroads Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.53 MB (552725 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 02 Crossroads Rain_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 02 Crossroads Rain_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.80 MB (836838 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 02 Crossroads_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 02 Crossroads_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.77 MB (804067 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 03 Fishermans Hut Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 03 Fishermans Hut Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.46 MB (1526338 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 03 Fishermans Hut Rain_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 03 Fishermans Hut Rain_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.62 MB (1696784 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 03 Fishermans Hut_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 03 Fishermans Hut_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.67 MB (1748951 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 04 River Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 04 River Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.46 MB (1526940 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 04 River Rain_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 04 River Rain_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.54 MB (1617231 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 04 River_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 04 River_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.56 MB (1638740 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 05 Road Fallen Tree Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 05 Road Fallen Tree Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.32 MB (1386308 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 05 Road Fallen Tree Rain_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 05 Road Fallen Tree Rain_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.69 MB (1770444 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 05 Road Fallen Tree_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 05 Road Fallen Tree_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.75 MB (1838954 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 06 Farms Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 06 Farms Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.53 MB (1599268 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 06 Farms Rain_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 06 Farms Rain_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.83 MB (1922992 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 06 Farms_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 06 Farms_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.95 MB (2042282 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 07 Swimming Pond Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 07 Swimming Pond Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.43 MB (1496996 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 07 Swimming Pond Rain_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 07 Swimming Pond Rain_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.61 MB (1692408 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 07 Swimming Pond_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 07 Swimming Pond_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.69 MB (1769784 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 08 Clearing Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 08 Clearing Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.32 MB (1379730 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 08 Clearing Rain_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 08 Clearing Rain_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.70 MB (1787065 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 08 Clearing_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 08 Clearing_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.78 MB (1866386 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 09 Orchards Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 09 Orchards Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.35 MB (1416272 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 09 Orchards Rain_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 09 Orchards Rain_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.73 MB (1809814 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 09 Orchards_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 09 Orchards_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.82 MB (1906915 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 10 Campsite Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 10 Campsite Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.28 MB (1344217 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 10 Campsite Rain_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 10 Campsite Rain_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.61 MB (1693351 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 10 Campsite_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 10 Campsite_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.65 MB (1731467 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 11 Sawmill Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 11 Sawmill Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.40 MB (1467263 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 11 Sawmill Rain_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 11 Sawmill Rain_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.61 MB (1691724 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 11 Sawmill_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 11 Sawmill_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.66 MB (1738315 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 12 Cottages Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 12 Cottages Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.34 MB (1404239 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 12 Cottages Rain_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 12 Cottages Rain_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.63 MB (1711500 bytes)
+  - [Into the Wilds Rural 01 - Free/TC_ItW Rural 12 Cottages_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Rural 01 - Free/TC_ItW Rural 12 Cottages_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.66 MB (1744107 bytes)
+  - [Into the Wilds Swamp 01 - Free/TC_ItW Swamp 01 The Marshes Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Swamp 01 - Free/TC_ItW Swamp 01 The Marshes Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.48 MB (1554274 bytes)
+  - [Into the Wilds Swamp 01 - Free/TC_ItW Swamp 01 The Marshes_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Swamp 01 - Free/TC_ItW Swamp 01 The Marshes_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.72 MB (1808627 bytes)
+  - [Into the Wilds Swamp 01 - Free/TC_ItW Swamp 02 Crones Hut Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Swamp 01 - Free/TC_ItW Swamp 02 Crones Hut Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.34 MB (1407816 bytes)
+  - [Into the Wilds Swamp 01 - Free/TC_ItW Swamp 02 Crones Hut Roof Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Swamp 01 - Free/TC_ItW Swamp 02 Crones Hut Roof Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.45 MB (1525285 bytes)
+  - [Into the Wilds Swamp 01 - Free/TC_ItW Swamp 02 Crones Hut Roof_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Swamp 01 - Free/TC_ItW Swamp 02 Crones Hut Roof_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.68 MB (1760754 bytes)
+  - [Into the Wilds Swamp 01 - Free/TC_ItW Swamp 02 Crones Hut_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Swamp 01 - Free/TC_ItW Swamp 02 Crones Hut_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.49 MB (1565569 bytes)
+  - [Into the Wilds Swamp 01 - Free/TC_ItW Swamp 03 Wetland Canopy Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Swamp 01 - Free/TC_ItW Swamp 03 Wetland Canopy Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.32 MB (1383927 bytes)
+  - [Into the Wilds Swamp 01 - Free/TC_ItW Swamp 03 Wetland Canopy_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Swamp 01 - Free/TC_ItW Swamp 03 Wetland Canopy_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.52 MB (1598537 bytes)
+  - [Into the Wilds Swamp 01 - Free/TC_ItW Swamp 03 Wetland Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Swamp 01 - Free/TC_ItW Swamp 03 Wetland Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.23 MB (1285217 bytes)
+  - [Into the Wilds Swamp 01 - Free/TC_ItW Swamp 03 Wetland_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Swamp 01 - Free/TC_ItW Swamp 03 Wetland_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.37 MB (1437606 bytes)
+  - [Into the Wilds Swamp 01 - Free/TC_ItW Swamp 04 Sunken Ruins Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Swamp 01 - Free/TC_ItW Swamp 04 Sunken Ruins Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.56 MB (1631065 bytes)
+  - [Into the Wilds Swamp 01 - Free/TC_ItW Swamp 04 Sunken Ruins_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Swamp 01 - Free/TC_ItW Swamp 04 Sunken Ruins_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.73 MB (1811587 bytes)
+  - [Into the Wilds Swamp 01 - Free/TC_ItW Swamp 05 Swamp Village Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Swamp 01 - Free/TC_ItW Swamp 05 Swamp Village Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.27 MB (1332345 bytes)
+  - [Into the Wilds Swamp 01 - Free/TC_ItW Swamp 05 Swamp Village Roof Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Swamp 01 - Free/TC_ItW Swamp 05 Swamp Village Roof Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.43 MB (1495028 bytes)
+  - [Into the Wilds Swamp 01 - Free/TC_ItW Swamp 05 Swamp Village Roof_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Swamp 01 - Free/TC_ItW Swamp 05 Swamp Village Roof_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.67 MB (1756176 bytes)
+  - [Into the Wilds Swamp 01 - Free/TC_ItW Swamp 05 Swamp Village_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Swamp 01 - Free/TC_ItW Swamp 05 Swamp Village_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.44 MB (1509599 bytes)
+  - [Into the Wilds Swamp 01 - Free/TC_ItW Swamp 05 Wetland 02 Canopy Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Swamp 01 - Free/TC_ItW Swamp 05 Wetland 02 Canopy Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.36 MB (1426539 bytes)
+  - [Into the Wilds Swamp 01 - Free/TC_ItW Swamp 05 Wetland 02 Canopy_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Swamp 01 - Free/TC_ItW Swamp 05 Wetland 02 Canopy_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.60 MB (1675481 bytes)
+  - [Into the Wilds Swamp 01 - Free/TC_ItW Swamp 05 Wetland 02 Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Swamp 01 - Free/TC_ItW Swamp 05 Wetland 02 Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.26 MB (1318723 bytes)
+  - [Into the Wilds Swamp 01 - Free/TC_ItW Swamp 05 Wetland 02_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Swamp 01 - Free/TC_ItW Swamp 05 Wetland 02_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.43 MB (1499455 bytes)
+  - [Into the Wilds Underdark 01 - Free/TC_ItW Underdark 01 Boneyard 2E Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Underdark 01 - Free/TC_ItW Underdark 01 Boneyard 2E Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.88 MB (918380 bytes)
+  - [Into the Wilds Underdark 01 - Free/TC_ItW Underdark 02 Cliffs & Ladders 2E Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Underdark 01 - Free/TC_ItW Underdark 02 Cliffs & Ladders 2E Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.79 MB (832733 bytes)
+  - [Into the Wilds Underdark 01 - Free/TC_ItW Underdark 03 Crystal Caves 2E Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Underdark 01 - Free/TC_ItW Underdark 03 Crystal Caves 2E Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.91 MB (950293 bytes)
+  - [Into the Wilds Underdark 01 - Free/TC_ItW Underdark 04 Lost Tunnels 2E Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Underdark 01 - Free/TC_ItW Underdark 04 Lost Tunnels 2E Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.94 MB (988712 bytes)
+  - [Into the Wilds Underdark 01 - Free/TC_ItW Underdark 05 Mushroom Grotto 1E Night_Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Underdark 01 - Free/TC_ItW Underdark 05 Mushroom Grotto 1E Night_Grid.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.67 MB (1749667 bytes)
+  - [Into the Wilds Underdark 01 - Free/TC_ItW Underdark 06 Gorge 2E Night_Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Underdark 01 - Free/TC_ItW Underdark 06 Gorge 2E Night_Grid.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.23 MB (1286393 bytes)
+  - [Into the Wilds Underdark 01 - Free/TC_ItW Underdark 07 Rope Bridge Night_Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Underdark 01 - Free/TC_ItW Underdark 07 Rope Bridge Night_Grid.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.26 MB (1318484 bytes)
+  - [Into the Wilds Underdark 01 - Free/TC_ItW Underdark 08 Ledges 2E Night_Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Underdark 01 - Free/TC_ItW Underdark 08 Ledges 2E Night_Grid.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.38 MB (1442896 bytes)
+  - [Into the Wilds Underdark 01 - Free/TC_ItW Underdark 09 Lava Flow 2E Night_Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Underdark 01 - Free/TC_ItW Underdark 09 Lava Flow 2E Night_Grid.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.81 MB (1893415 bytes)
+  - [Into the Wilds Underdark 01 - Free/TC_ItW Underdark 10 Mud Pit 2E Night_Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Underdark 01 - Free/TC_ItW Underdark 10 Mud Pit 2E Night_Grid.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.53 MB (1603934 bytes)
+  - [Into the Wilds Underdark 01 - Free/TC_ItW Underdark 11 Underground Stream 2E Night_Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Underdark 01 - Free/TC_ItW Underdark 11 Underground Stream 2E Night_Grid.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.40 MB (1463949 bytes)
+  - [Into the Wilds Underdark 01 - Free/TC_ItW Underdark 12 Forgotten Ruins 1E Night_Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Underdark 01 - Free/TC_ItW Underdark 12 Forgotten Ruins 1E Night_Grid.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.26 MB (1324889 bytes)
+  - [Into the Wilds Underdark 01 - Free/TC_ItW Underdark 13 Giant Webs Night 1E_Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Underdark 01 - Free/TC_ItW Underdark 13 Giant Webs Night 1E_Grid.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.51 MB (1582012 bytes)
+  - [Into the Wilds Underdark 01 - Free/TC_ItW Underdark 14 Darklake Shore Open Night_Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Underdark 01 - Free/TC_ItW Underdark 14 Darklake Shore Open Night_Grid.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.29 MB (1347732 bytes)
+  - [Into the Wilds Underdark 01 - Free/TC_ItW Underdark 15 Darklake Island Night_Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Underdark 01 - Free/TC_ItW Underdark 15 Darklake Island Night_Grid.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.40 MB (1470544 bytes)
+  - [Into the Wilds Underdark 01 - Free/TC_ItW Underdark 16 Darklake Depths Night_Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Underdark 01 - Free/TC_ItW Underdark 16 Darklake Depths Night_Grid.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.98 MB (1023756 bytes)
+  - [Into the Wilds Urban 01 - Free/TC_ItW Urban 01 Bridge Lower_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Urban 01 - Free/TC_ItW Urban 01 Bridge Lower_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.40 MB (420694 bytes)
+  - [Into the Wilds Urban 01 - Free/TC_ItW Urban 01 Bridge Upper_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Urban 01 - Free/TC_ItW Urban 01 Bridge Upper_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.77 MB (807022 bytes)
+  - [Into the Wilds Urban 01 - Free/TC_ItW Urban 02 Streets Lower Class_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Urban 01 - Free/TC_ItW Urban 02 Streets Lower Class_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.84 MB (885713 bytes)
+  - [Into the Wilds Urban 01 - Free/TC_ItW Urban 03 Streets Middle Class_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Urban 01 - Free/TC_ItW Urban 03 Streets Middle Class_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.92 MB (965292 bytes)
+  - [Into the Wilds Urban 01 - Free/TC_ItW Urban 04 Streets Upper Class_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Urban 01 - Free/TC_ItW Urban 04 Streets Upper Class_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.03 MB (1075202 bytes)
+  - [Into the Wilds Urban 01 - Free/TC_ItW Urban 05 Hedge Maze Snow_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Urban 01 - Free/TC_ItW Urban 05 Hedge Maze Snow_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.06 MB (1110819 bytes)
+  - [Into the Wilds Urban 05 - Free Version/TC_ItW Urban 20 Riverside_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Urban 05 - Free Version/TC_ItW Urban 20 Riverside_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 3.39 MB (3554619 bytes)
+  - [Into the Wilds Urban 05 - Free Version/TC_ItW Urban 21 Central_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Urban 05 - Free Version/TC_ItW Urban 21 Central_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 3.36 MB (3518502 bytes)
+  - [Into the Wilds Urban 05 - Free Version/TC_ItW Urban 22 Cemetery_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Urban 05 - Free Version/TC_ItW Urban 22 Cemetery_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.91 MB (3047136 bytes)
+  - [Into the Wilds Urban 05 - Free Version/TC_ItW Urban 23 Private Dock_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Into the Wilds Urban 05 - Free Version/TC_ItW Urban 23 Private Dock_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 3.29 MB (3454377 bytes)
+  - [ItW 02 Arctic - Free/TC_ItW Arctic 07 Ice Flow_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW 02 Arctic - Free/TC_ItW Arctic 07 Ice Flow_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.85 MB (1940200 bytes)
+  - [ItW 02 Arctic - Free/TC_ItW Arctic 08 Iceberg_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW 02 Arctic - Free/TC_ItW Arctic 08 Iceberg_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.61 MB (1688903 bytes)
+  - [ItW 02 Arctic - Free/TC_ItW Arctic 09 Crevasse_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW 02 Arctic - Free/TC_ItW Arctic 09 Crevasse_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.80 MB (1889141 bytes)
+  - [ItW 02 Arctic - Free/TC_ItW Arctic 10 Ice Cave_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW 02 Arctic - Free/TC_ItW Arctic 10 Ice Cave_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.51 MB (2633392 bytes)
+  - [ItW Air Plane 01 - Free Version/TC_ItW Air Plane 01 Endless Blue Storm_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Air Plane 01 - Free Version/TC_ItW Air Plane 01 Endless Blue Storm_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.04 MB (1087153 bytes)
+  - [ItW Air Plane 01 - Free Version/TC_ItW Air Plane 01 Endless Blue_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Air Plane 01 - Free Version/TC_ItW Air Plane 01 Endless Blue_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 0.92 MB (960455 bytes)
+  - [ItW Air Plane 01 - Free Version/TC_ItW Air Plane 02 Water Sphere_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Air Plane 01 - Free Version/TC_ItW Air Plane 02 Water Sphere_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.46 MB (1533798 bytes)
+  - [ItW Air Plane 01 - Free Version/TC_ItW Air Plane 03 Twister Storm_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Air Plane 01 - Free Version/TC_ItW Air Plane 03 Twister Storm_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.48 MB (1552942 bytes)
+  - [ItW Air Plane 01 - Free Version/TC_ItW Air Plane 04 Earth Mote_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Air Plane 01 - Free Version/TC_ItW Air Plane 04 Earth Mote_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.37 MB (2481098 bytes)
+  - [ItW Arctic 01 - Free/TC_ItW Arctic 01 Snow Field Trees_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Arctic 01 - Free/TC_ItW Arctic 01 Snow Field Trees_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.36 MB (2470902 bytes)
+  - [ItW Arctic 01 - Free/TC_ItW Arctic 02 Tundra Trees_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Arctic 01 - Free/TC_ItW Arctic 02 Tundra Trees_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.19 MB (2292669 bytes)
+  - [ItW Arctic 01 - Free/TC_ItW Arctic 03 Windswept Dunes Trees_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Arctic 01 - Free/TC_ItW Arctic 03 Windswept Dunes Trees_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.86 MB (1949096 bytes)
+  - [ItW Arctic 01 - Free/TC_ItW Arctic 04 Frozen River Trees_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Arctic 01 - Free/TC_ItW Arctic 04 Frozen River Trees_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.74 MB (2871829 bytes)
+  - [ItW Arctic 01 - Free/TC_ItW Arctic 05 Frozen Lake Trees_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Arctic 01 - Free/TC_ItW Arctic 05 Frozen Lake Trees_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.71 MB (2837616 bytes)
+  - [ItW Arctic 01 - Free/TC_ItW Arctic 06 Encased in Ice_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Arctic 01 - Free/TC_ItW Arctic 06 Encased in Ice_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.18 MB (2289010 bytes)
+  - [ItW Camp Clearwater - Free/Campsite/TC_ItW Forest 07 Campsite Canopy_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Camp Clearwater - Free/Campsite/TC_ItW Forest 07 Campsite Canopy_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.88 MB (926990 bytes)
+  - [ItW Camp Clearwater - Free/Campsite/TC_ItW Forest 07 Campsite_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Camp Clearwater - Free/Campsite/TC_ItW Forest 07 Campsite_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.65 MB (683133 bytes)
+  - [ItW Camp Clearwater - Free/DMDave and Roll20 - The Camp Clearwater Massacre.pdf](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Camp Clearwater - Free/DMDave and Roll20 - The Camp Clearwater Massacre.pdf)
+    - **filesize**: 4.75 MB (4985072 bytes)
+  - [ItW Camp Clearwater - Free/Dockside/TC_Dockside 03_Fishing Village_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Camp Clearwater - Free/Dockside/TC_Dockside 03_Fishing Village_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 4.58 MB (4801845 bytes)
+  - [ItW Camp Clearwater - Free/Dockside/TC_Dockside 04_Rooftop_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Camp Clearwater - Free/Dockside/TC_Dockside 04_Rooftop_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 4.70 MB (4929032 bytes)
+  - [ItW Camp Clearwater - Free/Fishing Hut/TC_ItW Rural 03 Fishermans Hut_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Camp Clearwater - Free/Fishing Hut/TC_ItW Rural 03 Fishermans Hut_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.67 MB (1748951 bytes)
+  - [ItW Camp Clearwater - Free/Large Cabin/TC_Summer Camp 02 Large Cabin Basement_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Camp Clearwater - Free/Large Cabin/TC_Summer Camp 02 Large Cabin Basement_Free_17x11.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 1.12 MB (1173751 bytes)
+  - [ItW Camp Clearwater - Free/Large Cabin/TC_Summer Camp 02 Large Cabin Canopy_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Camp Clearwater - Free/Large Cabin/TC_Summer Camp 02 Large Cabin Canopy_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.58 MB (2701506 bytes)
+  - [ItW Camp Clearwater - Free/Large Cabin/TC_Summer Camp 02 Large Cabin_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Camp Clearwater - Free/Large Cabin/TC_Summer Camp 02 Large Cabin_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.20 MB (2310436 bytes)
+  - [ItW Camp Clearwater - Free/Lumber Camp/TC_ItW Forest 10 Lumber Camp Roof_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Camp Clearwater - Free/Lumber Camp/TC_ItW Forest 10 Lumber Camp Roof_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.24 MB (1295024 bytes)
+  - [ItW Camp Clearwater - Free/Lumber Camp/TC_ItW Forest 10 Lumber Camp_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Camp Clearwater - Free/Lumber Camp/TC_ItW Forest 10 Lumber Camp_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.22 MB (1283824 bytes)
+  - [ItW Camp Clearwater - Free/Small Cabins/TC_Summer Camp 01 Small Cabins Canopy_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Camp Clearwater - Free/Small Cabins/TC_Summer Camp 01 Small Cabins Canopy_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.41 MB (2525700 bytes)
+  - [ItW Camp Clearwater - Free/Small Cabins/TC_Summer Camp 01 Small Cabins_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Camp Clearwater - Free/Small Cabins/TC_Summer Camp 01 Small Cabins_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.21 MB (2315701 bytes)
+  - [ItW Camp Clearwater - Free/Storage Shed/TC_Summer Camp 03 Storage Shed Canopy_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Camp Clearwater - Free/Storage Shed/TC_Summer Camp 03 Storage Shed Canopy_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.72 MB (2850382 bytes)
+  - [ItW Camp Clearwater - Free/Storage Shed/TC_Summer Camp 03 Storage Shed_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Camp Clearwater - Free/Storage Shed/TC_Summer Camp 03 Storage Shed_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.57 MB (2689670 bytes)
+  - [ItW Castles & Keeps 01 - Free/TC_ItW Castles 01 Barbican Moat_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Castles & Keeps 01 - Free/TC_ItW Castles 01 Barbican Moat_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.11 MB (2207586 bytes)
+  - [ItW Castles & Keeps 01 - Free/TC_ItW Castles 02 Battlements Moat_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Castles & Keeps 01 - Free/TC_ItW Castles 02 Battlements Moat_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.15 MB (2253860 bytes)
+  - [ItW Castles & Keeps 01 - Free/TC_ItW Castles 03 Trebuchet Moat_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Castles & Keeps 01 - Free/TC_ItW Castles 03 Trebuchet Moat_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.07 MB (2167540 bytes)
+  - [ItW Castles & Keeps 01 - Free/TC_ItW Castles 04 Last Stand_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Castles & Keeps 01 - Free/TC_ItW Castles 04 Last Stand_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.44 MB (2563312 bytes)
+  - [ItW Castles 03 - Free/TC_ItW Castles 09 Great Hall Banquet_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Castles 03 - Free/TC_ItW Castles 09 Great Hall Banquet_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.92 MB (3061352 bytes)
+  - [ItW Castles 03 - Free/TC_ItW Castles 10 Cloistered Courtyard_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Castles 03 - Free/TC_ItW Castles 10 Cloistered Courtyard_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.81 MB (2945099 bytes)
+  - [ItW Castles 03 - Free/TC_ItW Castles 11 Bedrooms_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Castles 03 - Free/TC_ItW Castles 11 Bedrooms_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.65 MB (2783201 bytes)
+  - [ItW Castles 03 - Free/TC_ItW Castles 12 Barracks_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Castles 03 - Free/TC_ItW Castles 12 Barracks_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.55 MB (2669904 bytes)
+  - [ItW Castles 04 - Free/ITW Castles 13 Training Grounds Rampart_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Castles 04 - Free/ITW Castles 13 Training Grounds Rampart_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.59 MB (2720795 bytes)
+  - [ItW Castles 04 - Free/ITW Castles 14 Jousting Arena_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Castles 04 - Free/ITW Castles 14 Jousting Arena_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.50 MB (2626024 bytes)
+  - [ItW Castles 04 - Free/ITW Castles 15 Tower_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Castles 04 - Free/ITW Castles 15 Tower_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.52 MB (2645917 bytes)
+  - [ItW Castles 04 - Free/ITW Castles 16 Chapel_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Castles 04 - Free/ITW Castles 16 Chapel_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.73 MB (2863706 bytes)
+  - [ItW Caves 01 - Free/TC_ItW Caves 01 Bears Den Closed_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Caves 01 - Free/TC_ItW Caves 01 Bears Den Closed_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.18 MB (2287208 bytes)
+  - [ItW Caves 01 - Free/TC_ItW Caves 01 Combined_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Caves 01 - Free/TC_ItW Caves 01 Combined_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 4.71 MB (4941068 bytes)
+  - [ItW Caves 01 - Free/TC_ItW Caves 02 Spider Nest Closed_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Caves 01 - Free/TC_ItW Caves 02 Spider Nest Closed_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.30 MB (2412521 bytes)
+  - [ItW Caves 01 - Free/TC_ItW Caves 03 Fungal Pools Closed_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Caves 01 - Free/TC_ItW Caves 03 Fungal Pools Closed_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.61 MB (2735038 bytes)
+  - [ItW Caves 01 - Free/TC_ItW Caves 04 Hidden Portal Closed_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Caves 01 - Free/TC_ItW Caves 04 Hidden Portal Closed_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.83 MB (1913919 bytes)
+  - [ItW Caves 02 - Free Version/TC_ItW Caves 05 River Gate Cave_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Caves 02 - Free Version/TC_ItW Caves 05 River Gate Cave_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.06 MB (2159270 bytes)
+  - [ItW Caves 02 - Free Version/TC_ItW Caves 06 River Dock Cave_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Caves 02 - Free Version/TC_ItW Caves 06 River Dock Cave_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.21 MB (2319525 bytes)
+  - [ItW Caves 02 - Free Version/TC_ItW Caves 07 Pool Bridges Cave_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Caves 02 - Free Version/TC_ItW Caves 07 Pool Bridges Cave_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.11 MB (2212308 bytes)
+  - [ItW Caves 02 - Free Version/TC_ItW Caves 08 Chapel Ruins Cave_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Caves 02 - Free Version/TC_ItW Caves 08 Chapel Ruins Cave_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.18 MB (2284788 bytes)
+  - [ItW Caves 02 - Free Version/TC_ItW Caves Combined 02_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Caves 02 - Free Version/TC_ItW Caves Combined 02_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 8.38 MB (8790606 bytes)
+  - [ItW Caves 03 - Free Version/TC_ItW Caves 09 Stepped Platforms_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Caves 03 - Free Version/TC_ItW Caves 09 Stepped Platforms_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.41 MB (1476258 bytes)
+  - [ItW Caves 03 - Free Version/TC_ItW Caves 10 Crystal Bridges_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Caves 03 - Free Version/TC_ItW Caves 10 Crystal Bridges_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.28 MB (1338756 bytes)
+  - [ItW Caves 03 - Free Version/TC_ItW Caves 11 Chasm Crossing_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Caves 03 - Free Version/TC_ItW Caves 11 Chasm Crossing_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.17 MB (1222783 bytes)
+  - [ItW Caves 03 - Free Version/TC_ItW Caves 12 Hot Mud Pits_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Caves 03 - Free Version/TC_ItW Caves 12 Hot Mud Pits_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.84 MB (1934618 bytes)
+  - [ItW Caves 03 - Free Version/TC_ItW Caves Combined 03_Free_22x68.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Caves 03 - Free Version/TC_ItW Caves Combined 03_Free_22x68.jpg)
+    - **dimensions**: 3080 × 9520 px
+    - **filesize**: 5.64 MB (5915328 bytes)
+  - [ItW Desert 02 - Free/TC_ItW Desert City 01 Nomads Camp Clifftop_Grid_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Desert 02 - Free/TC_ItW Desert City 01 Nomads Camp Clifftop_Grid_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 3.14 MB (3295547 bytes)
+  - [ItW Desert 02 - Free/TC_ItW Desert City 02 Grand Souq_Grid_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Desert 02 - Free/TC_ItW Desert City 02 Grand Souq_Grid_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.73 MB (2866415 bytes)
+  - [ItW Desert 02 - Free/TC_Itw Desert City 03 Night Fields Roof_Grid_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Desert 02 - Free/TC_Itw Desert City 03 Night Fields Roof_Grid_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.68 MB (2809061 bytes)
+  - [ItW Desert 02 - Free/TC_Itw Desert City 03 Night Fields_Grid_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Desert 02 - Free/TC_Itw Desert City 03 Night Fields_Grid_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.73 MB (2859018 bytes)
+  - [ItW Desert 02 - Free/TC_Itw Desert City 03 Night Fields_Grid_22x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Desert 02 - Free/TC_Itw Desert City 03 Night Fields_Grid_22x34.jpg)
+    - **dimensions**: 3080 × 4760 px
+    - **filesize**: 4.27 MB (4482050 bytes)
+  - [ItW Desert 02 - Free/TC_Itw Desert City 04 Desert Village Oasis Roof_Grid_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Desert 02 - Free/TC_Itw Desert City 04 Desert Village Oasis Roof_Grid_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.52 MB (2645999 bytes)
+  - [ItW Desert 02 - Free/TC_Itw Desert City 04 Desert Village Oasis Roof_Grid_22x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Desert 02 - Free/TC_Itw Desert City 04 Desert Village Oasis Roof_Grid_22x34.jpg)
+    - **dimensions**: 3080 × 4760 px
+    - **filesize**: 4.16 MB (4358640 bytes)
+  - [ItW Desert 02 - Free/TC_Itw Desert City 04 Desert Village Oasis_Grid_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Desert 02 - Free/TC_Itw Desert City 04 Desert Village Oasis_Grid_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.72 MB (2850866 bytes)
+  - [ItW Dungeons 02 - Free/TC_ItW Dungeons 06 Ritual Room_Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Dungeons 02 - Free/TC_ItW Dungeons 06 Ritual Room_Grid.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.94 MB (985192 bytes)
+  - [ItW Dungeons 02 - Free/TC_ItW Dungeons 07 Collapsed Tunnel_Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Dungeons 02 - Free/TC_ItW Dungeons 07 Collapsed Tunnel_Grid.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.28 MB (1337826 bytes)
+  - [ItW Dungeons 02 - Free/TC_ItW Dungeons 08 Spider Nest_Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Dungeons 02 - Free/TC_ItW Dungeons 08 Spider Nest_Grid.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.06 MB (1115452 bytes)
+  - [ItW Dungeons 02 - Free/TC_ItW Dungeons 09 Portal Activated_Grid_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Dungeons 02 - Free/TC_ItW Dungeons 09 Portal Activated_Grid_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.95 MB (995110 bytes)
+  - [ItW Dungeons 02 - Free/TC_ItW Dungeons 10 Endless Bridge A_Grid_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Dungeons 02 - Free/TC_ItW Dungeons 10 Endless Bridge A_Grid_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.55 MB (573020 bytes)
+  - [ItW Dungeons 02 - Free/TC_ItW Dungeons 10 Endless Bridge B_Grid_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Dungeons 02 - Free/TC_ItW Dungeons 10 Endless Bridge B_Grid_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.73 MB (760516 bytes)
+  - [ItW Dungeons 02 - Free/TC_ItW Dungeons 10 Endless Bridge C_Grid_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Dungeons 02 - Free/TC_ItW Dungeons 10 Endless Bridge C_Grid_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.48 MB (504253 bytes)
+  - [ItW Dungeons 02 - Free/TC_ItW Dungeons 10 Endless Bridge D_Grid_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Dungeons 02 - Free/TC_ItW Dungeons 10 Endless Bridge D_Grid_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.86 MB (903332 bytes)
+  - [ItW Dungeons 02 - Free/TC_ItW Dungeons 10 Endless Bridge E_Grid_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Dungeons 02 - Free/TC_ItW Dungeons 10 Endless Bridge E_Grid_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.74 MB (777070 bytes)
+  - [ItW Dungeons 03 - Free/TC_ItW Dungeons 11 Treasury_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Dungeons 03 - Free/TC_ItW Dungeons 11 Treasury_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.76 MB (1849354 bytes)
+  - [ItW Dungeons 03 - Free/TC_ItW Dungeons 12 Lost Souls_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Dungeons 03 - Free/TC_ItW Dungeons 12 Lost Souls_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.53 MB (1600900 bytes)
+  - [ItW Dungeons 03 - Free/TC_ItW Dungeons 13 Water Portal_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Dungeons 03 - Free/TC_ItW Dungeons 13 Water Portal_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.22 MB (1274180 bytes)
+  - [ItW Dungeons 03 - Free/TC_ItW Modular Dungeon Tiles 01 Corridor 01_9x9.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Dungeons 03 - Free/TC_ItW Modular Dungeon Tiles 01 Corridor 01_9x9.jpg)
+    - **dimensions**: 1260 × 1260 px
+    - **filesize**: 0.20 MB (214906 bytes)
+  - [ItW Dungeons 03 - Free/TC_ItW Modular Dungeon Tiles 03 Corridor 03_9x9.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Dungeons 03 - Free/TC_ItW Modular Dungeon Tiles 03 Corridor 03_9x9.jpg)
+    - **dimensions**: 1260 × 1260 px
+    - **filesize**: 0.32 MB (338581 bytes)
+  - [ItW Dungeons 03 - Free/TC_ItW Modular Dungeon Tiles 04 Corridor 04_9x9.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Dungeons 03 - Free/TC_ItW Modular Dungeon Tiles 04 Corridor 04_9x9.jpg)
+    - **dimensions**: 1260 × 1260 px
+    - **filesize**: 0.28 MB (288397 bytes)
+  - [ItW Dungeons 03 - Free/TC_ItW Modular Dungeon Tiles 05 Corridor 05_9x9.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Dungeons 03 - Free/TC_ItW Modular Dungeon Tiles 05 Corridor 05_9x9.jpg)
+    - **dimensions**: 1260 × 1260 px
+    - **filesize**: 0.35 MB (361888 bytes)
+  - [ItW Dungeons 03 - Free/TC_ItW Modular Dungeon Tiles 06 Corner 01_9x9.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Dungeons 03 - Free/TC_ItW Modular Dungeon Tiles 06 Corner 01_9x9.jpg)
+    - **dimensions**: 1260 × 1260 px
+    - **filesize**: 0.29 MB (307856 bytes)
+  - [ItW Dungeons 03 - Free/TC_ItW Modular Dungeon Tiles 07 Junction 01_9x9.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Dungeons 03 - Free/TC_ItW Modular Dungeon Tiles 07 Junction 01_9x9.jpg)
+    - **dimensions**: 1260 × 1260 px
+    - **filesize**: 0.33 MB (348514 bytes)
+  - [ItW Dungeons 03 - Free/TC_ItW Modular Dungeon Tiles 08 Junction 02_9x9.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Dungeons 03 - Free/TC_ItW Modular Dungeon Tiles 08 Junction 02_9x9.jpg)
+    - **dimensions**: 1260 × 1260 px
+    - **filesize**: 0.37 MB (383317 bytes)
+  - [ItW Dungeons 03 - Free/TC_ItW Modular Dungeon Tiles 09 End 01_9x9.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Dungeons 03 - Free/TC_ItW Modular Dungeon Tiles 09 End 01_9x9.jpg)
+    - **dimensions**: 1260 × 1260 px
+    - **filesize**: 0.25 MB (265661 bytes)
+  - [ItW Dungeons 03 - Free/TC_ItW Modular Dungeon Tiles 11 End 03_9x9.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Dungeons 03 - Free/TC_ItW Modular Dungeon Tiles 11 End 03_9x9.jpg)
+    - **dimensions**: 1260 × 1260 px
+    - **filesize**: 0.27 MB (279243 bytes)
+  - [ItW Dungeons 03 - Free/TC_ItW Modular Dungeon Tiles 12 Room 01_9x9.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Dungeons 03 - Free/TC_ItW Modular Dungeon Tiles 12 Room 01_9x9.jpg)
+    - **dimensions**: 1260 × 1260 px
+    - **filesize**: 0.37 MB (384757 bytes)
+  - [ItW Dungeons 04 - Free Version/TC_ItW Dungeon 14 Burial Chambers_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Dungeons 04 - Free Version/TC_ItW Dungeon 14 Burial Chambers_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.28 MB (1345783 bytes)
+  - [ItW Dungeons 04 - Free Version/TC_ItW Dungeon 15 Prison Cells_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Dungeons 04 - Free Version/TC_ItW Dungeon 15 Prison Cells_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.24 MB (1296283 bytes)
+  - [ItW Dungeons 04 - Free Version/TC_ItW Dungeon 16 Treasure Vault_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Dungeons 04 - Free Version/TC_ItW Dungeon 16 Treasure Vault_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.29 MB (1350259 bytes)
+  - [ItW Dungeons 04 - Free Version/TC_ItW Dungeon 17 Wizards Laboratory_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Dungeons 04 - Free Version/TC_ItW Dungeon 17 Wizards Laboratory_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.24 MB (1303589 bytes)
+  - [ItW Dungeons 05 - Free Version/TC_ItW Dungeon 18 Delian Tomb_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Dungeons 05 - Free Version/TC_ItW Dungeon 18 Delian Tomb_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.30 MB (2412368 bytes)
+  - [ItW Dungeons 05 - Free Version/TC_ItW Dungeon 19 Torturers Chambers_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Dungeons 05 - Free Version/TC_ItW Dungeon 19 Torturers Chambers_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.16 MB (2267855 bytes)
+  - [ItW Dungeons 05 - Free Version/TC_ItW Dungeon 20 Hidden Temple_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Dungeons 05 - Free Version/TC_ItW Dungeon 20 Hidden Temple_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.49 MB (2609142 bytes)
+  - [ItW Dungeons 05 - Free Version/TC_ItW Dungeon 21 Hideout_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Dungeons 05 - Free Version/TC_ItW Dungeon 21 Hideout_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.52 MB (2646577 bytes)
+  - [ItW Extra Planar 01 - Free/TC_ItW Planar 01 Floating Rocks Astral_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Extra Planar 01 - Free/TC_ItW Planar 01 Floating Rocks Astral_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.48 MB (2596036 bytes)
+  - [ItW Extra Planar 01 - Free/TC_ItW Planar 02 Titan Skeleton Astral_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Extra Planar 01 - Free/TC_ItW Planar 02 Titan Skeleton Astral_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.19 MB (2301512 bytes)
+  - [ItW Extra Planar 01 - Free/TC_ItW Planar 03 Giant Whale Space_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Extra Planar 01 - Free/TC_ItW Planar 03 Giant Whale Space_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.25 MB (2360762 bytes)
+  - [ItW Fey Realms 01 - Free Version/TC_ItW Fey Realm 01 Cliffside_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Fey Realms 01 - Free Version/TC_ItW Fey Realm 01 Cliffside_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 3.28 MB (3435533 bytes)
+  - [ItW Fey Realms 01 - Free Version/TC_ItW Fey Realm 02 Mushroom Forest_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Fey Realms 01 - Free Version/TC_ItW Fey Realm 02 Mushroom Forest_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 3.49 MB (3664427 bytes)
+  - [ItW Fey Realms 01 - Free Version/TC_ItW Fey Realm 03 Giant Lily Pads_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Fey Realms 01 - Free Version/TC_ItW Fey Realm 03 Giant Lily Pads_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.73 MB (2858813 bytes)
+  - [ItW Fey Realms 01 - Free Version/TC_ItW Fey Realm 04 Tree Roots_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Fey Realms 01 - Free Version/TC_ItW Fey Realm 04 Tree Roots_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 3.66 MB (3839152 bytes)
+  - [ItW Fey Realms 02 - Free Version/TC_ItW Fey Realm 05 Treetop Pavillion_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Fey Realms 02 - Free Version/TC_ItW Fey Realm 05 Treetop Pavillion_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.75 MB (1834458 bytes)
+  - [ItW Fey Realms 02 - Free Version/TC_ItW Fey Realm 06 Giant Tree Branch_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Fey Realms 02 - Free Version/TC_ItW Fey Realm 06 Giant Tree Branch_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.09 MB (2194749 bytes)
+  - [ItW Fey Realms 02 - Free Version/TC_ItW Fey Realm 07 Midnight Portal Ruins Night_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Fey Realms 02 - Free Version/TC_ItW Fey Realm 07 Midnight Portal Ruins Night_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.98 MB (2081369 bytes)
+  - [ItW Fey Realms 02 - Free Version/TC_ItW Fey Realm 08 Poison Swamp_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Fey Realms 02 - Free Version/TC_ItW Fey Realm 08 Poison Swamp_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.52 MB (1597191 bytes)
+  - [ItW Fire Plane 01 - Free Version/TC_ItW Fire Plane 01 Wasteland_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Fire Plane 01 - Free Version/TC_ItW Fire Plane 01 Wasteland_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.23 MB (1287539 bytes)
+  - [ItW Fire Plane 01 - Free Version/TC_ItW Fire Plane 02 Molten River_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Fire Plane 01 - Free Version/TC_ItW Fire Plane 02 Molten River_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.04 MB (2141798 bytes)
+  - [ItW Fire Plane 01 - Free Version/TC_ItW Fire Plane 03 Fire Portal_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Fire Plane 01 - Free Version/TC_ItW Fire Plane 03 Fire Portal_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.39 MB (1458933 bytes)
+  - [ItW Fire Plane 01 - Free Version/TC_ItW Fire Plane 04 Lava Fall_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Fire Plane 01 - Free Version/TC_ItW Fire Plane 04 Lava Fall_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.02 MB (2117461 bytes)
+  - [ItW Forest Tactical Tiles - Free Version/TC_ItW Forest Tactical Tile 02_13x7.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Forest Tactical Tiles - Free Version/TC_ItW Forest Tactical Tile 02_13x7.png)
+    - **dimensions**: 1820 × 980 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 2.70 MB (2830685 bytes)
+  - [ItW Forest Tactical Tiles - Free Version/TC_ItW Forest Tactical Tile 04_13x8.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Forest Tactical Tiles - Free Version/TC_ItW Forest Tactical Tile 04_13x8.png)
+    - **dimensions**: 1820 × 1120 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 3.08 MB (3224423 bytes)
+  - [ItW Forest Tactical Tiles - Free Version/TC_ItW Forest Tactical Tile 10_7x6.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Forest Tactical Tiles - Free Version/TC_ItW Forest Tactical Tile 10_7x6.png)
+    - **dimensions**: 980 × 840 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 1.42 MB (1488768 bytes)
+  - [ItW Forest Tactical Tiles - Free Version/TC_ItW Forest Tactical Tile 14_5x5.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Forest Tactical Tiles - Free Version/TC_ItW Forest Tactical Tile 14_5x5.png)
+    - **dimensions**: 700 × 700 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.80 MB (842644 bytes)
+  - [ItW Forest Tactical Tiles - Free Version/TC_ItW Forest Tactical Tile 16_5x6.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Forest Tactical Tiles - Free Version/TC_ItW Forest Tactical Tile 16_5x6.png)
+    - **dimensions**: 700 × 840 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.90 MB (946430 bytes)
+  - [ItW Forest Tactical Tiles - Free Version/TC_ItW Forest Tactical Tiles 01 Example Layout_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Forest Tactical Tiles - Free Version/TC_ItW Forest Tactical Tiles 01 Example Layout_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 5.88 MB (6170764 bytes)
+  - [ItW Gone Fishing - Free Version/TC_ItW Fishing 01 Lakeside Camp_Grid_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Gone Fishing - Free Version/TC_ItW Fishing 01 Lakeside Camp_Grid_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.47 MB (2585198 bytes)
+  - [ItW Gone Fishing - Free Version/TC_ItW Fishing 02 City Pier_Grid_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Gone Fishing - Free Version/TC_ItW Fishing 02 City Pier_Grid_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.40 MB (2516688 bytes)
+  - [ItW Gone Fishing - Free Version/TC_ItW Fishing 03 Fishing Boat_Grid_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Gone Fishing - Free Version/TC_ItW Fishing 03 Fishing Boat_Grid_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.13 MB (2235069 bytes)
+  - [ItW Gone Fishing - Free Version/TC_ItW Fishing 04 Fishing Shack_Grid_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Gone Fishing - Free Version/TC_ItW Fishing 04 Fishing Shack_Grid_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 3.03 MB (3178269 bytes)
+  - [ItW High Seas 01 - Free/TC_ItW High Seas 01 Ship Wreck Dry_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW High Seas 01 - Free/TC_ItW High Seas 01 Ship Wreck Dry_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 3.42 MB (3584977 bytes)
+  - [ItW High Seas 01 - Free/TC_ItW High Seas 02 Tidal Cavern Night Ph2_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW High Seas 01 - Free/TC_ItW High Seas 02 Tidal Cavern Night Ph2_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.33 MB (1397678 bytes)
+  - [ItW High Seas 01 - Free/TC_ItW High Seas 03 Deep Sea Trench_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW High Seas 01 - Free/TC_ItW High Seas 03 Deep Sea Trench_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.25 MB (1312791 bytes)
+  - [ItW High Seas 01 - Free/TC_ItW High Seas 04 Whalebone Graveyard Shallow_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW High Seas 01 - Free/TC_ItW High Seas 04 Whalebone Graveyard Shallow_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 3.18 MB (3333873 bytes)
+  - [ItW High Seas 01 - Free/TC_ItW High Seas Deep Bed Base_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW High Seas 01 - Free/TC_ItW High Seas Deep Bed Base_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.57 MB (1647540 bytes)
+  - [ItW High Seas 01 - Free/TC_ItW High Seas Dry Bed Base_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW High Seas 01 - Free/TC_ItW High Seas Dry Bed Base_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 3.52 MB (3686703 bytes)
+  - [ItW High Seas 01 - Free/TC_ItW High Seas Shallow Bed Base_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW High Seas 01 - Free/TC_ItW High Seas Shallow Bed Base_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.97 MB (3117430 bytes)
+  - [ItW Houses & Homes 02 - Free/TC_Houses 01 Construction Site Roof_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Houses & Homes 02 - Free/TC_Houses 01 Construction Site Roof_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.71 MB (748653 bytes)
+  - [ItW Houses & Homes 02 - Free/TC_Houses 01 Construction Site_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Houses & Homes 02 - Free/TC_Houses 01 Construction Site_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.72 MB (751891 bytes)
+  - [ItW Houses & Homes 02 - Free/TC_Houses 01 Construction Site_Free_17x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Houses & Homes 02 - Free/TC_Houses 01 Construction Site_Free_17x22.jpg)
+    - **dimensions**: 1224 × 1584 px
+    - **filesize**: 1.19 MB (1251729 bytes)
+  - [ItW Houses & Homes 02 - Free/TC_Houses 02 Bed & Breakfast Roof_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Houses & Homes 02 - Free/TC_Houses 02 Bed & Breakfast Roof_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.67 MB (701435 bytes)
+  - [ItW Houses & Homes 02 - Free/TC_Houses 02 Bed & Breakfast_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Houses & Homes 02 - Free/TC_Houses 02 Bed & Breakfast_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.70 MB (737930 bytes)
+  - [ItW Houses & Homes 02 - Free/TC_Houses 02 Bed & Breakfast_Free_17x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Houses & Homes 02 - Free/TC_Houses 02 Bed & Breakfast_Free_17x22.jpg)
+    - **dimensions**: 1224 × 1584 px
+    - **filesize**: 1.14 MB (1191238 bytes)
+  - [ItW Houses & Homes 02 - Free/TC_Houses 03 Ablaze Roof_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Houses & Homes 02 - Free/TC_Houses 03 Ablaze Roof_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.74 MB (774417 bytes)
+  - [ItW Houses & Homes 02 - Free/TC_Houses 03 Ablaze_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Houses & Homes 02 - Free/TC_Houses 03 Ablaze_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.75 MB (782042 bytes)
+  - [ItW Houses & Homes 02 - Free/TC_Houses 03 Ablaze_Free_17x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Houses & Homes 02 - Free/TC_Houses 03 Ablaze_Free_17x22.jpg)
+    - **dimensions**: 1224 × 1584 px
+    - **filesize**: 1.24 MB (1303302 bytes)
+  - [ItW Houses & Homes 02 - Free/TC_Houses 04 Ruin Roof_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Houses & Homes 02 - Free/TC_Houses 04 Ruin Roof_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.69 MB (722241 bytes)
+  - [ItW Houses & Homes 02 - Free/TC_Houses 04 Ruin_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Houses & Homes 02 - Free/TC_Houses 04 Ruin_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.76 MB (798132 bytes)
+  - [ItW Houses & Homes 02 - Free/TC_Houses 04 Ruin_Free_17x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Houses & Homes 02 - Free/TC_Houses 04 Ruin_Free_17x22.jpg)
+    - **dimensions**: 1224 × 1584 px
+    - **filesize**: 1.21 MB (1266376 bytes)
+  - [ItW Houses & Homes 03 - Free/TC_ItW Houses 05 Soldiers House City_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Houses & Homes 03 - Free/TC_ItW Houses 05 Soldiers House City_Free_17x11.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 1.90 MB (1991729 bytes)
+  - [ItW Houses & Homes 03 - Free/TC_ItW Houses 06 Artists House City_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Houses & Homes 03 - Free/TC_ItW Houses 06 Artists House City_Free_17x11.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 2.11 MB (2209457 bytes)
+  - [ItW Houses & Homes 03 - Free/TC_ItW Houses 07 Politicians House City_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Houses & Homes 03 - Free/TC_ItW Houses 07 Politicians House City_Free_17x11.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 2.04 MB (2134129 bytes)
+  - [ItW Houses & Homes 03 - Free/TC_ItW Houses 08 Workers Houses City_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Houses & Homes 03 - Free/TC_ItW Houses 08 Workers Houses City_Free_17x11.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 1.80 MB (1884752 bytes)
+  - [ItW Houses & Homes 04 - Free Version/TC_ItW Houses 09 Mages House City_Grid_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Houses & Homes 04 - Free Version/TC_ItW Houses 09 Mages House City_Grid_17x11.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 1.39 MB (1462423 bytes)
+  - [ItW Houses & Homes 04 - Free Version/TC_ItW Houses 10 Slum Housing_Grid_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Houses & Homes 04 - Free Version/TC_ItW Houses 10 Slum Housing_Grid_17x11.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 1.41 MB (1480153 bytes)
+  - [ItW Houses & Homes 04 - Free Version/TC_ItW Houses 11 Longhouse_Grid_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Houses & Homes 04 - Free Version/TC_ItW Houses 11 Longhouse_Grid_17x11.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 1.48 MB (1546794 bytes)
+  - [ItW Houses & Homes 04 - Free Version/TC_ItW Houses 12 Gardeners Cottage_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Houses & Homes 04 - Free Version/TC_ItW Houses 12 Gardeners Cottage_Free_17x11.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 1.80 MB (1883315 bytes)
+  - [ItW Jungle 02 - Free Version/TC_ItW Jungles 07 Cenote Opening_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Jungle 02 - Free Version/TC_ItW Jungles 07 Cenote Opening_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 3.79 MB (3978011 bytes)
+  - [ItW Jungle 02 - Free Version/TC_ItW Jungles 08 Cenote Pool_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Jungle 02 - Free Version/TC_ItW Jungles 08 Cenote Pool_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.04 MB (2137071 bytes)
+  - [ItW Jungle 02 - Free Version/TC_ItW Jungles 09 Off the Path_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Jungle 02 - Free Version/TC_ItW Jungles 09 Off the Path_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 3.81 MB (3997341 bytes)
+  - [ItW Jungle 02 - Free Version/TC_ItW Jungles 10 Jungle Chasm_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Jungle 02 - Free Version/TC_ItW Jungles 10 Jungle Chasm_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 3.67 MB (3846788 bytes)
+  - [ItW MegaDungeon - Free Version/TC_ItW MegaDungeon_Free_68x88.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW MegaDungeon - Free Version/TC_ItW MegaDungeon_Free_68x88.jpg)
+    - **dimensions**: 9520 × 12320 px
+    - **filesize**: 9.05 MB (9493038 bytes)
+  - [ItW Mountains 02 - Free/TC_ItW Mountains 06 The Summit Snow_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Mountains 02 - Free/TC_ItW Mountains 06 The Summit Snow_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.91 MB (3047881 bytes)
+  - [ItW Mountains 02 - Free/TC_ItW Mountains 07 Canyon River_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Mountains 02 - Free/TC_ItW Mountains 07 Canyon River_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.02 MB (2123046 bytes)
+  - [ItW Mountains 02 - Free/TC_ItW Mountains 08 Rapids_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Mountains 02 - Free/TC_ItW Mountains 08 Rapids_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.41 MB (2523188 bytes)
+  - [ItW Mountains 02 - Free/TC_ItW Mountains 09 Cliff Face_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Mountains 02 - Free/TC_ItW Mountains 09 Cliff Face_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.22 MB (2324028 bytes)
+  - [ItW Ruins 02 - Free/TC_ItW Ruins 05 Ruined Shrine_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Ruins 02 - Free/TC_ItW Ruins 05 Ruined Shrine_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.68 MB (1758907 bytes)
+  - [ItW Ruins 02 - Free/TC_ItW Ruins 06 Ruined Manor_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Ruins 02 - Free/TC_ItW Ruins 06 Ruined Manor_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.75 MB (786650 bytes)
+  - [ItW Ruins 02 - Free/TC_ItW Ruins 07 Ruined Bridge_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Ruins 02 - Free/TC_ItW Ruins 07 Ruined Bridge_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.50 MB (1571970 bytes)
+  - [ItW Ruins 02 - Free/TC_ItW Ruins 09 Ruined City Wall_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Ruins 02 - Free/TC_ItW Ruins 09 Ruined City Wall_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.77 MB (802642 bytes)
+  - [ItW Ruins 03 - Free/TC_ItW Ruins 09 City Street Ruin_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Ruins 03 - Free/TC_ItW Ruins 09 City Street Ruin_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.18 MB (2283132 bytes)
+  - [ItW Ruins 03 - Free/TC_ItW Ruins 10 Fallen Watcher_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Ruins 03 - Free/TC_ItW Ruins 10 Fallen Watcher_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.29 MB (2403573 bytes)
+  - [ItW Ruins 03 - Free/TC_ItW Ruins 11 Temple Ruin_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Ruins 03 - Free/TC_ItW Ruins 11 Temple Ruin_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.21 MB (2322174 bytes)
+  - [ItW Ruins 03 - Free/TC_ItW Ruins 12 Hilltop Watchtower Ruin_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Ruins 03 - Free/TC_ItW Ruins 12 Hilltop Watchtower Ruin_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.61 MB (2735527 bytes)
+  - [ItW Rural 02 - Free Version/TC_ItW Rural 13 Water Mill_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Rural 02 - Free Version/TC_ItW Rural 13 Water Mill_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.56 MB (2686546 bytes)
+  - [ItW Rural 02 - Free Version/TC_ItW Rural 14 Druids Henge_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Rural 02 - Free Version/TC_ItW Rural 14 Druids Henge_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.62 MB (2751269 bytes)
+  - [ItW Rural 02 - Free Version/TC_ItW Rural 15 Carnival_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Rural 02 - Free Version/TC_ItW Rural 15 Carnival_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.91 MB (3051290 bytes)
+  - [ItW Rural 02 - Free Version/TC_ItW Rural 16 Circus Tent_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Rural 02 - Free Version/TC_ItW Rural 16 Circus Tent_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.77 MB (2903518 bytes)
+  - [ItW Rural 03 - Free Version/TC_ItW Rural 17 Stone Bridge_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Rural 03 - Free Version/TC_ItW Rural 17 Stone Bridge_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.97 MB (3113043 bytes)
+  - [ItW Rural 03 - Free Version/TC_ItW Rural 18 Guardhouse_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Rural 03 - Free Version/TC_ItW Rural 18 Guardhouse_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.81 MB (2946939 bytes)
+  - [ItW Rural 03 - Free Version/TC_ItW Rural 19 Village Street_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Rural 03 - Free Version/TC_ItW Rural 19 Village Street_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.99 MB (3137799 bytes)
+  - [ItW Rural 03 - Free Version/TC_ItW Rural 20 Windmill_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Rural 03 - Free Version/TC_ItW Rural 20 Windmill_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 3.12 MB (3266418 bytes)
+  - [ItW Rural 04 - Free Version/TC_ItW Rural 21 Abandoned Barn_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Rural 04 - Free Version/TC_ItW Rural 21 Abandoned Barn_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.90 MB (1993148 bytes)
+  - [ItW Rural 04 - Free Version/TC_ItW Rural 22 Outpost_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Rural 04 - Free Version/TC_ItW Rural 22 Outpost_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.92 MB (2016057 bytes)
+  - [ItW Rural 04 - Free Version/TC_ItW Rural 23 Outcrop_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Rural 04 - Free Version/TC_ItW Rural 23 Outcrop_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.72 MB (1806819 bytes)
+  - [ItW Rural 04 - Free Version/TC_ItW Rural 24 Roadside Shrine_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Rural 04 - Free Version/TC_ItW Rural 24 Roadside Shrine_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.76 MB (1842046 bytes)
+  - [ItW Rural 05 - Free Version/ItW Rural 25 Farmland_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Rural 05 - Free Version/ItW Rural 25 Farmland_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.21 MB (2321300 bytes)
+  - [ItW Rural 05 - Free Version/ItW Rural 26 River Ford_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Rural 05 - Free Version/ItW Rural 26 River Ford_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.74 MB (1829446 bytes)
+  - [ItW Rural 05 - Free Version/ItW Rural 27 Coastal Path_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Rural 05 - Free Version/ItW Rural 27 Coastal Path_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.76 MB (1840543 bytes)
+  - [ItW Rural 05 - Free Version/ItW Rural 28 Plains Inselberg_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Rural 05 - Free Version/ItW Rural 28 Plains Inselberg_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.84 MB (1933263 bytes)
+  - [ItW Shadowfell 01 - Free Version/TC_Shadowfell 01 Watchtower_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Shadowfell 01 - Free Version/TC_Shadowfell 01 Watchtower_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.83 MB (1915559 bytes)
+  - [ItW Shadowfell 01 - Free Version/TC_Shadowfell 02 Chasm_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Shadowfell 01 - Free Version/TC_Shadowfell 02 Chasm_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.78 MB (1864914 bytes)
+  - [ItW Shadowfell 01 - Free Version/TC_Shadowfell 03 Clifftop_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Shadowfell 01 - Free Version/TC_Shadowfell 03 Clifftop_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.60 MB (1674526 bytes)
+  - [ItW Shadowfell 01 - Free Version/TC_Shadowfell 04 Tomb_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Shadowfell 01 - Free Version/TC_Shadowfell 04 Tomb_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.78 MB (1866287 bytes)
+  - [ItW Shadowfell 02 - Free Version/TC_Shadowfell 05 Darkoak Forest_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Shadowfell 02 - Free Version/TC_Shadowfell 05 Darkoak Forest_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 3.57 MB (3746466 bytes)
+  - [ItW Shadowfell 02 - Free Version/TC_Shadowfell 06 Roadside Ambush_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Shadowfell 02 - Free Version/TC_Shadowfell 06 Roadside Ambush_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 3.38 MB (3541071 bytes)
+  - [ItW Shadowfell 02 - Free Version/TC_Shadowfell 07 Fell Ruin_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Shadowfell 02 - Free Version/TC_Shadowfell 07 Fell Ruin_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 3.61 MB (3784879 bytes)
+  - [ItW Shadowfell 02 - Free Version/TC_Shadowfell 08 The Mists_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Shadowfell 02 - Free Version/TC_Shadowfell 08 The Mists_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.49 MB (1561507 bytes)
+  - [ItW Shadowfell 03 - Free Version/TC_ItW Shadowfell 09 Collapsing Ground_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Shadowfell 03 - Free Version/TC_ItW Shadowfell 09 Collapsing Ground_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.59 MB (1662001 bytes)
+  - [ItW Shadowfell 03 - Free Version/TC_ItW Shadowfell 10 Fetid Pools_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Shadowfell 03 - Free Version/TC_ItW Shadowfell 10 Fetid Pools_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.74 MB (1820511 bytes)
+  - [ItW Shadowfell 03 - Free Version/TC_ItW Shadowfell 11 Valley of the Dead_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Shadowfell 03 - Free Version/TC_ItW Shadowfell 11 Valley of the Dead_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.71 MB (1790195 bytes)
+  - [ItW Shadowfell 03 - Free Version/TC_ItW Shadowfell 12 Town Street_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Shadowfell 03 - Free Version/TC_ItW Shadowfell 12 Town Street_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.69 MB (1769528 bytes)
+  - [ItW Shops & Traders 01 - Free/TC_Adelfurths Magic Items Shop Interior Scene_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Shops & Traders 01 - Free/TC_Adelfurths Magic Items Shop Interior Scene_Free.jpg)
+    - **dimensions**: 1920 × 1080 px
+    - **filesize**: 0.81 MB (852464 bytes)
+  - [ItW Shops & Traders 01 - Free/TC_Empty Vial Apothecary Interior Scene_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Shops & Traders 01 - Free/TC_Empty Vial Apothecary Interior Scene_Free.jpg)
+    - **dimensions**: 1920 × 1140 px
+    - **filesize**: 2.01 MB (2104608 bytes)
+  - [ItW Shops & Traders 01 - Free/TC_ItW Traders 01 Adventuring Supplies City_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Shops & Traders 01 - Free/TC_ItW Traders 01 Adventuring Supplies City_Free_17x11.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 1.45 MB (1516538 bytes)
+  - [ItW Shops & Traders 01 - Free/TC_ItW Traders 02 Apothecary_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Shops & Traders 01 - Free/TC_ItW Traders 02 Apothecary_Free_17x11.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 1.42 MB (1490338 bytes)
+  - [ItW Shops & Traders 01 - Free/TC_ItW Traders 03 Magic Item Shop City_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Shops & Traders 01 - Free/TC_ItW Traders 03 Magic Item Shop City_Free_17x11.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 1.62 MB (1696684 bytes)
+  - [ItW Shops & Traders 01 - Free/TC_ItW Traders 04 Blacksmith_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Shops & Traders 01 - Free/TC_ItW Traders 04 Blacksmith_Free_17x11.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 1.42 MB (1485828 bytes)
+  - [ItW Shops & Traders 02 - Free/TC_Firestones Bookshop_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Shops & Traders 02 - Free/TC_Firestones Bookshop_Free.jpg)
+    - **dimensions**: 2380 × 2754 px
+    - **filesize**: 2.14 MB (2241886 bytes)
+  - [ItW Shops & Traders 02 - Free/TC_Firestones Bookshop_Free_Interior Scene.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Shops & Traders 02 - Free/TC_Firestones Bookshop_Free_Interior Scene.jpg)
+    - **dimensions**: 1920 × 980 px
+    - **filesize**: 1.52 MB (1593642 bytes)
+  - [ItW Shops & Traders 02 - Free/TC_Traders 05 Fence City_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Shops & Traders 02 - Free/TC_Traders 05 Fence City_Free_17x11.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 1.59 MB (1666783 bytes)
+  - [ItW Shops & Traders 02 - Free/TC_Traders 06 Bookstore City_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Shops & Traders 02 - Free/TC_Traders 06 Bookstore City_Free_17x11.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 1.42 MB (1487313 bytes)
+  - [ItW Shops & Traders 02 - Free/TC_Traders 07 Bakery City_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Shops & Traders 02 - Free/TC_Traders 07 Bakery City_Free_17x11.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 1.53 MB (1607969 bytes)
+  - [ItW Shops & Traders 03 - Free/TC_Traders 08 Fortune Teller City_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Shops & Traders 03 - Free/TC_Traders 08 Fortune Teller City_Free_17x11.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 1.53 MB (1606057 bytes)
+  - [ItW Shops & Traders 03 - Free/TC_Traders 09 Tinkerers Workshop City_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Shops & Traders 03 - Free/TC_Traders 09 Tinkerers Workshop City_Free_17x11.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 1.45 MB (1516333 bytes)
+  - [ItW Shops & Traders 03 - Free/TC_Traders 10 Jewellers City_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Shops & Traders 03 - Free/TC_Traders 10 Jewellers City_Free_17x11.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 1.53 MB (1602796 bytes)
+  - [ItW Shops & Traders 03 - Free/TC_Traders 11 Temple Services City_Grid_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Shops & Traders 03 - Free/TC_Traders 11 Temple Services City_Grid_17x11.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 1.56 MB (1631292 bytes)
+  - [ItW Shops & Traders 04 - Free Version/TC_ItW Traders 12 Tailor_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Shops & Traders 04 - Free Version/TC_ItW Traders 12 Tailor_Free_17x11.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 1.25 MB (1312211 bytes)
+  - [ItW Shops & Traders 04 - Free Version/TC_ItW Traders 13 Bank_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Shops & Traders 04 - Free Version/TC_ItW Traders 13 Bank_Free_17x11.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 1.20 MB (1258719 bytes)
+  - [ItW Shops & Traders 04 - Free Version/TC_ItW Traders 14 Microbrewery_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Shops & Traders 04 - Free Version/TC_ItW Traders 14 Microbrewery_Free_17x11.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 1.40 MB (1464263 bytes)
+  - [ItW Shops & Traders 04 - Free Version/TC_ItW Traders 15 Trading Post_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Shops & Traders 04 - Free Version/TC_ItW Traders 15 Trading Post_Free_17x11.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 1.46 MB (1526974 bytes)
+  - [ItW Sky Islands 01 - Free Version/TC_ItW Sky Islands 01 Sky Altar_Grid_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Sky Islands 01 - Free Version/TC_ItW Sky Islands 01 Sky Altar_Grid_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.41 MB (2532100 bytes)
+  - [ItW Sky Islands 01 - Free Version/TC_ItW Sky Islands 02 Arena_Grid_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Sky Islands 01 - Free Version/TC_ItW Sky Islands 02 Arena_Grid_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.22 MB (2332345 bytes)
+  - [ItW Sky Islands 01 - Free Version/TC_ItW Sky Islands 03 Pool_Grid_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Sky Islands 01 - Free Version/TC_ItW Sky Islands 03 Pool_Grid_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.98 MB (2076570 bytes)
+  - [ItW Sky Islands 01 - Free Version/TC_ItW Sky Islands 04 Ruins_Grid_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Sky Islands 01 - Free Version/TC_ItW Sky Islands 04 Ruins_Grid_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.30 MB (2412794 bytes)
+  - [ItW Swamps 02 - Free Version/TC_ItW Swamps 05 Swamp Dock_Grid_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Swamps 02 - Free Version/TC_ItW Swamps 05 Swamp Dock_Grid_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.63 MB (2761016 bytes)
+  - [ItW Swamps 02 - Free Version/TC_ItW Swamps 06 Floating Home_Grid_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Swamps 02 - Free Version/TC_ItW Swamps 06 Floating Home_Grid_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.62 MB (2744481 bytes)
+  - [ItW Swamps 02 - Free Version/TC_ItW Swamps 07 Hanging Tree_Grid_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Swamps 02 - Free Version/TC_ItW Swamps 07 Hanging Tree_Grid_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 3.21 MB (3361399 bytes)
+  - [ItW Swamps 02 - Free Version/TC_ItW Swamps 08 Tree House_Grid_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Swamps 02 - Free Version/TC_ItW Swamps 08 Tree House_Grid_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 3.59 MB (3769422 bytes)
+  - [ItW Urban 02 - Free/TC_ItW Urban 07 City Street T_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Urban 02 - Free/TC_ItW Urban 07 City Street T_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.88 MB (3025053 bytes)
+  - [ItW Urban 02 - Free/TC_ItW Urban 08 City Street Plaza Market_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Urban 02 - Free/TC_ItW Urban 08 City Street Plaza Market_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.85 MB (2991529 bytes)
+  - [ItW Urban 02 - Free/TC_ItW Urban 09 City Street Side Roads_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Urban 02 - Free/TC_ItW Urban 09 City Street Side Roads_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.94 MB (3078956 bytes)
+  - [ItW Urban 02 - Free/TC_ItW Urban 10 City Street Alleys_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Urban 02 - Free/TC_ItW Urban 10 City Street Alleys_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.86 MB (3003966 bytes)
+  - [ItW Urban 02 - Free/TC_ItW Urban 11 City Street_Free_88x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Urban 02 - Free/TC_ItW Urban 11 City Street_Free_88x17.jpg)
+    - **dimensions**: 2380 × 12320 px
+    - **filesize**: 6.98 MB (7321473 bytes)
+  - [ItW Urban 03 - Free/ItW Urban 12 City Riverside_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Urban 03 - Free/ItW Urban 12 City Riverside_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 4.10 MB (4303386 bytes)
+  - [ItW Urban 03 - Free/ItW Urban 13 City Theatre_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Urban 03 - Free/ItW Urban 13 City Theatre_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 3.96 MB (4152498 bytes)
+  - [ItW Urban 03 - Free/ItW Urban 14 Bath House_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Urban 03 - Free/ItW Urban 14 Bath House_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 3.41 MB (3573192 bytes)
+  - [ItW Urban 03 - Free/ItW Urban 15 Rooftops_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Urban 03 - Free/ItW Urban 15 Rooftops_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 3.98 MB (4174458 bytes)
+  - [ItW Urban 04 - Free Version/ItW Urban 16 Winding Paths_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Urban 04 - Free Version/ItW Urban 16 Winding Paths_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.97 MB (2066889 bytes)
+  - [ItW Urban 04 - Free Version/ItW Urban 17 Crossroads_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Urban 04 - Free Version/ItW Urban 17 Crossroads_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.85 MB (1937051 bytes)
+  - [ItW Urban 04 - Free Version/ItW Urban 18 Meeting Point_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Urban 04 - Free Version/ItW Urban 18 Meeting Point_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.93 MB (2023136 bytes)
+  - [ItW Urban 04 - Free Version/ItW Urban 19 Dock Overlook_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Urban 04 - Free Version/ItW Urban 19 Dock Overlook_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.95 MB (2049496 bytes)
+  - [ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest 02 Bears Cave Canopy_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest 02 Bears Cave Canopy_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.12 MB (1174490 bytes)
+  - [ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest 02 Bears Cave Combined_Free_22x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest 02 Bears Cave Combined_Free_22x34.jpg)
+    - **dimensions**: 1584 × 2448 px
+    - **filesize**: 2.10 MB (2206814 bytes)
+  - [ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest 02 Bears Cave_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest 02 Bears Cave_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.02 MB (1065652 bytes)
+  - [ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 01 Forked Path Canopy_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 01 Forked Path Canopy_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.52 MB (1590987 bytes)
+  - [ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 01 Forked Path Combined_Free_22x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 01 Forked Path Combined_Free_22x34.jpg)
+    - **dimensions**: 1584 × 2448 px
+    - **filesize**: 2.74 MB (2874497 bytes)
+  - [ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 01 Forked Path_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 01 Forked Path_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.26 MB (1324406 bytes)
+  - [ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 03 Cabin Combined_Free_22x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 03 Cabin Combined_Free_22x34.jpg)
+    - **dimensions**: 1584 × 2448 px
+    - **filesize**: 2.36 MB (2473811 bytes)
+  - [ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 03 Cabin Roof_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 03 Cabin Roof_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.25 MB (1313075 bytes)
+  - [ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 03 Cabin_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 03 Cabin_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.14 MB (1195933 bytes)
+  - [ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 04 Temple Ruins Canopy_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 04 Temple Ruins Canopy_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.37 MB (1435637 bytes)
+  - [ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 04 Temple Ruins Combined_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 04 Temple Ruins Combined_Free_22x17.jpg)
+    - **dimensions**: 1584 × 2448 px
+    - **filesize**: 2.61 MB (2732263 bytes)
+  - [ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 04 Temple Ruins_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 04 Temple Ruins_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.27 MB (1335212 bytes)
+  - [ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 05 Clearing Canopy_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 05 Clearing Canopy_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.27 MB (1333201 bytes)
+  - [ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 05 Clearing Combined_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 05 Clearing Combined_Free_22x17.jpg)
+    - **dimensions**: 1584 × 2448 px
+    - **filesize**: 2.21 MB (2320011 bytes)
+  - [ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 05 Clearing_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 05 Clearing_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.97 MB (1021184 bytes)
+  - [ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 06 Forest Camp Canopy_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 06 Forest Camp Canopy_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.29 MB (1357359 bytes)
+  - [ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 06 Forest Camp Combined_Free_22x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 06 Forest Camp Combined_Free_22x34.jpg)
+    - **dimensions**: 1584 × 2448 px
+    - **filesize**: 2.26 MB (2368533 bytes)
+  - [ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 06 Forest Camp_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 06 Forest Camp_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.00 MB (1046637 bytes)
+  - [ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 08 Copse Canopy_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 08 Copse Canopy_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.35 MB (1411791 bytes)
+  - [ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 08 Copse Combined_Free_22x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 08 Copse Combined_Free_22x34.jpg)
+    - **dimensions**: 1584 × 2448 px
+    - **filesize**: 2.52 MB (2640915 bytes)
+  - [ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 08 Copse_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 08 Copse_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.21 MB (1267173 bytes)
+  - [ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 09 Blight Woods_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 09 Blight Woods_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.17 MB (1227254 bytes)
+  - [ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 10 Lumber Camp Combined_Free_22x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 10 Lumber Camp Combined_Free_22x34.jpg)
+    - **dimensions**: 1584 × 2448 px
+    - **filesize**: 2.67 MB (2802689 bytes)
+  - [ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 10 Lumber Camp Roof_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 10 Lumber Camp Roof_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.37 MB (1438952 bytes)
+  - [ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 10 Lumber Camp_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/Forests Winter 01 - Free/TC_ItW Forest Winter 10 Lumber Camp_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.34 MB (1404101 bytes)
+  - [ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter 01 Ambush_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter 01 Ambush_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.17 MB (1228983 bytes)
+  - [ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter 02 Crossroads_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter 02 Crossroads_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.34 MB (1408081 bytes)
+  - [ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter 03 Fishermans Hut Combined_Free_22x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter 03 Fishermans Hut Combined_Free_22x34.jpg)
+    - **dimensions**: 1584 × 2448 px
+    - **filesize**: 2.42 MB (2542220 bytes)
+  - [ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter 03 Fishermans Hut Roof_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter 03 Fishermans Hut Roof_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.24 MB (1295828 bytes)
+  - [ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter 03 Fishermans Hut_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter 03 Fishermans Hut_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.23 MB (1284892 bytes)
+  - [ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter 04 River Bridge_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter 04 River Bridge_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.21 MB (1272221 bytes)
+  - [ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter 05 Road_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter 05 Road_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.27 MB (1327329 bytes)
+  - [ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter 07 Swimming Pond_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter 07 Swimming Pond_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.13 MB (1184938 bytes)
+  - [ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter 08 Clearing_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter 08 Clearing_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.09 MB (1139983 bytes)
+  - [ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter 09 Orchards_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter 09 Orchards_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.20 MB (1258568 bytes)
+  - [ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter 10 Campsite_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter 10 Campsite_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.23 MB (1285759 bytes)
+  - [ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter 11 Sawmill Combined_Free_22x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter 11 Sawmill Combined_Free_22x34.jpg)
+    - **dimensions**: 1584 × 2448 px
+    - **filesize**: 2.19 MB (2293511 bytes)
+  - [ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter 11 Sawmill Roof_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter 11 Sawmill Roof_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.13 MB (1187459 bytes)
+  - [ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter 11 Sawmill_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter 11 Sawmill_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.09 MB (1139212 bytes)
+  - [ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter 12 Cottages Combined_Free_22x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter 12 Cottages Combined_Free_22x34.jpg)
+    - **dimensions**: 1584 × 2448 px
+    - **filesize**: 2.32 MB (2437349 bytes)
+  - [ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter 12 Cottages Roof_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter 12 Cottages Roof_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.18 MB (1232320 bytes)
+  - [ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter 12 Cottages_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter 12 Cottages_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.18 MB (1239105 bytes)
+  - [ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter Snow Base_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/ItW Winter 01 - Free/ItW Rural Winter 01 - Free/TC_ItW Rural Winter Snow Base_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.92 MB (959769 bytes)
+  - [Modular Castles 01 - Free/Castle Modular Tiles Sample/TC_Ramparts Tile Grey Corner 04_9x9.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 01 - Free/Castle Modular Tiles Sample/TC_Ramparts Tile Grey Corner 04_9x9.png)
+    - **dimensions**: 1260 × 1260 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 1.48 MB (1549965 bytes)
+  - [Modular Castles 01 - Free/Castle Modular Tiles Sample/TC_Ramparts Tile Grey Straight 01_9x9.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 01 - Free/Castle Modular Tiles Sample/TC_Ramparts Tile Grey Straight 01_9x9.png)
+    - **dimensions**: 1260 × 1260 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 1.22 MB (1275542 bytes)
+  - [Modular Castles 01 - Free/Castle Modular Tiles Sample/TC_Ramparts Tile Grey Straight 03_9x9.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 01 - Free/Castle Modular Tiles Sample/TC_Ramparts Tile Grey Straight 03_9x9.png)
+    - **dimensions**: 1260 × 1260 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 1.57 MB (1647383 bytes)
+  - [Modular Castles 01 - Free/Castle Modular Tiles Sample/TC_Ramparts Tile Grey Straight 08_9x9.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 01 - Free/Castle Modular Tiles Sample/TC_Ramparts Tile Grey Straight 08_9x9.png)
+    - **dimensions**: 1260 × 1260 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 1.42 MB (1485402 bytes)
+  - [Modular Castles 01 - Free/Castle Modular Tiles Sample/TC_Tower Tile Grey Circle Corner 01_9x9.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 01 - Free/Castle Modular Tiles Sample/TC_Tower Tile Grey Circle Corner 01_9x9.png)
+    - **dimensions**: 1260 × 1260 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 1.76 MB (1845063 bytes)
+  - [Modular Castles 01 - Free/Castle Modular Tiles Sample/TC_Tower Tile Grey Circle Top 01_9x9.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 01 - Free/Castle Modular Tiles Sample/TC_Tower Tile Grey Circle Top 01_9x9.png)
+    - **dimensions**: 1260 × 1260 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 2.35 MB (2459028 bytes)
+  - [Modular Castles 01 - Free/TC_Modular Castle Sample Map_Free_81x72.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 01 - Free/TC_Modular Castle Sample Map_Free_81x72.jpg)
+    - **dimensions**: 5832 × 5184 px
+    - **filesize**: 8.17 MB (8568690 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Angled Corner 01_3x3.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Angled Corner 01_3x3.png)
+    - **dimensions**: 420 × 420 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.16 MB (163021 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Angled Corner 02_5x5.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Angled Corner 02_5x5.png)
+    - **dimensions**: 700 × 700 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.51 MB (538695 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corner 01_3x3.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corner 01_3x3.png)
+    - **dimensions**: 420 × 420 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.17 MB (182788 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corner 02_3x3.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corner 02_3x3.png)
+    - **dimensions**: 420 × 420 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.17 MB (181797 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corner 03_3x3.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corner 03_3x3.png)
+    - **dimensions**: 420 × 420 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.17 MB (179958 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corner 04_3x3.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corner 04_3x3.png)
+    - **dimensions**: 420 × 420 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.17 MB (178829 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corner 05_3x3.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corner 05_3x3.png)
+    - **dimensions**: 420 × 420 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.17 MB (174877 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corner 06_3x3.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corner 06_3x3.png)
+    - **dimensions**: 420 × 420 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.15 MB (162345 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corner 07_2x3.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corner 07_2x3.png)
+    - **dimensions**: 280 × 420 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.10 MB (104192 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corridor 01_2x4.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corridor 01_2x4.png)
+    - **dimensions**: 280 × 560 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.16 MB (166969 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corridor 02_1x4.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corridor 02_1x4.png)
+    - **dimensions**: 140 × 560 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.08 MB (86107 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corridor Door 01_2x4.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corridor Door 01_2x4.png)
+    - **dimensions**: 280 × 560 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.14 MB (148606 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corridor Door 02_2x4.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corridor Door 02_2x4.png)
+    - **dimensions**: 280 × 560 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.15 MB (160441 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corridor Door 03_2x4.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corridor Door 03_2x4.png)
+    - **dimensions**: 280 × 560 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.15 MB (154928 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corridor Door 04_1x4.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corridor Door 04_1x4.png)
+    - **dimensions**: 140 × 560 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.08 MB (80231 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corridor End 01_3x4.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corridor End 01_3x4.png)
+    - **dimensions**: 420 × 560 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.18 MB (183947 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corridor End 02_3x4.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corridor End 02_3x4.png)
+    - **dimensions**: 420 × 560 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.19 MB (198574 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corridor Slits 01_2x4.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corridor Slits 01_2x4.png)
+    - **dimensions**: 280 × 560 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.16 MB (170163 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corridor Slits 02_1x4.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corridor Slits 02_1x4.png)
+    - **dimensions**: 140 × 560 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.09 MB (89651 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corridor Window 01_2x4.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corridor Window 01_2x4.png)
+    - **dimensions**: 280 × 560 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.16 MB (166732 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corridor Window 02_1x4.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Corridor Window 02_1x4.png)
+    - **dimensions**: 140 × 560 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.08 MB (86706 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Door 01_2x3.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Door 01_2x3.png)
+    - **dimensions**: 280 × 420 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.13 MB (134826 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Door 02_2x3.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Door 02_2x3.png)
+    - **dimensions**: 280 × 420 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.14 MB (147420 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Door 03_1x3.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Door 03_1x3.png)
+    - **dimensions**: 140 × 420 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.07 MB (71102 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Door 04_1x2.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Door 04_1x2.png)
+    - **dimensions**: 140 × 280 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.04 MB (38404 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Inverse Corner 01_4x4.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Inverse Corner 01_4x4.png)
+    - **dimensions**: 560 × 560 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.38 MB (394556 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Inverse Corner 02_3x3.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Inverse Corner 02_3x3.png)
+    - **dimensions**: 420 × 420 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.19 MB (200593 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Inverse Corner 03_2x2.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Inverse Corner 03_2x2.png)
+    - **dimensions**: 280 × 280 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.11 MB (114937 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Opening 01_2x3.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Opening 01_2x3.png)
+    - **dimensions**: 280 × 420 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.14 MB (151238 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Pillar 01_2x2.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Pillar 01_2x2.png)
+    - **dimensions**: 280 × 280 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.12 MB (126505 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Side 01_2x3.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Side 01_2x3.png)
+    - **dimensions**: 280 × 420 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.15 MB (152740 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Side 02_1x3.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Side 02_1x3.png)
+    - **dimensions**: 140 × 420 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.08 MB (79209 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Side 03_2x2.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Side 03_2x2.png)
+    - **dimensions**: 280 × 280 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.08 MB (83441 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Side 04_1x2.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Side 04_1x2.png)
+    - **dimensions**: 140 × 280 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.04 MB (44197 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Slits 01_2x3.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Slits 01_2x3.png)
+    - **dimensions**: 280 × 420 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.15 MB (157326 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Slits 02_2x3.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Slits 02_2x3.png)
+    - **dimensions**: 280 × 420 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.15 MB (155171 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Slits 03_2x3.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Slits 03_2x3.png)
+    - **dimensions**: 280 × 420 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.15 MB (154835 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Slits 04_1x3.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Slits 04_1x3.png)
+    - **dimensions**: 140 × 420 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.08 MB (81049 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Slits 05_2x2.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Slits 05_2x2.png)
+    - **dimensions**: 280 × 280 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.08 MB (85870 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Slits 06_1x2.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Slits 06_1x2.png)
+    - **dimensions**: 140 × 280 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.04 MB (45261 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Stairs 01_4x3.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Stairs 01_4x3.png)
+    - **dimensions**: 560 × 420 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.21 MB (223882 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Window 01_2x3.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Window 01_2x3.png)
+    - **dimensions**: 280 × 420 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.15 MB (152641 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Window 02_2x3.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Window 02_2x3.png)
+    - **dimensions**: 280 × 420 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.15 MB (152634 bytes)
+  - [Modular Castles 02 - Free/TC_Castle Interior Tile Grey Window 03_1x3.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Into The Wilds - Free/Modular Castles 02 - Free/TC_Castle Interior Tile Grey Window 03_1x3.png)
+    - **dimensions**: 140 × 420 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.08 MB (79546 bytes)
+- [Mansions Manors & Palaces - Free](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/)
+  - [01 Governors Residence/Governors Residence Banquet Hall Scene_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/01 Governors Residence/Governors Residence Banquet Hall Scene_Free.jpg)
+    - **dimensions**: 1920 × 970 px
+    - **filesize**: 1.36 MB (1423189 bytes)
+  - [01 Governors Residence/TC_Governors Residence 00 Safe Room_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/01 Governors Residence/TC_Governors Residence 00 Safe Room_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 0.98 MB (1023469 bytes)
+  - [01 Governors Residence/TC_Governors Residence 01 Ballroom_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/01 Governors Residence/TC_Governors Residence 01 Ballroom_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 6.20 MB (6499068 bytes)
+  - [01 Governors Residence/TC_Governors Residence 02 Bedrooms_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/01 Governors Residence/TC_Governors Residence 02 Bedrooms_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 5.87 MB (6160054 bytes)
+  - [01 Governors Residence/TC_Governors Residence 03 Roof_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/01 Governors Residence/TC_Governors Residence 03 Roof_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 5.82 MB (6104151 bytes)
+  - [01 Governors Residence/TC_Governors Residence_Free_44x68.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/01 Governors Residence/TC_Governors Residence_Free_44x68.jpg)
+    - **dimensions**: 6160 × 9520 px
+    - **filesize**: 10.35 MB (10854489 bytes)
+  - [02 Hacienda/Hacienda Courtyard Scene - Free Version.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/02 Hacienda/Hacienda Courtyard Scene - Free Version.jpg)
+    - **dimensions**: 1920 × 975 px
+    - **filesize**: 0.89 MB (931937 bytes)
+  - [02 Hacienda/TC_Hacienda 01 Courtyard_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/02 Hacienda/TC_Hacienda 01 Courtyard_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 5.50 MB (5769986 bytes)
+  - [02 Hacienda/TC_Hacienda 02 Master Bedroom_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/02 Hacienda/TC_Hacienda 02 Master Bedroom_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 6.06 MB (6354685 bytes)
+  - [02 Hacienda/TC_Hacienda 03 Roof_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/02 Hacienda/TC_Hacienda 03 Roof_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 6.02 MB (6309507 bytes)
+  - [02 Hacienda/TC_Hacienda_Free_44x68.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/02 Hacienda/TC_Hacienda_Free_44x68.jpg)
+    - **dimensions**: 3080 × 4760 px
+    - **filesize**: 6.31 MB (6618930 bytes)
+  - [03 Manor House/TC_Manor House 00 Basement_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/03 Manor House/TC_Manor House 00 Basement_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 0.97 MB (1017640 bytes)
+  - [03 Manor House/TC_Manor House 01 Grand Hall_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/03 Manor House/TC_Manor House 01 Grand Hall_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 7.42 MB (7776411 bytes)
+  - [03 Manor House/TC_Manor House 02 Bedrooms_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/03 Manor House/TC_Manor House 02 Bedrooms_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 7.00 MB (7341382 bytes)
+  - [03 Manor House/TC_Manor House 03 Roof_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/03 Manor House/TC_Manor House 03 Roof_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 6.24 MB (6547670 bytes)
+  - [03 Manor House/TC_Manor House_Free_44x68.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/03 Manor House/TC_Manor House_Free_44x68.jpg)
+    - **dimensions**: 3080 × 4760 px
+    - **filesize**: 4.58 MB (4798573 bytes)
+  - [04 Crescent Rowhouse/TC_Crescent Rowhouse_Free_63x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/04 Crescent Rowhouse/TC_Crescent Rowhouse_Free_63x34.jpg)
+    - **dimensions**: 8820 × 4760 px
+    - **filesize**: 5.67 MB (5943343 bytes)
+  - [05 Lagoon Palace Audience Hall/TC_Audience Hall 01 Lagoon_Grid_22x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/05 Lagoon Palace Audience Hall/TC_Audience Hall 01 Lagoon_Grid_22x34.jpg)
+    - **dimensions**: 3080 × 4760 px
+    - **filesize**: 5.68 MB (5954321 bytes)
+  - [05 Lagoon Palace Audience Hall/TC_Audience Hall 02 Balconies_Grid_22x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/05 Lagoon Palace Audience Hall/TC_Audience Hall 02 Balconies_Grid_22x34.jpg)
+    - **dimensions**: 3080 × 4760 px
+    - **filesize**: 5.32 MB (5577895 bytes)
+  - [05 Lagoon Palace Audience Hall/TC_Audience Hall 03 Roof_Free_22x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/05 Lagoon Palace Audience Hall/TC_Audience Hall 03 Roof_Free_22x34.jpg)
+    - **dimensions**: 3080 × 4760 px
+    - **filesize**: 5.57 MB (5840798 bytes)
+  - [05 Lagoon Palace Audience Hall/TC_Lagoon Palace Throne Room Interior Scene_Free Version.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/05 Lagoon Palace Audience Hall/TC_Lagoon Palace Throne Room Interior Scene_Free Version.jpg)
+    - **dimensions**: 1920 × 975 px
+    - **filesize**: 1.53 MB (1603063 bytes)
+  - [06 Shinden Zukuri Estate/TC_Shinden Zukuri 01 Estate_Free_52x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/06 Shinden Zukuri Estate/TC_Shinden Zukuri 01 Estate_Free_52x44.jpg)
+    - **dimensions**: 7280 × 6160 px
+    - **filesize**: 9.59 MB (10053488 bytes)
+  - [06 Shinden Zukuri Estate/TC_Shinden Zukuri 02 Roof_Free_52x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/06 Shinden Zukuri Estate/TC_Shinden Zukuri 02 Roof_Free_52x44.jpg)
+    - **dimensions**: 7280 × 6160 px
+    - **filesize**: 8.17 MB (8562644 bytes)
+  - [06 Shinden Zukuri Estate/TC_Shinden Zukuri_Free_52x88.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/06 Shinden Zukuri Estate/TC_Shinden Zukuri_Free_52x88.jpg)
+    - **dimensions**: 7280 × 12320 px
+    - **filesize**: 14.30 MB (14998780 bytes)
+  - [07 Lagoon Palace Gardens/TC_Lagoon Gardens 01 Tiers_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/07 Lagoon Palace Gardens/TC_Lagoon Gardens 01 Tiers_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 6.74 MB (7067467 bytes)
+  - [07 Lagoon Palace Gardens/TC_Lagoon Gardens 02 Roof_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/07 Lagoon Palace Gardens/TC_Lagoon Gardens 02 Roof_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 6.42 MB (6728625 bytes)
+  - [07 Lagoon Palace Gardens/TC_Lagoon Gardens_Free_44x68.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/07 Lagoon Palace Gardens/TC_Lagoon Gardens_Free_44x68.jpg)
+    - **dimensions**: 6160 × 9520 px
+    - **filesize**: 12.94 MB (13569213 bytes)
+  - [08 Lagoon Palace Grand Halls/TC_Lagoon Palace 01 Halls_Free_68x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/08 Lagoon Palace Grand Halls/TC_Lagoon Palace 01 Halls_Free_68x44.jpg)
+    - **dimensions**: 9520 × 6160 px
+    - **filesize**: 12.05 MB (12639437 bytes)
+  - [08 Lagoon Palace Grand Halls/TC_Lagoon Palace 02 Guard Walkway_Free_68x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/08 Lagoon Palace Grand Halls/TC_Lagoon Palace 02 Guard Walkway_Free_68x44.jpg)
+    - **dimensions**: 9520 × 6160 px
+    - **filesize**: 11.40 MB (11955079 bytes)
+  - [08 Lagoon Palace Grand Halls/TC_Lagoon Palace 03 Master Bedroom_Free_68x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/08 Lagoon Palace Grand Halls/TC_Lagoon Palace 03 Master Bedroom_Free_68x44.jpg)
+    - **dimensions**: 9520 × 6160 px
+    - **filesize**: 11.19 MB (11730151 bytes)
+  - [08 Lagoon Palace Grand Halls/TC_Lagoon Palace 04 Roof_Free_68x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/08 Lagoon Palace Grand Halls/TC_Lagoon Palace 04 Roof_Free_68x44.jpg)
+    - **dimensions**: 9520 × 6160 px
+    - **filesize**: 10.76 MB (11279410 bytes)
+  - [09 Ludus Magnus/TC_Ludus Magnus 01 Training Grounds_Free_22x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/09 Ludus Magnus/TC_Ludus Magnus 01 Training Grounds_Free_22x34.jpg)
+    - **dimensions**: 3080 × 4760 px
+    - **filesize**: 2.31 MB (2422873 bytes)
+  - [09 Ludus Magnus/TC_Ludus Magnus 02 House Interior_Free_22x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/09 Ludus Magnus/TC_Ludus Magnus 02 House Interior_Free_22x34.jpg)
+    - **dimensions**: 3080 × 4760 px
+    - **filesize**: 3.26 MB (3416323 bytes)
+  - [09 Ludus Magnus/TC_Ludus Magnus 03 Rooftop_Free_22x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/09 Ludus Magnus/TC_Ludus Magnus 03 Rooftop_Free_22x34.jpg)
+    - **dimensions**: 3080 × 4760 px
+    - **filesize**: 3.55 MB (3722499 bytes)
+  - [09 Ludus Magnus/TC_Ludus Magnus_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Mansions Manors & Palaces - Free/09 Ludus Magnus/TC_Ludus Magnus_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 5.48 MB (5742672 bytes)
+- [Modular Tile Sets - Free](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/)
+  - [01 Build-A-Bastion 01 Basic/Example Bastions/TC_Build-A-Bastion Example 01_Free_10x8.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/01 Build-A-Bastion 01 Basic/Example Bastions/TC_Build-A-Bastion Example 01_Free_10x8.png)
+    - **dimensions**: 1400 × 1120 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 1.52 MB (1596916 bytes)
+  - [01 Build-A-Bastion 01 Basic/Example Bastions/TC_Build-A-Bastion Example 02_Free_18x11.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/01 Build-A-Bastion 01 Basic/Example Bastions/TC_Build-A-Bastion Example 02_Free_18x11.png)
+    - **dimensions**: 2520 × 1540 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 4.09 MB (4283661 bytes)
+  - [01 Build-A-Bastion 01 Basic/Example Bastions/TC_Build-A-Bastion Example 03_Free_24x20.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/01 Build-A-Bastion 01 Basic/Example Bastions/TC_Build-A-Bastion Example 03_Free_24x20.png)
+    - **dimensions**: 3360 × 2800 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 11.23 MB (11780435 bytes)
+  - [01 Build-A-Bastion 01 Basic/Sample Tiles/TC_Bastion Basic_Bedroom Cramped 01_Wood_4x4.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/01 Build-A-Bastion 01 Basic/Sample Tiles/TC_Bastion Basic_Bedroom Cramped 01_Wood_4x4.png)
+    - **dimensions**: 560 × 560 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.34 MB (360322 bytes)
+  - [01 Build-A-Bastion 01 Basic/Sample Tiles/TC_Bastion Basic_Bedroom Roomy 02_Wood_5x4.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/01 Build-A-Bastion 01 Basic/Sample Tiles/TC_Bastion Basic_Bedroom Roomy 02_Wood_5x4.png)
+    - **dimensions**: 700 × 560 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.42 MB (438588 bytes)
+  - [01 Build-A-Bastion 01 Basic/Sample Tiles/TC_Bastion Basic_Courtyard Roomy 02_Wood_6x6.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/01 Build-A-Bastion 01 Basic/Sample Tiles/TC_Bastion Basic_Courtyard Roomy 02_Wood_6x6.png)
+    - **dimensions**: 840 × 840 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.81 MB (844569 bytes)
+  - [01 Build-A-Bastion 01 Basic/Sample Tiles/TC_Bastion Basic_Dining Room Roomy 01_Wood_7x6.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/01 Build-A-Bastion 01 Basic/Sample Tiles/TC_Bastion Basic_Dining Room Roomy 01_Wood_7x6.png)
+    - **dimensions**: 980 × 840 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.79 MB (828294 bytes)
+  - [01 Build-A-Bastion 01 Basic/Sample Tiles/TC_Bastion Basic_Kitchen Roomy 03_Wood_6x7.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/01 Build-A-Bastion 01 Basic/Sample Tiles/TC_Bastion Basic_Kitchen Roomy 03_Wood_6x7.png)
+    - **dimensions**: 840 × 980 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.83 MB (867711 bytes)
+  - [01 Build-A-Bastion 01 Basic/Sample Tiles/TC_Bastion Basic_Parlor Roomy 04_Wood_6x6.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/01 Build-A-Bastion 01 Basic/Sample Tiles/TC_Bastion Basic_Parlor Roomy 04_Wood_6x6.png)
+    - **dimensions**: 840 × 840 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.80 MB (835410 bytes)
+  - [01 Build-A-Bastion 01 Basic/Sample Tiles/TC_Bastion Basic_Storage Roomy 01_Wood_5x4.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/01 Build-A-Bastion 01 Basic/Sample Tiles/TC_Bastion Basic_Storage Roomy 01_Wood_5x4.png)
+    - **dimensions**: 700 × 560 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.43 MB (453458 bytes)
+  - [01 Build-A-Bastion 01 Basic/Sample Tiles/TC_Bastion Basic_Washroom Roomy 01_Wood_5x4.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/01 Build-A-Bastion 01 Basic/Sample Tiles/TC_Bastion Basic_Washroom Roomy 01_Wood_5x4.png)
+    - **dimensions**: 700 × 560 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.41 MB (428568 bytes)
+  - [01 Build-A-Bastion 01 Basic/Sample Tiles/TC_Bastion Parts_Door 01_Wood_3x2.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/01 Build-A-Bastion 01 Basic/Sample Tiles/TC_Bastion Parts_Door 01_Wood_3x2.png)
+    - **dimensions**: 420 × 280 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.17 MB (180006 bytes)
+  - [01 Build-A-Bastion 01 Basic/Sample Tiles/TC_Bastion Parts_Window 02_Wood_3x2.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/01 Build-A-Bastion 01 Basic/Sample Tiles/TC_Bastion Parts_Window 02_Wood_3x2.png)
+    - **dimensions**: 420 × 280 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.17 MB (180555 bytes)
+  - [01 Build-A-Bastion 01 Basic/Sample Tiles/_TC_Build-A-Bastion 01_Sample Tiles.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/01 Build-A-Bastion 01 Basic/Sample Tiles/_TC_Build-A-Bastion 01_Sample Tiles.png)
+    - **dimensions**: 1820 × 2240 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 3.68 MB (3859753 bytes)
+  - [02 Build-A-Bastion 02 Special/Example Bastions/TC_Build-A-Bastion Example 04_Free_23x12.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/02 Build-A-Bastion 02 Special/Example Bastions/TC_Build-A-Bastion Example 04_Free_23x12.png)
+    - **dimensions**: 3220 × 1680 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 6.23 MB (6533195 bytes)
+  - [02 Build-A-Bastion 02 Special/Example Bastions/TC_Build-A-Bastion Example 05_Free_22x18.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/02 Build-A-Bastion 02 Special/Example Bastions/TC_Build-A-Bastion Example 05_Free_22x18.png)
+    - **dimensions**: 3080 × 2520 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 8.48 MB (8895191 bytes)
+  - [02 Build-A-Bastion 02 Special/Example Bastions/TC_Build-A-Bastion Example 06_Free_23x20.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/02 Build-A-Bastion 02 Special/Example Bastions/TC_Build-A-Bastion Example 06_Free_23x20.png)
+    - **dimensions**: 3220 × 2800 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 9.34 MB (9788875 bytes)
+  - [02 Build-A-Bastion 02 Special/Sample Tiles/TC_Bastion Parts_Defensive Wall 04_Wood_4x2.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/02 Build-A-Bastion 02 Special/Sample Tiles/TC_Bastion Parts_Defensive Wall 04_Wood_4x2.png)
+    - **dimensions**: 560 × 280 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.03 MB (29395 bytes)
+  - [02 Build-A-Bastion 02 Special/Sample Tiles/TC_Bastion Parts_Defensive Wall 08_Wood_3x3.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/02 Build-A-Bastion 02 Special/Sample Tiles/TC_Bastion Parts_Defensive Wall 08_Wood_3x3.png)
+    - **dimensions**: 420 × 420 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.03 MB (34559 bytes)
+  - [02 Build-A-Bastion 02 Special/Sample Tiles/TC_Bastion Parts_Defensive Wall Rampart 07_Wood_4x3.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/02 Build-A-Bastion 02 Special/Sample Tiles/TC_Bastion Parts_Defensive Wall Rampart 07_Wood_4x3.png)
+    - **dimensions**: 560 × 420 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.09 MB (92368 bytes)
+  - [02 Build-A-Bastion 02 Special/Sample Tiles/TC_Bastion Parts_Defensive Wall Rampart 13_Wood_4x4.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/02 Build-A-Bastion 02 Special/Sample Tiles/TC_Bastion Parts_Defensive Wall Rampart 13_Wood_4x4.png)
+    - **dimensions**: 560 × 560 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.14 MB (149532 bytes)
+  - [02 Build-A-Bastion 02 Special/Sample Tiles/TC_Bastion Special_Arcane Study Roomy 01_Wood_7x6.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/02 Build-A-Bastion 02 Special/Sample Tiles/TC_Bastion Special_Arcane Study Roomy 01_Wood_7x6.png)
+    - **dimensions**: 980 × 840 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.82 MB (858726 bytes)
+  - [02 Build-A-Bastion 02 Special/Sample Tiles/TC_Bastion Special_Armory Roomy 01_Wood_6x6.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/02 Build-A-Bastion 02 Special/Sample Tiles/TC_Bastion Special_Armory Roomy 01_Wood_6x6.png)
+    - **dimensions**: 840 × 840 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.81 MB (853193 bytes)
+  - [02 Build-A-Bastion 02 Special/Sample Tiles/TC_Bastion Special_Greenhouse Roomy 01_Wood_7x5.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/02 Build-A-Bastion 02 Special/Sample Tiles/TC_Bastion Special_Greenhouse Roomy 01_Wood_7x5.png)
+    - **dimensions**: 980 × 700 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.84 MB (882744 bytes)
+  - [02 Build-A-Bastion 02 Special/Sample Tiles/TC_Bastion Special_Library Roomy 01_Wood_6x6.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/02 Build-A-Bastion 02 Special/Sample Tiles/TC_Bastion Special_Library Roomy 01_Wood_6x6.png)
+    - **dimensions**: 840 × 840 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.77 MB (806644 bytes)
+  - [02 Build-A-Bastion 02 Special/Sample Tiles/TC_Bastion Special_Sanctuary Roomy 01_Wood_6x6.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/02 Build-A-Bastion 02 Special/Sample Tiles/TC_Bastion Special_Sanctuary Roomy 01_Wood_6x6.png)
+    - **dimensions**: 840 × 840 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.78 MB (821613 bytes)
+  - [02 Build-A-Bastion 02 Special/Sample Tiles/TC_Bastion Special_Stable Roomy 01_Wood_6x6.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/02 Build-A-Bastion 02 Special/Sample Tiles/TC_Bastion Special_Stable Roomy 01_Wood_6x6.png)
+    - **dimensions**: 840 × 840 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 0.83 MB (870889 bytes)
+  - [02 Build-A-Bastion 02 Special/Sample Tiles/_TC_Build-A-Bastion 02_Sample Tiles.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/02 Build-A-Bastion 02 Special/Sample Tiles/_TC_Build-A-Bastion 02_Sample Tiles.png)
+    - **dimensions**: 2380 × 1995 px
+    - **pixel density**: 140 dpi
+    - **filesize**: 4.41 MB (4623549 bytes)
+  - [03 Deep Magic Arcane Tiles/TC_Deep Magic 12 Library Stacks_Free_7x7.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/03 Deep Magic Arcane Tiles/TC_Deep Magic 12 Library Stacks_Free_7x7.jpg)
+    - **dimensions**: 980 × 980 px
+    - **filesize**: 0.42 MB (444140 bytes)
+  - [03 Deep Magic Arcane Tiles/TC_Deep Magic 14 Necromancers Lab Work Room_Free_7x7.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/03 Deep Magic Arcane Tiles/TC_Deep Magic 14 Necromancers Lab Work Room_Free_7x7.jpg)
+    - **dimensions**: 980 × 980 px
+    - **filesize**: 0.47 MB (494096 bytes)
+  - [03 Deep Magic Arcane Tiles/TC_Deep Magic 16 Portal Room_Free_7x7.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/03 Deep Magic Arcane Tiles/TC_Deep Magic 16 Portal Room_Free_7x7.jpg)
+    - **dimensions**: 980 × 980 px
+    - **filesize**: 0.47 MB (489022 bytes)
+  - [03 Deep Magic Arcane Tiles/TC_Deep Magic 17 Ritual Room_Free_7x7.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/03 Deep Magic Arcane Tiles/TC_Deep Magic 17 Ritual Room_Free_7x7.jpg)
+    - **dimensions**: 980 × 980 px
+    - **filesize**: 0.57 MB (593803 bytes)
+  - [03 Deep Magic Arcane Tiles/TC_Deep Magic 21 Warlock Lair Sacrifice Pit Night_Free_7x7.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/03 Deep Magic Arcane Tiles/TC_Deep Magic 21 Warlock Lair Sacrifice Pit Night_Free_7x7.jpg)
+    - **dimensions**: 980 × 980 px
+    - **filesize**: 0.51 MB (532558 bytes)
+  - [04 Village Tiles/TC_Village 05 Blacksmith_Free_7x7.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/04 Village Tiles/TC_Village 05 Blacksmith_Free_7x7.jpg)
+    - **dimensions**: 980 × 980 px
+    - **filesize**: 0.46 MB (482150 bytes)
+  - [04 Village Tiles/TC_Village 10 Pond_Free_7x7.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/04 Village Tiles/TC_Village 10 Pond_Free_7x7.jpg)
+    - **dimensions**: 980 × 980 px
+    - **filesize**: 0.52 MB (540832 bytes)
+  - [04 Village Tiles/TC_Village 12 Elders House_Free_7x7.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/04 Village Tiles/TC_Village 12 Elders House_Free_7x7.jpg)
+    - **dimensions**: 980 × 980 px
+    - **filesize**: 0.48 MB (498925 bytes)
+  - [04 Village Tiles/TC_Village 15 Watchtower 03_Free_7x7.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/04 Village Tiles/TC_Village 15 Watchtower 03_Free_7x7.jpg)
+    - **dimensions**: 980 × 980 px
+    - **filesize**: 0.47 MB (490606 bytes)
+  - [04 Village Tiles/TC_Village 19 Fishing Dock_Free_7x7.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/04 Village Tiles/TC_Village 19 Fishing Dock_Free_7x7.jpg)
+    - **dimensions**: 980 × 980 px
+    - **filesize**: 0.50 MB (527542 bytes)
+  - [05 Cavern Tiles/TC_Modular Cave 02 Crystal Cave_Free_7x7.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/05 Cavern Tiles/TC_Modular Cave 02 Crystal Cave_Free_7x7.jpg)
+    - **dimensions**: 980 × 980 px
+    - **filesize**: 0.35 MB (371154 bytes)
+  - [05 Cavern Tiles/TC_Modular Cave 08 Bandit Hideout A_Free_7x7.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/05 Cavern Tiles/TC_Modular Cave 08 Bandit Hideout A_Free_7x7.jpg)
+    - **dimensions**: 980 × 980 px
+    - **filesize**: 0.32 MB (336272 bytes)
+  - [05 Cavern Tiles/TC_Modular Cave 11 Dragon Lair B_Free_7x7.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/05 Cavern Tiles/TC_Modular Cave 11 Dragon Lair B_Free_7x7.jpg)
+    - **dimensions**: 980 × 980 px
+    - **filesize**: 0.39 MB (412109 bytes)
+  - [05 Cavern Tiles/TC_Modular Cave 16 Bear Cave_Free_7x7.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/05 Cavern Tiles/TC_Modular Cave 16 Bear Cave_Free_7x7.jpg)
+    - **dimensions**: 980 × 980 px
+    - **filesize**: 0.32 MB (333949 bytes)
+  - [05 Cavern Tiles/TC_Modular Cave 23 Cross Roads_Free_7x7.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Modular Tile Sets - Free/05 Cavern Tiles/TC_Modular Cave 23 Cross Roads_Free_7x7.jpg)
+    - **dimensions**: 980 × 980 px
+    - **filesize**: 0.28 MB (288458 bytes)
+- [Ostenwold Starter Town Complete - Free](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/)
+  - [Ostenwold Starter Town - Free/00 Ostenwold Town Map/TC_Ostenwold Town Map_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/00 Ostenwold Town Map/TC_Ostenwold Town Map_Free.jpg)
+    - **dimensions**: 2304 × 1584 px
+    - **filesize**: 3.05 MB (3202768 bytes)
+  - [Ostenwold Starter Town - Free/01 The Sanguine Dawn Inn/TC_Sanguine Dawn Inn_Free_Exterior Scene.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/01 The Sanguine Dawn Inn/TC_Sanguine Dawn Inn_Free_Exterior Scene.jpg)
+    - **dimensions**: 1920 × 970 px
+    - **filesize**: 1.41 MB (1478844 bytes)
+  - [Ostenwold Starter Town - Free/01 The Sanguine Dawn Inn/TC_The Sanguine Dawn 01 Basement Night_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/01 The Sanguine Dawn Inn/TC_The Sanguine Dawn 01 Basement Night_LoRes.jpg)
+    - **dimensions**: 1152 × 792 px
+    - **filesize**: 0.46 MB (478800 bytes)
+  - [Ostenwold Starter Town - Free/01 The Sanguine Dawn Inn/TC_The Sanguine Dawn 01 Basement_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/01 The Sanguine Dawn Inn/TC_The Sanguine Dawn 01 Basement_LoRes.jpg)
+    - **dimensions**: 1152 × 792 px
+    - **filesize**: 0.41 MB (433565 bytes)
+  - [Ostenwold Starter Town - Free/01 The Sanguine Dawn Inn/TC_The Sanguine Dawn 02 Ground Floor Night_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/01 The Sanguine Dawn Inn/TC_The Sanguine Dawn 02 Ground Floor Night_LoRes.jpg)
+    - **dimensions**: 1656 × 1296 px
+    - **filesize**: 1.74 MB (1822286 bytes)
+  - [Ostenwold Starter Town - Free/01 The Sanguine Dawn Inn/TC_The Sanguine Dawn 02 Ground Floor_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/01 The Sanguine Dawn Inn/TC_The Sanguine Dawn 02 Ground Floor_LoRes.jpg)
+    - **dimensions**: 1656 × 1296 px
+    - **filesize**: 2.18 MB (2283528 bytes)
+  - [Ostenwold Starter Town - Free/01 The Sanguine Dawn Inn/TC_The Sanguine Dawn 03 Upper Floor Night_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/01 The Sanguine Dawn Inn/TC_The Sanguine Dawn 03 Upper Floor Night_LoRes.jpg)
+    - **dimensions**: 1656 × 1296 px
+    - **filesize**: 1.69 MB (1775680 bytes)
+  - [Ostenwold Starter Town - Free/01 The Sanguine Dawn Inn/TC_The Sanguine Dawn 03 Upper Floor_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/01 The Sanguine Dawn Inn/TC_The Sanguine Dawn 03 Upper Floor_LoRes.jpg)
+    - **dimensions**: 1656 × 1296 px
+    - **filesize**: 2.13 MB (2231630 bytes)
+  - [Ostenwold Starter Town - Free/02 Clenched Fist Blacksmith/TC_The Clenched Fist 01 Basement Night_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/02 Clenched Fist Blacksmith/TC_The Clenched Fist 01 Basement Night_LoRes.jpg)
+    - **dimensions**: 1008 × 1008 px
+    - **filesize**: 0.66 MB (689102 bytes)
+  - [Ostenwold Starter Town - Free/02 Clenched Fist Blacksmith/TC_The Clenched Fist 01 Basement_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/02 Clenched Fist Blacksmith/TC_The Clenched Fist 01 Basement_LoRes.jpg)
+    - **dimensions**: 1008 × 1008 px
+    - **filesize**: 0.65 MB (686472 bytes)
+  - [Ostenwold Starter Town - Free/02 Clenched Fist Blacksmith/TC_The Clenched Fist 02 First Floor Night_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/02 Clenched Fist Blacksmith/TC_The Clenched Fist 02 First Floor Night_LoRes.jpg)
+    - **dimensions**: 1008 × 1008 px
+    - **filesize**: 0.84 MB (877131 bytes)
+  - [Ostenwold Starter Town - Free/02 Clenched Fist Blacksmith/TC_The Clenched Fist 02 First Floor_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/02 Clenched Fist Blacksmith/TC_The Clenched Fist 02 First Floor_LoRes.jpg)
+    - **dimensions**: 1008 × 1008 px
+    - **filesize**: 1.04 MB (1093107 bytes)
+  - [Ostenwold Starter Town - Free/02 Clenched Fist Blacksmith/TC_The Clenched Fist 03 Upper Floor Night_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/02 Clenched Fist Blacksmith/TC_The Clenched Fist 03 Upper Floor Night_LoRes.jpg)
+    - **dimensions**: 1008 × 1008 px
+    - **filesize**: 0.85 MB (892690 bytes)
+  - [Ostenwold Starter Town - Free/02 Clenched Fist Blacksmith/TC_The Clenched Fist 03 Upper Floor_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/02 Clenched Fist Blacksmith/TC_The Clenched Fist 03 Upper Floor_LoRes.jpg)
+    - **dimensions**: 1008 × 1008 px
+    - **filesize**: 0.97 MB (1019651 bytes)
+  - [Ostenwold Starter Town - Free/03 Church of the Everlight/TC_Church of the Everlight 02 Ground Floor_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/03 Church of the Everlight/TC_Church of the Everlight 02 Ground Floor_LoRes.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 2.03 MB (2127047 bytes)
+  - [Ostenwold Starter Town - Free/03 Church of the Everlight/TC_Church of the Everlight 03 Upper Floor_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/03 Church of the Everlight/TC_Church of the Everlight 03 Upper Floor_LoRes.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.89 MB (1986980 bytes)
+  - [Ostenwold Starter Town - Free/03 Church of the Everlight/TC_Church of the Everlight 04 Rooftop_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/03 Church of the Everlight/TC_Church of the Everlight 04 Rooftop_LoRes.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.82 MB (1903803 bytes)
+  - [Ostenwold Starter Town - Free/03 Church of the Everlight/TC_Church of the Everlight_Free_Exterior Scene.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/03 Church of the Everlight/TC_Church of the Everlight_Free_Exterior Scene.jpg)
+    - **dimensions**: 1740 × 1080 px
+    - **filesize**: 1.48 MB (1554971 bytes)
+  - [Ostenwold Starter Town - Free/04 Dresdens Tower/TC_Dresdens Tower 02 Basement Night_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/04 Dresdens Tower/TC_Dresdens Tower 02 Basement Night_LoRes.jpg)
+    - **dimensions**: 1296 × 864 px
+    - **filesize**: 1.03 MB (1075302 bytes)
+  - [Ostenwold Starter Town - Free/04 Dresdens Tower/TC_Dresdens Tower 02 Basement Snow_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/04 Dresdens Tower/TC_Dresdens Tower 02 Basement Snow_LoRes.jpg)
+    - **dimensions**: 1296 × 864 px
+    - **filesize**: 0.92 MB (966198 bytes)
+  - [Ostenwold Starter Town - Free/04 Dresdens Tower/TC_Dresdens Tower 02 Basement_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/04 Dresdens Tower/TC_Dresdens Tower 02 Basement_LoRes.jpg)
+    - **dimensions**: 1296 × 864 px
+    - **filesize**: 0.99 MB (1036332 bytes)
+  - [Ostenwold Starter Town - Free/04 Dresdens Tower/TC_Dresdens Tower 03 Entance Hall Night_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/04 Dresdens Tower/TC_Dresdens Tower 03 Entance Hall Night_LoRes.jpg)
+    - **dimensions**: 1296 × 864 px
+    - **filesize**: 1.42 MB (1487472 bytes)
+  - [Ostenwold Starter Town - Free/04 Dresdens Tower/TC_Dresdens Tower 03 Entance Hall Snow_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/04 Dresdens Tower/TC_Dresdens Tower 03 Entance Hall Snow_LoRes.jpg)
+    - **dimensions**: 1296 × 864 px
+    - **filesize**: 0.41 MB (433252 bytes)
+  - [Ostenwold Starter Town - Free/04 Dresdens Tower/TC_Dresdens Tower 03 Entance Hall_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/04 Dresdens Tower/TC_Dresdens Tower 03 Entance Hall_LoRes.jpg)
+    - **dimensions**: 1296 × 864 px
+    - **filesize**: 1.35 MB (1419269 bytes)
+  - [Ostenwold Starter Town - Free/04 Dresdens Tower/TC_Dresdens Tower 04 Library Night_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/04 Dresdens Tower/TC_Dresdens Tower 04 Library Night_LoRes.jpg)
+    - **dimensions**: 1296 × 864 px
+    - **filesize**: 1.34 MB (1408631 bytes)
+  - [Ostenwold Starter Town - Free/04 Dresdens Tower/TC_Dresdens Tower 04 Library Snow_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/04 Dresdens Tower/TC_Dresdens Tower 04 Library Snow_LoRes.jpg)
+    - **dimensions**: 1296 × 864 px
+    - **filesize**: 0.39 MB (407476 bytes)
+  - [Ostenwold Starter Town - Free/04 Dresdens Tower/TC_Dresdens Tower 04 Library_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/04 Dresdens Tower/TC_Dresdens Tower 04 Library_LoRes.jpg)
+    - **dimensions**: 1296 × 864 px
+    - **filesize**: 1.27 MB (1331256 bytes)
+  - [Ostenwold Starter Town - Free/04 Dresdens Tower/TC_Dresdens Tower 05 Laboratory Night_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/04 Dresdens Tower/TC_Dresdens Tower 05 Laboratory Night_LoRes.jpg)
+    - **dimensions**: 1296 × 864 px
+    - **filesize**: 1.33 MB (1393634 bytes)
+  - [Ostenwold Starter Town - Free/04 Dresdens Tower/TC_Dresdens Tower 05 Laboratory Snow_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/04 Dresdens Tower/TC_Dresdens Tower 05 Laboratory Snow_LoRes.jpg)
+    - **dimensions**: 1296 × 864 px
+    - **filesize**: 0.38 MB (398386 bytes)
+  - [Ostenwold Starter Town - Free/04 Dresdens Tower/TC_Dresdens Tower 05 Laboratory_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/04 Dresdens Tower/TC_Dresdens Tower 05 Laboratory_LoRes.jpg)
+    - **dimensions**: 1296 × 864 px
+    - **filesize**: 1.25 MB (1310956 bytes)
+  - [Ostenwold Starter Town - Free/04 Dresdens Tower/TC_Dresdens Tower 10 Rooftop Night_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/04 Dresdens Tower/TC_Dresdens Tower 10 Rooftop Night_LoRes.jpg)
+    - **dimensions**: 1296 × 864 px
+    - **filesize**: 1.33 MB (1398197 bytes)
+  - [Ostenwold Starter Town - Free/04 Dresdens Tower/TC_Dresdens Tower 10 Rooftop Snow_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/04 Dresdens Tower/TC_Dresdens Tower 10 Rooftop Snow_LoRes.jpg)
+    - **dimensions**: 1296 × 864 px
+    - **filesize**: 0.99 MB (1033995 bytes)
+  - [Ostenwold Starter Town - Free/04 Dresdens Tower/TC_Dresdens Tower 10 Rooftop_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/04 Dresdens Tower/TC_Dresdens Tower 10 Rooftop_LoRes.jpg)
+    - **dimensions**: 1296 × 864 px
+    - **filesize**: 1.24 MB (1304469 bytes)
+  - [Ostenwold Starter Town - Free/05 Jodaks Mill/TC_ Jodaks Mill 03 First Floor_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/05 Jodaks Mill/TC_ Jodaks Mill 03 First Floor_LoRes.jpg)
+    - **dimensions**: 1800 × 1368 px
+    - **filesize**: 0.56 MB (582962 bytes)
+  - [Ostenwold Starter Town - Free/05 Jodaks Mill/TC_Jodaks Mill  04 Second Floor_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/05 Jodaks Mill/TC_Jodaks Mill  04 Second Floor_LoRes.jpg)
+    - **dimensions**: 1800 × 1368 px
+    - **filesize**: 0.54 MB (567309 bytes)
+  - [Ostenwold Starter Town - Free/05 Jodaks Mill/TC_Jodaks Mill 01 Basement Night_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/05 Jodaks Mill/TC_Jodaks Mill 01 Basement Night_LoRes.jpg)
+    - **dimensions**: 1800 × 1368 px
+    - **filesize**: 0.24 MB (255588 bytes)
+  - [Ostenwold Starter Town - Free/05 Jodaks Mill/TC_Jodaks Mill 01 Basement_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/05 Jodaks Mill/TC_Jodaks Mill 01 Basement_LoRes.jpg)
+    - **dimensions**: 1800 × 1368 px
+    - **filesize**: 0.30 MB (312806 bytes)
+  - [Ostenwold Starter Town - Free/05 Jodaks Mill/TC_Jodaks Mill 02 Ground Floor Night_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/05 Jodaks Mill/TC_Jodaks Mill 02 Ground Floor Night_LoRes.jpg)
+    - **dimensions**: 1800 × 1368 px
+    - **filesize**: 0.44 MB (456857 bytes)
+  - [Ostenwold Starter Town - Free/05 Jodaks Mill/TC_Jodaks Mill 02 Ground Floor_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/05 Jodaks Mill/TC_Jodaks Mill 02 Ground Floor_LoRes.jpg)
+    - **dimensions**: 1800 × 1368 px
+    - **filesize**: 0.58 MB (613234 bytes)
+  - [Ostenwold Starter Town - Free/05 Jodaks Mill/TC_Jodaks Mill 03 First Floor Night_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/05 Jodaks Mill/TC_Jodaks Mill 03 First Floor Night_LoRes.jpg)
+    - **dimensions**: 1800 × 1368 px
+    - **filesize**: 0.41 MB (434485 bytes)
+  - [Ostenwold Starter Town - Free/05 Jodaks Mill/TC_Jodaks Mill 04 Second Floor Night_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/05 Jodaks Mill/TC_Jodaks Mill 04 Second Floor Night_LoRes.jpg)
+    - **dimensions**: 1800 × 1368 px
+    - **filesize**: 0.38 MB (400874 bytes)
+  - [Ostenwold Starter Town - Free/06 Farmhouse/TC_Farmhouse 02 Ground Floor_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/06 Farmhouse/TC_Farmhouse 02 Ground Floor_Free.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.97 MB (1013036 bytes)
+  - [Ostenwold Starter Town - Free/06 Farmhouse/TC_Farmhouse 03 Roof_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/06 Farmhouse/TC_Farmhouse 03 Roof_Free.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.94 MB (983013 bytes)
+  - [Ostenwold Starter Town - Free/07 Townhouse/TC_Townhouse 01 Servants Quarters Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/07 Townhouse/TC_Townhouse 01 Servants Quarters Night_Free.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.84 MB (883818 bytes)
+  - [Ostenwold Starter Town - Free/07 Townhouse/TC_Townhouse 01 Servants Quarters_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/07 Townhouse/TC_Townhouse 01 Servants Quarters_Free.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.86 MB (905709 bytes)
+  - [Ostenwold Starter Town - Free/07 Townhouse/TC_Townhouse 02 Living Quarters Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/07 Townhouse/TC_Townhouse 02 Living Quarters Night_Free.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.87 MB (907402 bytes)
+  - [Ostenwold Starter Town - Free/07 Townhouse/TC_Townhouse 02 Living Quarters_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/07 Townhouse/TC_Townhouse 02 Living Quarters_Free.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.88 MB (918580 bytes)
+  - [Ostenwold Starter Town - Free/07 Townhouse/TC_Townhouse 03 Bedrooms Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/07 Townhouse/TC_Townhouse 03 Bedrooms Night_Free.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.83 MB (873858 bytes)
+  - [Ostenwold Starter Town - Free/07 Townhouse/TC_Townhouse 03 Bedrooms_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/07 Townhouse/TC_Townhouse 03 Bedrooms_Free.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.84 MB (876997 bytes)
+  - [Ostenwold Starter Town - Free/07 Townhouse/TC_Townhouse 04 Attic Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/07 Townhouse/TC_Townhouse 04 Attic Night_Free.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.83 MB (865564 bytes)
+  - [Ostenwold Starter Town - Free/07 Townhouse/TC_Townhouse 04 Attic_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/07 Townhouse/TC_Townhouse 04 Attic_Free.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.82 MB (859906 bytes)
+  - [Ostenwold Starter Town - Free/07 Townhouse/TC_Townhouse 05 Rooftop Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/07 Townhouse/TC_Townhouse 05 Rooftop Night_Free.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.80 MB (840002 bytes)
+  - [Ostenwold Starter Town - Free/07 Townhouse/TC_Townhouse 05 Rooftop_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/07 Townhouse/TC_Townhouse 05 Rooftop_Free.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.85 MB (894753 bytes)
+  - [Ostenwold Starter Town - Free/08 Market Square/TC_Market Square 01 Ground Level_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/08 Market Square/TC_Market Square 01 Ground Level_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 3.50 MB (3664976 bytes)
+  - [Ostenwold Starter Town - Free/08 Market Square/TC_Market Square 02 First Floor_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/08 Market Square/TC_Market Square 02 First Floor_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 3.41 MB (3579835 bytes)
+  - [Ostenwold Starter Town - Free/08 Market Square/TC_Market Square 03 Second Floor_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/08 Market Square/TC_Market Square 03 Second Floor_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 3.33 MB (3496089 bytes)
+  - [Ostenwold Starter Town - Free/08 Market Square/TC_Market Square 04 Rooftop_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/08 Market Square/TC_Market Square 04 Rooftop_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 3.29 MB (3446423 bytes)
+  - [Ostenwold Starter Town - Free/08 Market Square/TC_Market Square_Free Exterior Scene.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/08 Market Square/TC_Market Square_Free Exterior Scene.jpg)
+    - **dimensions**: 1920 × 1080 px
+    - **filesize**: 1.73 MB (1816430 bytes)
+  - [Ostenwold Starter Town - Free/09 Renees Ravishing Raiments/TC_Renèes Ravishing Raiments 01 Shop Floor_Free.jpeg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/09 Renees Ravishing Raiments/TC_Renèes Ravishing Raiments 01 Shop Floor_Free.jpeg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.89 MB (933461 bytes)
+  - [Ostenwold Starter Town - Free/09 Renees Ravishing Raiments/TC_Renèes Ravishing Raiments 04 Roof Top_Free.jpeg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/09 Renees Ravishing Raiments/TC_Renèes Ravishing Raiments 04 Roof Top_Free.jpeg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.82 MB (856570 bytes)
+  - [Ostenwold Starter Town - Free/10 Beard & Barrel Brewhouse/TC_Beard & Barrel Brewery Interior Scene_Free Version.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/10 Beard & Barrel Brewhouse/TC_Beard & Barrel Brewery Interior Scene_Free Version.jpg)
+    - **dimensions**: 1920 × 975 px
+    - **filesize**: 0.73 MB (767651 bytes)
+  - [Ostenwold Starter Town - Free/10 Beard & Barrel Brewhouse/TC_Beard&Barrel Brewhouse 02 Ground Floor_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/10 Beard & Barrel Brewhouse/TC_Beard&Barrel Brewhouse 02 Ground Floor_LoRes.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.42 MB (444277 bytes)
+  - [Ostenwold Starter Town - Free/10 Beard & Barrel Brewhouse/TC_Beard&Barrel Brewhouse 03 Mezzanine Floor_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/10 Beard & Barrel Brewhouse/TC_Beard&Barrel Brewhouse 03 Mezzanine Floor_LoRes.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.42 MB (435451 bytes)
+  - [Ostenwold Starter Town - Free/10 Beard & Barrel Brewhouse/TC_Beard&Barrel Brewhouse 04 Rooftop_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/10 Beard & Barrel Brewhouse/TC_Beard&Barrel Brewhouse 04 Rooftop_LoRes.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.42 MB (435893 bytes)
+  - [Ostenwold Starter Town - Free/11 Apothecarys Secret/TC_The Apothecarys Secret 01 Cavern_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/11 Apothecarys Secret/TC_The Apothecarys Secret 01 Cavern_LoRes.jpg)
+    - **dimensions**: 2880 × 2160 px
+    - **filesize**: 5.25 MB (5508038 bytes)
+  - [Ostenwold Starter Town - Free/11 Apothecarys Secret/TC_The Apothecarys Secret 02 Apothecarys House_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/11 Apothecarys Secret/TC_The Apothecarys Secret 02 Apothecarys House_LoRes.jpg)
+    - **dimensions**: 2880 × 2160 px
+    - **filesize**: 6.38 MB (6689188 bytes)
+  - [Ostenwold Starter Town - Free/12 Dockside/TC_Dockside 01 Caverns Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/12 Dockside/TC_Dockside 01 Caverns Night_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 2.87 MB (3012374 bytes)
+  - [Ostenwold Starter Town - Free/12 Dockside/TC_Dockside 01 Caverns_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/12 Dockside/TC_Dockside 01 Caverns_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 2.95 MB (3097498 bytes)
+  - [Ostenwold Starter Town - Free/12 Dockside/TC_Dockside 02 Seabed Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/12 Dockside/TC_Dockside 02 Seabed Night_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 2.85 MB (2984041 bytes)
+  - [Ostenwold Starter Town - Free/12 Dockside/TC_Dockside 02 Seabed_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/12 Dockside/TC_Dockside 02 Seabed_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 2.80 MB (2939878 bytes)
+  - [Ostenwold Starter Town - Free/12 Dockside/TC_Dockside 03 Fishing Village Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/12 Dockside/TC_Dockside 03 Fishing Village Night_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 3.51 MB (3682523 bytes)
+  - [Ostenwold Starter Town - Free/12 Dockside/TC_Dockside 03 Fishing Village_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/12 Dockside/TC_Dockside 03 Fishing Village_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 3.52 MB (3693273 bytes)
+  - [Ostenwold Starter Town - Free/12 Dockside/TC_Dockside 04 Rooftop Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/12 Dockside/TC_Dockside 04 Rooftop Night_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 3.61 MB (3784460 bytes)
+  - [Ostenwold Starter Town - Free/12 Dockside/TC_Dockside 04 Rooftop_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/12 Dockside/TC_Dockside 04 Rooftop_Free.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 3.57 MB (3739955 bytes)
+  - [Ostenwold Starter Town - Free/13 The Broken Compass/TC_The Broken Compass 02 Shop Floor_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/13 The Broken Compass/TC_The Broken Compass 02 Shop Floor_LoRes.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 2.07 MB (2175771 bytes)
+  - [Ostenwold Starter Town - Free/13 The Broken Compass/TC_The Broken Compass 03 Dormitory_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/13 The Broken Compass/TC_The Broken Compass 03 Dormitory_LoRes.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.95 MB (2039925 bytes)
+  - [Ostenwold Starter Town - Free/13 The Broken Compass/TC_The Broken Compass 04 Roof_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/13 The Broken Compass/TC_The Broken Compass 04 Roof_LoRes.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.99 MB (2083916 bytes)
+  - [Ostenwold Starter Town - Free/14 Eastwatch Garrison/TC_Eastwatch Garrison 01 Basement Night_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/14 Eastwatch Garrison/TC_Eastwatch Garrison 01 Basement Night_LoRes.jpg)
+    - **dimensions**: 936 × 1080 px
+    - **filesize**: 0.68 MB (709417 bytes)
+  - [Ostenwold Starter Town - Free/14 Eastwatch Garrison/TC_Eastwatch Garrison 01 Basement_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/14 Eastwatch Garrison/TC_Eastwatch Garrison 01 Basement_LoRes.jpg)
+    - **dimensions**: 1728 × 1080 px
+    - **filesize**: 0.72 MB (753015 bytes)
+  - [Ostenwold Starter Town - Free/14 Eastwatch Garrison/TC_Eastwatch Garrison 02 Ground Floor Night_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/14 Eastwatch Garrison/TC_Eastwatch Garrison 02 Ground Floor Night_LoRes.jpg)
+    - **dimensions**: 1728 × 1296 px
+    - **filesize**: 1.76 MB (1847565 bytes)
+  - [Ostenwold Starter Town - Free/14 Eastwatch Garrison/TC_Eastwatch Garrison 02 Ground Floor_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/14 Eastwatch Garrison/TC_Eastwatch Garrison 02 Ground Floor_LoRes.jpg)
+    - **dimensions**: 1728 × 1296 px
+    - **filesize**: 2.04 MB (2141227 bytes)
+  - [Ostenwold Starter Town - Free/14 Eastwatch Garrison/TC_Eastwatch Garrison 03 First Floor Night_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/14 Eastwatch Garrison/TC_Eastwatch Garrison 03 First Floor Night_LoRes.jpg)
+    - **dimensions**: 1728 × 1296 px
+    - **filesize**: 1.78 MB (1865362 bytes)
+  - [Ostenwold Starter Town - Free/14 Eastwatch Garrison/TC_Eastwatch Garrison 03 First Floor_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/14 Eastwatch Garrison/TC_Eastwatch Garrison 03 First Floor_LoRes.jpg)
+    - **dimensions**: 1728 × 1296 px
+    - **filesize**: 1.96 MB (2056444 bytes)
+  - [Ostenwold Starter Town - Free/14 Eastwatch Garrison/TC_Eastwatch Garrison 04 Roof Top Night_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/14 Eastwatch Garrison/TC_Eastwatch Garrison 04 Roof Top Night_LoRes.jpg)
+    - **dimensions**: 1728 × 1296 px
+    - **filesize**: 1.78 MB (1870908 bytes)
+  - [Ostenwold Starter Town - Free/14 Eastwatch Garrison/TC_Eastwatch Garrison 04 Roof Top_LoRes.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/14 Eastwatch Garrison/TC_Eastwatch Garrison 04 Roof Top_LoRes.jpg)
+    - **dimensions**: 1728 × 1296 px
+    - **filesize**: 1.87 MB (1961137 bytes)
+  - [Ostenwold Starter Town - Free/14 Eastwatch Garrison/TC_Eastwatch Garrison _Exterior Scene_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/14 Eastwatch Garrison/TC_Eastwatch Garrison _Exterior Scene_Free.jpg)
+    - **dimensions**: 1682 × 1080 px
+    - **filesize**: 1.34 MB (1400098 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 01 Ambush Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 01 Ambush Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.47 MB (489781 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 01 Ambush Rain_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 01 Ambush Rain_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.78 MB (819267 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 01 Ambush_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 01 Ambush_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.73 MB (768956 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 02 Crossroads Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 02 Crossroads Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.53 MB (552725 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 02 Crossroads Rain_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 02 Crossroads Rain_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.80 MB (836838 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 02 Crossroads_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 02 Crossroads_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.77 MB (804067 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 03 Fishermans Hut Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 03 Fishermans Hut Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.46 MB (1526338 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 03 Fishermans Hut Rain_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 03 Fishermans Hut Rain_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.62 MB (1696784 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 03 Fishermans Hut_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 03 Fishermans Hut_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.67 MB (1748951 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 04 River Night_Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 04 River Night_Grid.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.46 MB (1526940 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 04 River Rain_Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 04 River Rain_Grid.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.54 MB (1617231 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 04 River_Grid.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 04 River_Grid.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.56 MB (1638740 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 05 Road Fallen Tree Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 05 Road Fallen Tree Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.32 MB (1386308 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 05 Road Fallen Tree Rain_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 05 Road Fallen Tree Rain_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.69 MB (1770444 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 05 Road Fallen Tree_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 05 Road Fallen Tree_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.75 MB (1838954 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 06 Farms Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 06 Farms Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.53 MB (1599268 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 06 Farms Rain_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 06 Farms Rain_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.83 MB (1922992 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 06 Farms_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 06 Farms_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.95 MB (2042282 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 07 Swimming Pond Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 07 Swimming Pond Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.43 MB (1496996 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 07 Swimming Pond Rain_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 07 Swimming Pond Rain_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.61 MB (1692408 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 07 Swimming Pond_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 07 Swimming Pond_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.69 MB (1769784 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 08 Clearing Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 08 Clearing Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.32 MB (1379730 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 08 Clearing Rain_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 08 Clearing Rain_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.70 MB (1787065 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 08 Clearing_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 08 Clearing_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.78 MB (1866386 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 09 Orchards Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 09 Orchards Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.35 MB (1416272 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 09 Orchards Rain_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 09 Orchards Rain_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.73 MB (1809814 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 09 Orchards_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 09 Orchards_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.82 MB (1906915 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 10 Campsite Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 10 Campsite Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.28 MB (1344217 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 10 Campsite Rain_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 10 Campsite Rain_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.61 MB (1693351 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 10 Campsite_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 10 Campsite_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.65 MB (1731467 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 11 Sawmill Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 11 Sawmill Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.40 MB (1467263 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 11 Sawmill Rain_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 11 Sawmill Rain_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.61 MB (1691724 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 11 Sawmill_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 11 Sawmill_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.66 MB (1738315 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 12 Cottages Night_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 12 Cottages Night_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.34 MB (1404239 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 12 Cottages Rain_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 12 Cottages Rain_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.63 MB (1711500 bytes)
+  - [Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 12 Cottages_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/15 Rural Random Encounters/TC_ItW Rural 12 Cottages_Free.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.66 MB (1744107 bytes)
+  - [Ostenwold Starter Town - Free/Ostenwold Complete Starter Town by Tom Cartos.pdf](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town - Free/Ostenwold Complete Starter Town by Tom Cartos.pdf)
+    - **filesize**: 0.12 MB (124149 bytes)
+  - [Ostenwold Starter Town Winter  - Free/01 Sanguine Dawn/TC_The Sanguine Dawn 01 Basement Snow_Free_16x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/01 Sanguine Dawn/TC_The Sanguine Dawn 01 Basement Snow_Free_16x11.jpg)
+    - **dimensions**: 1152 × 792 px
+    - **filesize**: 0.46 MB (483190 bytes)
+  - [Ostenwold Starter Town Winter  - Free/01 Sanguine Dawn/TC_The Sanguine Dawn 02 Ground Floor Snow_Free_23x18.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/01 Sanguine Dawn/TC_The Sanguine Dawn 02 Ground Floor Snow_Free_23x18.jpg)
+    - **dimensions**: 1656 × 1296 px
+    - **filesize**: 2.21 MB (2312590 bytes)
+  - [Ostenwold Starter Town Winter  - Free/01 Sanguine Dawn/TC_The Sanguine Dawn 03 Upper Level Snow_Free_23x18.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/01 Sanguine Dawn/TC_The Sanguine Dawn 03 Upper Level Snow_Free_23x18.jpg)
+    - **dimensions**: 1656 × 1296 px
+    - **filesize**: 2.02 MB (2116353 bytes)
+  - [Ostenwold Starter Town Winter  - Free/01 Sanguine Dawn/TC_The Sanguine Dawn Snow_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/01 Sanguine Dawn/TC_The Sanguine Dawn Snow_Free.jpg)
+    - **dimensions**: 1656 × 3384 px
+    - **filesize**: 4.66 MB (4887195 bytes)
+  - [Ostenwold Starter Town Winter  - Free/02 Clenched Fist Blacksmith/TC_The Clenched Fist Blacksmith 01 Basement Snow_Free_14x14.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/02 Clenched Fist Blacksmith/TC_The Clenched Fist Blacksmith 01 Basement Snow_Free_14x14.jpg)
+    - **dimensions**: 1008 × 1008 px
+    - **filesize**: 0.68 MB (714384 bytes)
+  - [Ostenwold Starter Town Winter  - Free/02 Clenched Fist Blacksmith/TC_The Clenched Fist Blacksmith 02 Ground Floor Snow_Free_14x14.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/02 Clenched Fist Blacksmith/TC_The Clenched Fist Blacksmith 02 Ground Floor Snow_Free_14x14.jpg)
+    - **dimensions**: 1008 × 1008 px
+    - **filesize**: 1.11 MB (1168271 bytes)
+  - [Ostenwold Starter Town Winter  - Free/02 Clenched Fist Blacksmith/TC_The Clenched Fist Blacksmith 03 Upper Floor Snow_Free_14x14.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/02 Clenched Fist Blacksmith/TC_The Clenched Fist Blacksmith 03 Upper Floor Snow_Free_14x14.jpg)
+    - **dimensions**: 1008 × 1008 px
+    - **filesize**: 1.00 MB (1048031 bytes)
+  - [Ostenwold Starter Town Winter  - Free/02 Clenched Fist Blacksmith/TC_The Clenched Fist Blacksmith Snow_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/02 Clenched Fist Blacksmith/TC_The Clenched Fist Blacksmith Snow_Free.jpg)
+    - **dimensions**: 1008 × 3024 px
+    - **filesize**: 2.62 MB (2746573 bytes)
+  - [Ostenwold Starter Town Winter  - Free/03 Church of The Everlight/TC_Church of the Everlight 02 Church Ground Floor Snow_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/03 Church of The Everlight/TC_Church of the Everlight 02 Church Ground Floor Snow_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.27 MB (1330407 bytes)
+  - [Ostenwold Starter Town Winter  - Free/03 Church of The Everlight/TC_Church of the Everlight 03 Church Upper Floor Snow_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/03 Church of The Everlight/TC_Church of the Everlight 03 Church Upper Floor Snow_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.14 MB (1196260 bytes)
+  - [Ostenwold Starter Town Winter  - Free/03 Church of The Everlight/TC_Church of the Everlight 04 Church Rooftop Snow_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/03 Church of The Everlight/TC_Church of the Everlight 04 Church Rooftop Snow_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.07 MB (1120472 bytes)
+  - [Ostenwold Starter Town Winter  - Free/03 Church of The Everlight/TC_Church of the Everlight Snow_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/03 Church of The Everlight/TC_Church of the Everlight Snow_Free.jpg)
+    - **dimensions**: 1584 × 3672 px
+    - **filesize**: 3.40 MB (3568208 bytes)
+  - [Ostenwold Starter Town Winter  - Free/04 Dresdens Tower/TC_Dresdens Tower 0 Snow_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/04 Dresdens Tower/TC_Dresdens Tower 0 Snow_Free.jpg)
+    - **dimensions**: 1296 × 4320 px
+    - **filesize**: 4.42 MB (4637501 bytes)
+  - [Ostenwold Starter Town Winter  - Free/04 Dresdens Tower/TC_Dresdens Tower 02 Basement Snow_Free_18x12.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/04 Dresdens Tower/TC_Dresdens Tower 02 Basement Snow_Free_18x12.jpg)
+    - **dimensions**: 1296 × 864 px
+    - **filesize**: 0.83 MB (874064 bytes)
+  - [Ostenwold Starter Town Winter  - Free/04 Dresdens Tower/TC_Dresdens Tower 03 Entance Hall Snow_Free_18x12.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/04 Dresdens Tower/TC_Dresdens Tower 03 Entance Hall Snow_Free_18x12.jpg)
+    - **dimensions**: 1296 × 864 px
+    - **filesize**: 1.06 MB (1116355 bytes)
+  - [Ostenwold Starter Town Winter  - Free/04 Dresdens Tower/TC_Dresdens Tower 04 Library Snow_Free_18x12.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/04 Dresdens Tower/TC_Dresdens Tower 04 Library Snow_Free_18x12.jpg)
+    - **dimensions**: 1296 × 864 px
+    - **filesize**: 0.99 MB (1039272 bytes)
+  - [Ostenwold Starter Town Winter  - Free/04 Dresdens Tower/TC_Dresdens Tower 05 Laboratory Snow_Free_18x12.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/04 Dresdens Tower/TC_Dresdens Tower 05 Laboratory Snow_Free_18x12.jpg)
+    - **dimensions**: 1296 × 864 px
+    - **filesize**: 0.98 MB (1024899 bytes)
+  - [Ostenwold Starter Town Winter  - Free/04 Dresdens Tower/TC_Dresdens Tower 10 Rooftop Snow_Free_18x12.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/04 Dresdens Tower/TC_Dresdens Tower 10 Rooftop Snow_Free_18x12.jpg)
+    - **dimensions**: 1296 × 864 px
+    - **filesize**: 0.83 MB (873522 bytes)
+  - [Ostenwold Starter Town Winter  - Free/05 Jodaks Mill/TC_Jodaks Mill 02 Ground Floor Snow_Free_25x19.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/05 Jodaks Mill/TC_Jodaks Mill 02 Ground Floor Snow_Free_25x19.jpg)
+    - **dimensions**: 1800 × 1368 px
+    - **filesize**: 1.64 MB (1722580 bytes)
+  - [Ostenwold Starter Town Winter  - Free/05 Jodaks Mill/TC_Jodaks Mill 03 First Floor Snow_Free_25x19.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/05 Jodaks Mill/TC_Jodaks Mill 03 First Floor Snow_Free_25x19.jpg)
+    - **dimensions**: 1800 × 1368 px
+    - **filesize**: 1.60 MB (1678722 bytes)
+  - [Ostenwold Starter Town Winter  - Free/05 Jodaks Mill/TC_Jodaks Mill 04 Second Floor Snow_Free_25x19.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/05 Jodaks Mill/TC_Jodaks Mill 04 Second Floor Snow_Free_25x19.jpg)
+    - **dimensions**: 1800 × 1368 px
+    - **filesize**: 1.53 MB (1603562 bytes)
+  - [Ostenwold Starter Town Winter  - Free/05 Jodaks Mill/TC_Jodaks Mill Snow_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/05 Jodaks Mill/TC_Jodaks Mill Snow_Free.jpg)
+    - **dimensions**: 1800 × 4104 px
+    - **filesize**: 4.69 MB (4921976 bytes)
+  - [Ostenwold Starter Town Winter  - Free/06 Farmhouse/TC_Farmhouse 01 Basement Snow_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/06 Farmhouse/TC_Farmhouse 01 Basement Snow_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.49 MB (515228 bytes)
+  - [Ostenwold Starter Town Winter  - Free/06 Farmhouse/TC_Farmhouse 02 Ground Floor Snow_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/06 Farmhouse/TC_Farmhouse 02 Ground Floor Snow_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.76 MB (795183 bytes)
+  - [Ostenwold Starter Town Winter  - Free/06 Farmhouse/TC_Farmhouse 03 Roof Snow_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/06 Farmhouse/TC_Farmhouse 03 Roof Snow_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.70 MB (730833 bytes)
+  - [Ostenwold Starter Town Winter  - Free/06 Farmhouse/TC_Farmhouse Snow_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/06 Farmhouse/TC_Farmhouse Snow_Free.jpg)
+    - **dimensions**: 1224 × 2376 px
+    - **filesize**: 1.67 MB (1753389 bytes)
+  - [Ostenwold Starter Town Winter  - Free/07 Townhouse/TC_Townhouse 01 Servants Quarters Snow_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/07 Townhouse/TC_Townhouse 01 Servants Quarters Snow_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.69 MB (718833 bytes)
+  - [Ostenwold Starter Town Winter  - Free/07 Townhouse/TC_Townhouse 02 Living Quarters Snow_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/07 Townhouse/TC_Townhouse 02 Living Quarters Snow_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.68 MB (714729 bytes)
+  - [Ostenwold Starter Town Winter  - Free/07 Townhouse/TC_Townhouse 03 Bedrooms Snow_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/07 Townhouse/TC_Townhouse 03 Bedrooms Snow_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.64 MB (672865 bytes)
+  - [Ostenwold Starter Town Winter  - Free/07 Townhouse/TC_Townhouse 04 Attic Snow_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/07 Townhouse/TC_Townhouse 04 Attic Snow_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.63 MB (661851 bytes)
+  - [Ostenwold Starter Town Winter  - Free/07 Townhouse/TC_Townhouse 05 Roof Snow_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/07 Townhouse/TC_Townhouse 05 Roof Snow_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.61 MB (635126 bytes)
+  - [Ostenwold Starter Town Winter  - Free/07 Townhouse/TC_Townhouse Snow_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/07 Townhouse/TC_Townhouse Snow_Free.jpg)
+    - **dimensions**: 1224 × 3960 px
+    - **filesize**: 2.75 MB (2880978 bytes)
+  - [Ostenwold Starter Town Winter  - Free/08 Market Square/TC_Market Square 01 Ground Level Market Snow_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/08 Market Square/TC_Market Square 01 Ground Level Market Snow_Free_34x22.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.37 MB (1431892 bytes)
+  - [Ostenwold Starter Town Winter  - Free/08 Market Square/TC_Market Square 02 First Floor Market Snow_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/08 Market Square/TC_Market Square 02 First Floor Market Snow_Free_34x22.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.30 MB (1360462 bytes)
+  - [Ostenwold Starter Town Winter  - Free/08 Market Square/TC_Market Square 03 Second Floor Market Snow_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/08 Market Square/TC_Market Square 03 Second Floor Market Snow_Free_34x22.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.22 MB (1278055 bytes)
+  - [Ostenwold Starter Town Winter  - Free/08 Market Square/TC_Market Square 04 Rooftop Market Snow_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/08 Market Square/TC_Market Square 04 Rooftop Market Snow_Free_34x22.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.21 MB (1266651 bytes)
+  - [Ostenwold Starter Town Winter  - Free/08 Market Square/TC_Market Square Snow_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/08 Market Square/TC_Market Square Snow_Free.jpg)
+    - **dimensions**: 2448 × 6336 px
+    - **filesize**: 4.96 MB (5199022 bytes)
+  - [Ostenwold Starter Town Winter  - Free/09 Renees Ravishing Raiments/TC_Reneès Ravishing Raiments 01 Shop Floor Snow_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/09 Renees Ravishing Raiments/TC_Reneès Ravishing Raiments 01 Shop Floor Snow_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.71 MB (739666 bytes)
+  - [Ostenwold Starter Town Winter  - Free/09 Renees Ravishing Raiments/TC_Reneès Ravishing Raiments 02 Living Quarters Snow_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/09 Renees Ravishing Raiments/TC_Reneès Ravishing Raiments 02 Living Quarters Snow_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.69 MB (726369 bytes)
+  - [Ostenwold Starter Town Winter  - Free/09 Renees Ravishing Raiments/TC_Reneès Ravishing Raiments 03 Bedroom Snow_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/09 Renees Ravishing Raiments/TC_Reneès Ravishing Raiments 03 Bedroom Snow_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.66 MB (696555 bytes)
+  - [Ostenwold Starter Town Winter  - Free/09 Renees Ravishing Raiments/TC_Reneès Ravishing Raiments 04 Rooftop Snow_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/09 Renees Ravishing Raiments/TC_Reneès Ravishing Raiments 04 Rooftop Snow_Free_17x11.jpg)
+    - **dimensions**: 1224 × 792 px
+    - **filesize**: 0.63 MB (657861 bytes)
+  - [Ostenwold Starter Town Winter  - Free/09 Renees Ravishing Raiments/TC_Reneès Ravishing Raiments Snow_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/09 Renees Ravishing Raiments/TC_Reneès Ravishing Raiments Snow_Free.jpg)
+    - **dimensions**: 1224 × 3168 px
+    - **filesize**: 2.29 MB (2400874 bytes)
+  - [Ostenwold Starter Town Winter  - Free/10 Beard & Barrel Brewhouse/TC_Beard & Barrel 02 Ground Floor Snow_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/10 Beard & Barrel Brewhouse/TC_Beard & Barrel 02 Ground Floor Snow_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.92 MB (960963 bytes)
+  - [Ostenwold Starter Town Winter  - Free/10 Beard & Barrel Brewhouse/TC_Beard & Barrel 03 Mezzanine Floor Snow_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/10 Beard & Barrel Brewhouse/TC_Beard & Barrel 03 Mezzanine Floor Snow_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.86 MB (899874 bytes)
+  - [Ostenwold Starter Town Winter  - Free/10 Beard & Barrel Brewhouse/TC_Beard & Barrel 04 Rooftop Snow_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/10 Beard & Barrel Brewhouse/TC_Beard & Barrel 04 Rooftop Snow_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.81 MB (853434 bytes)
+  - [Ostenwold Starter Town Winter  - Free/10 Beard & Barrel Brewhouse/TC_Beard & Barrel Snow_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/10 Beard & Barrel Brewhouse/TC_Beard & Barrel Snow_Free.jpg)
+    - **dimensions**: 1584 × 3672 px
+    - **filesize**: 2.52 MB (2643036 bytes)
+  - [Ostenwold Starter Town Winter  - Free/11 Apothecary_s Secret/TC_The Apothecary_s Secret 01 Cavern Snow_Free_40x30.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/11 Apothecary_s Secret/TC_The Apothecary_s Secret 01 Cavern Snow_Free_40x30.jpg)
+    - **dimensions**: 2880 × 2160 px
+    - **filesize**: 2.58 MB (2705013 bytes)
+  - [Ostenwold Starter Town Winter  - Free/11 Apothecary_s Secret/TC_The Apothecary_s Secret 02 Apothecary_s House Snow_Free_40x30.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/11 Apothecary_s Secret/TC_The Apothecary_s Secret 02 Apothecary_s House Snow_Free_40x30.jpg)
+    - **dimensions**: 2880 × 2160 px
+    - **filesize**: 3.36 MB (3523391 bytes)
+  - [Ostenwold Starter Town Winter  - Free/11 Apothecary_s Secret/TC_The Apothecary_s Secret Snow_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/11 Apothecary_s Secret/TC_The Apothecary_s Secret Snow_Free.jpg)
+    - **dimensions**: 2880 × 4320 px
+    - **filesize**: 4.96 MB (5201039 bytes)
+  - [Ostenwold Starter Town Winter  - Free/12 Dockside/TC_Dockside 03 Fishing Village Snow_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/12 Dockside/TC_Dockside 03 Fishing Village Snow_Free_34x22.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.70 MB (1784079 bytes)
+  - [Ostenwold Starter Town Winter  - Free/12 Dockside/TC_Dockside 04 Rooftop Snow_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/12 Dockside/TC_Dockside 04 Rooftop Snow_Free_34x22.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.59 MB (1662412 bytes)
+  - [Ostenwold Starter Town Winter  - Free/12 Dockside/TC_Dockside Snow_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/12 Dockside/TC_Dockside Snow_Free.jpg)
+    - **dimensions**: 2448 × 3168 px
+    - **filesize**: 3.26 MB (3417775 bytes)
+  - [Ostenwold Starter Town Winter  - Free/13 The Broken Compass/TC_The Broken Compass 01 Gaming Room Snow_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/13 The Broken Compass/TC_The Broken Compass 01 Gaming Room Snow_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 0.72 MB (756670 bytes)
+  - [Ostenwold Starter Town Winter  - Free/13 The Broken Compass/TC_The Broken Compass 02 Shop Floor Snow_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/13 The Broken Compass/TC_The Broken Compass 02 Shop Floor Snow_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.27 MB (1331045 bytes)
+  - [Ostenwold Starter Town Winter  - Free/13 The Broken Compass/TC_The Broken Compass 03 Dormitory Snow_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/13 The Broken Compass/TC_The Broken Compass 03 Dormitory Snow_Free_22x17.jpg)
+    - **dimensions**: 1584 × 1224 px
+    - **filesize**: 1.18 MB (1242193 bytes)
+  - [Ostenwold Starter Town Winter  - Free/13 The Broken Compass/TC_The Broken Compass Snow_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/13 The Broken Compass/TC_The Broken Compass Snow_Free.jpg)
+    - **dimensions**: 1584 × 3672 px
+    - **filesize**: 3.11 MB (3261800 bytes)
+  - [Ostenwold Starter Town Winter  - Free/14 Eastwatch Garrison/TC_Eastwatch Garrison 01 Basement Snow_Free_13x15.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/14 Eastwatch Garrison/TC_Eastwatch Garrison 01 Basement Snow_Free_13x15.jpg)
+    - **dimensions**: 936 × 1080 px
+    - **filesize**: 0.71 MB (746204 bytes)
+  - [Ostenwold Starter Town Winter  - Free/14 Eastwatch Garrison/TC_Eastwatch Garrison 02 Ground Floor Snow_Free_24x18.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/14 Eastwatch Garrison/TC_Eastwatch Garrison 02 Ground Floor Snow_Free_24x18.jpg)
+    - **dimensions**: 1728 × 1296 px
+    - **filesize**: 1.44 MB (1507022 bytes)
+  - [Ostenwold Starter Town Winter  - Free/14 Eastwatch Garrison/TC_Eastwatch Garrison 03 First Floor Snow_Free_24x18.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/14 Eastwatch Garrison/TC_Eastwatch Garrison 03 First Floor Snow_Free_24x18.jpg)
+    - **dimensions**: 1728 × 1296 px
+    - **filesize**: 1.37 MB (1437363 bytes)
+  - [Ostenwold Starter Town Winter  - Free/14 Eastwatch Garrison/TC_Eastwatch Garrison 04 Roof Top Snow_Free_24x18.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/14 Eastwatch Garrison/TC_Eastwatch Garrison 04 Roof Top Snow_Free_24x18.jpg)
+    - **dimensions**: 1728 × 1296 px
+    - **filesize**: 1.33 MB (1397097 bytes)
+  - [Ostenwold Starter Town Winter  - Free/14 Eastwatch Garrison/TC_Eastwatch Garrison Snow_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/14 Eastwatch Garrison/TC_Eastwatch Garrison Snow_Free.jpg)
+    - **dimensions**: 1728 × 4968 px
+    - **filesize**: 4.62 MB (4843238 bytes)
+  - [Ostenwold Starter Town Winter  - Free/15 Ostenwold Town Map/TC_Ostenwold Town Map Snow_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ostenwold Starter Town Complete - Free/Ostenwold Starter Town Winter  - Free/15 Ostenwold Town Map/TC_Ostenwold Town Map Snow_Free.jpg)
+    - **dimensions**: 2304 × 1584 px
+    - **filesize**: 2.50 MB (2624092 bytes)
+- [Ruin & Rebuild - Free](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruin & Rebuild - Free/)
+  - [01 - Isolated Temple/TC_Isolated Temple 01 Catacombs_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruin & Rebuild - Free/01 - Isolated Temple/TC_Isolated Temple 01 Catacombs_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 1.46 MB (1534933 bytes)
+  - [01 - Isolated Temple/TC_Isolated Temple 02 Main Floor_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruin & Rebuild - Free/01 - Isolated Temple/TC_Isolated Temple 02 Main Floor_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 3.01 MB (3157100 bytes)
+  - [01 - Isolated Temple/TC_Isolated Temple 03 First Floor_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruin & Rebuild - Free/01 - Isolated Temple/TC_Isolated Temple 03 First Floor_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 3.04 MB (3182688 bytes)
+  - [01 - Isolated Temple/TC_Isolated Temple 04 Roof_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruin & Rebuild - Free/01 - Isolated Temple/TC_Isolated Temple 04 Roof_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 2.99 MB (3135258 bytes)
+  - [01 - Isolated Temple/TC_Isolated Temple_Free_34x88.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruin & Rebuild - Free/01 - Isolated Temple/TC_Isolated Temple_Free_34x88.jpg)
+    - **dimensions**: 4760 × 12320 px
+    - **filesize**: 8.54 MB (8955498 bytes)
+  - [02 - Isolated Temple Ruins/TC_Isolated Temple Ruins 01 Catacombs Day_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruin & Rebuild - Free/02 - Isolated Temple Ruins/TC_Isolated Temple Ruins 01 Catacombs Day_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 1.88 MB (1967854 bytes)
+  - [02 - Isolated Temple Ruins/TC_Isolated Temple Ruins 02 Ground Floor Day_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruin & Rebuild - Free/02 - Isolated Temple Ruins/TC_Isolated Temple Ruins 02 Ground Floor Day_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 2.55 MB (2676348 bytes)
+  - [02 - Isolated Temple Ruins/TC_Isolated Temple Ruins 03 First Floor Day_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruin & Rebuild - Free/02 - Isolated Temple Ruins/TC_Isolated Temple Ruins 03 First Floor Day_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 2.68 MB (2809464 bytes)
+  - [02 - Isolated Temple Ruins/TC_Isolated Temple Ruins 04 Roof Day_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruin & Rebuild - Free/02 - Isolated Temple Ruins/TC_Isolated Temple Ruins 04 Roof Day_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 2.52 MB (2645663 bytes)
+  - [02 - Isolated Temple Ruins/TC_Isolated Temple Ruins_Free_34x88.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruin & Rebuild - Free/02 - Isolated Temple Ruins/TC_Isolated Temple Ruins_Free_34x88.jpg)
+    - **dimensions**: 4760 × 12320 px
+    - **filesize**: 8.43 MB (8835759 bytes)
+  - [03 - Gothic Cathedral/TC_Gothic Cathedral 01 Nave Ritual Night_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruin & Rebuild - Free/03 - Gothic Cathedral/TC_Gothic Cathedral 01 Nave Ritual Night_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 4.56 MB (4783545 bytes)
+  - [03 - Gothic Cathedral/TC_Gothic Cathedral 01 Nave_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruin & Rebuild - Free/03 - Gothic Cathedral/TC_Gothic Cathedral 01 Nave_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 5.28 MB (5540386 bytes)
+  - [03 - Gothic Cathedral/TC_Gothic Cathedral 02 Roof Ritual Night_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruin & Rebuild - Free/03 - Gothic Cathedral/TC_Gothic Cathedral 02 Roof Ritual Night_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 4.04 MB (4240245 bytes)
+  - [03 - Gothic Cathedral/TC_Gothic Cathedral 02 Roof_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruin & Rebuild - Free/03 - Gothic Cathedral/TC_Gothic Cathedral 02 Roof_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 5.20 MB (5455387 bytes)
+  - [03 - Gothic Cathedral/TC_Gothic Cathedral Characters_Interior Scene Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruin & Rebuild - Free/03 - Gothic Cathedral/TC_Gothic Cathedral Characters_Interior Scene Free.jpg)
+    - **dimensions**: 3168 × 2100 px
+    - **filesize**: 1.70 MB (1777398 bytes)
+  - [03 - Gothic Cathedral/TC_Gothic Cathedral Ritual Characters Night_Interior Scene Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruin & Rebuild - Free/03 - Gothic Cathedral/TC_Gothic Cathedral Ritual Characters Night_Interior Scene Free.jpg)
+    - **dimensions**: 3168 × 2100 px
+    - **filesize**: 4.36 MB (4573183 bytes)
+  - [03 - Gothic Cathedral/TC_Gothic Cathedral Ritual Night_Free_44x68.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruin & Rebuild - Free/03 - Gothic Cathedral/TC_Gothic Cathedral Ritual Night_Free_44x68.jpg)
+    - **dimensions**: 3168 × 4896 px
+    - **filesize**: 5.07 MB (5315029 bytes)
+  - [03 - Gothic Cathedral/TC_Gothic Cathedral_Free_44x68.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruin & Rebuild - Free/03 - Gothic Cathedral/TC_Gothic Cathedral_Free_44x68.jpg)
+    - **dimensions**: 3168 × 4896 px
+    - **filesize**: 6.01 MB (6304055 bytes)
+  - [04 - Gothic Cemetery/TC_Cemetery 01 Crypts Night_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruin & Rebuild - Free/04 - Gothic Cemetery/TC_Cemetery 01 Crypts Night_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 3.03 MB (3172842 bytes)
+  - [04 - Gothic Cemetery/TC_Cemetery 02 Grounds_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruin & Rebuild - Free/04 - Gothic Cemetery/TC_Cemetery 02 Grounds_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 4.61 MB (4838616 bytes)
+  - [04 - Gothic Cemetery/TC_Cemetery 03 Roof_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruin & Rebuild - Free/04 - Gothic Cemetery/TC_Cemetery 03 Roof_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 4.64 MB (4867699 bytes)
+  - [04 - Gothic Cemetery/TC_Cemetery_Free_34x66.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruin & Rebuild - Free/04 - Gothic Cemetery/TC_Cemetery_Free_34x66.jpg)
+    - **dimensions**: 4760 × 9240 px
+    - **filesize**: 5.75 MB (6026767 bytes)
+  - [05 - Gothic Cathedral Ruins/TC_Gothic Cathedral Ruins_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruin & Rebuild - Free/05 - Gothic Cathedral Ruins/TC_Gothic Cathedral Ruins_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 5.31 MB (5566509 bytes)
+  - [06 - Gothic Cemetery Ruins/TC_Cemetery Ruins 01 Crypts_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruin & Rebuild - Free/06 - Gothic Cemetery Ruins/TC_Cemetery Ruins 01 Crypts_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 4.19 MB (4393463 bytes)
+  - [06 - Gothic Cemetery Ruins/TC_Cemetery Ruins 02 Grounds_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruin & Rebuild - Free/06 - Gothic Cemetery Ruins/TC_Cemetery Ruins 02 Grounds_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 5.01 MB (5258186 bytes)
+  - [06 - Gothic Cemetery Ruins/TC_Cemetery Ruins_Free_34x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruin & Rebuild - Free/06 - Gothic Cemetery Ruins/TC_Cemetery Ruins_Free_34x44.jpg)
+    - **dimensions**: 2448 × 3168 px
+    - **filesize**: 2.69 MB (2824455 bytes)
+- [Ruins of Ostenwold - Free](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/)
+  - [01 Sanguine Dawn Inn Ruins/TC_Sanguine Dawn Ruins 01 Cellar_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/01 Sanguine Dawn Inn Ruins/TC_Sanguine Dawn Ruins 01 Cellar_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.39 MB (2508091 bytes)
+  - [01 Sanguine Dawn Inn Ruins/TC_Sanguine Dawn Ruins 02 Tavern Floor_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/01 Sanguine Dawn Inn Ruins/TC_Sanguine Dawn Ruins 02 Tavern Floor_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 3.11 MB (3256913 bytes)
+  - [01 Sanguine Dawn Inn Ruins/TC_Sanguine Dawn Ruins 03 Bedrooms_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/01 Sanguine Dawn Inn Ruins/TC_Sanguine Dawn Ruins 03 Bedrooms_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 3.11 MB (3265130 bytes)
+  - [01 Sanguine Dawn Inn Ruins/TC_Sanguine Dawn Ruins 04 Roof_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/01 Sanguine Dawn Inn Ruins/TC_Sanguine Dawn Ruins 04 Roof_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 3.37 MB (3533530 bytes)
+  - [01 Sanguine Dawn Inn Ruins/TC_Sanguine Dawn Ruins_Free_22x68.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/01 Sanguine Dawn Inn Ruins/TC_Sanguine Dawn Ruins_Free_22x68.jpg)
+    - **dimensions**: 3080 × 9520 px
+    - **filesize**: 7.02 MB (7366188 bytes)
+  - [02 Eastwatch Garrison Ruins/TC_Eastwatch Garrison Ruins 01 Prison_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/02 Eastwatch Garrison Ruins/TC_Eastwatch Garrison Ruins 01 Prison_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 2.29 MB (2397811 bytes)
+  - [02 Eastwatch Garrison Ruins/TC_Eastwatch Garrison Ruins 02 Courtyard_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/02 Eastwatch Garrison Ruins/TC_Eastwatch Garrison Ruins 02 Courtyard_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 2.95 MB (3088715 bytes)
+  - [02 Eastwatch Garrison Ruins/TC_Eastwatch Garrison Ruins 03 Armoury_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/02 Eastwatch Garrison Ruins/TC_Eastwatch Garrison Ruins 03 Armoury_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 2.86 MB (2997772 bytes)
+  - [02 Eastwatch Garrison Ruins/TC_Eastwatch Garrison Ruins 04 Roof_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/02 Eastwatch Garrison Ruins/TC_Eastwatch Garrison Ruins 04 Roof_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 2.77 MB (2901376 bytes)
+  - [02 Eastwatch Garrison Ruins/TC_Eastwatch Garrison Ruins_Free_34x88.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/02 Eastwatch Garrison Ruins/TC_Eastwatch Garrison Ruins_Free_34x88.jpg)
+    - **dimensions**: 4760 × 12320 px
+    - **filesize**: 9.45 MB (9906780 bytes)
+  - [03 Beard & Barrels Brewhouse Ruins/TC_Beard & Barrel Ruins 01 Cellar_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/03 Beard & Barrels Brewhouse Ruins/TC_Beard & Barrel Ruins 01 Cellar_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 1.74 MB (1822196 bytes)
+  - [03 Beard & Barrels Brewhouse Ruins/TC_Beard & Barrel Ruins 02 Brewery_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/03 Beard & Barrels Brewhouse Ruins/TC_Beard & Barrel Ruins 02 Brewery_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.33 MB (2441710 bytes)
+  - [03 Beard & Barrels Brewhouse Ruins/TC_Beard & Barrel Ruins 03 Mezzanine_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/03 Beard & Barrels Brewhouse Ruins/TC_Beard & Barrel Ruins 03 Mezzanine_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.31 MB (2418747 bytes)
+  - [03 Beard & Barrels Brewhouse Ruins/TC_Beard & Barrel Ruins 04 Roof_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/03 Beard & Barrels Brewhouse Ruins/TC_Beard & Barrel Ruins 04 Roof_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.32 MB (2427573 bytes)
+  - [03 Beard & Barrels Brewhouse Ruins/TC_Beard & Barrel Ruins_Free_22x68.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/03 Beard & Barrels Brewhouse Ruins/TC_Beard & Barrel Ruins_Free_22x68.jpg)
+    - **dimensions**: 3080 × 9520 px
+    - **filesize**: 6.08 MB (6377088 bytes)
+  - [04 Church of the Everlight Ruins/TC_Church of the Everlight Ruins 01 Crypt_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/04 Church of the Everlight Ruins/TC_Church of the Everlight Ruins 01 Crypt_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.93 MB (3070816 bytes)
+  - [04 Church of the Everlight Ruins/TC_Church of the Everlight Ruins 02 Graveyard_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/04 Church of the Everlight Ruins/TC_Church of the Everlight Ruins 02 Graveyard_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.70 MB (2836043 bytes)
+  - [04 Church of the Everlight Ruins/TC_Church of the Everlight Ruins 03 Community Room_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/04 Church of the Everlight Ruins/TC_Church of the Everlight Ruins 03 Community Room_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.57 MB (2690450 bytes)
+  - [04 Church of the Everlight Ruins/TC_Church of the Everlight Ruins 04 Belltower_Free_22x17.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/04 Church of the Everlight Ruins/TC_Church of the Everlight Ruins 04 Belltower_Free_22x17.jpg)
+    - **dimensions**: 3080 × 2380 px
+    - **filesize**: 2.38 MB (2497835 bytes)
+  - [04 Church of the Everlight Ruins/TC_Church of the Everlight Ruins_Free_22x68.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/04 Church of the Everlight Ruins/TC_Church of the Everlight Ruins_Free_22x68.jpg)
+    - **dimensions**: 3080 × 9520 px
+    - **filesize**: 4.33 MB (4535431 bytes)
+  - [05 Ungrimst Townhouse Ruins/TC_Townhouse Ruins 01 Servants Quarters_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/05 Ungrimst Townhouse Ruins/TC_Townhouse Ruins 01 Servants Quarters_Free_17x11.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 2.07 MB (2171035 bytes)
+  - [05 Ungrimst Townhouse Ruins/TC_Townhouse Ruins 02 Living Quarters_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/05 Ungrimst Townhouse Ruins/TC_Townhouse Ruins 02 Living Quarters_Free_17x11.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 2.02 MB (2114682 bytes)
+  - [05 Ungrimst Townhouse Ruins/TC_Townhouse Ruins 03 Bedrooms_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/05 Ungrimst Townhouse Ruins/TC_Townhouse Ruins 03 Bedrooms_Free_17x11.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 1.93 MB (2021740 bytes)
+  - [05 Ungrimst Townhouse Ruins/TC_Townhouse Ruins 04 Attic_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/05 Ungrimst Townhouse Ruins/TC_Townhouse Ruins 04 Attic_Free_17x11.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 1.87 MB (1962869 bytes)
+  - [05 Ungrimst Townhouse Ruins/TC_Townhouse Ruins 05 Roof_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/05 Ungrimst Townhouse Ruins/TC_Townhouse Ruins 05 Roof_Free_17x11.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 1.80 MB (1890509 bytes)
+  - [05 Ungrimst Townhouse Ruins/TC_Townhouse Ruins_Free_17x55.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/05 Ungrimst Townhouse Ruins/TC_Townhouse Ruins_Free_17x55.jpg)
+    - **dimensions**: 2380 × 7700 px
+    - **filesize**: 5.24 MB (5498204 bytes)
+  - [06 Jodaks Mill Ruins/TC_Jodaks Mill Ruins 01 Ground Floor_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/06 Jodaks Mill Ruins/TC_Jodaks Mill Ruins 01 Ground Floor_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 3.26 MB (3420201 bytes)
+  - [06 Jodaks Mill Ruins/TC_Jodaks Mill Ruins 02 Upper Floor_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/06 Jodaks Mill Ruins/TC_Jodaks Mill Ruins 02 Upper Floor_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 3.22 MB (3377382 bytes)
+  - [06 Jodaks Mill Ruins/TC_Jodaks Mill Ruins 03 Roof_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/06 Jodaks Mill Ruins/TC_Jodaks Mill Ruins 03 Roof_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 3.13 MB (3285242 bytes)
+  - [06 Jodaks Mill Ruins/TC_Jodaks Mill Ruins_Free_34x66.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/06 Jodaks Mill Ruins/TC_Jodaks Mill Ruins_Free_34x66.jpg)
+    - **dimensions**: 2380 × 4620 px
+    - **filesize**: 2.86 MB (3003478 bytes)
+  - [07 Farmhouse Ruins/TC_Farmhouse Ruins 01 Basement_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/07 Farmhouse Ruins/TC_Farmhouse Ruins 01 Basement_Free_17x11.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 1.14 MB (1194472 bytes)
+  - [07 Farmhouse Ruins/TC_Farmhouse Ruins 02 Ground Floor_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/07 Farmhouse Ruins/TC_Farmhouse Ruins 02 Ground Floor_Free_17x11.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 1.52 MB (1597702 bytes)
+  - [07 Farmhouse Ruins/TC_Farmhouse Ruins 03 Roof_Free_17x11.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/07 Farmhouse Ruins/TC_Farmhouse Ruins 03 Roof_Free_17x11.jpg)
+    - **dimensions**: 2380 × 1540 px
+    - **filesize**: 1.67 MB (1751162 bytes)
+  - [07 Farmhouse Ruins/TC_Farmhouse Ruins_Free_17x33.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Ruins of Ostenwold - Free/07 Farmhouse Ruins/TC_Farmhouse Ruins_Free_17x33.jpg)
+    - **dimensions**: 2380 × 4620 px
+    - **filesize**: 4.30 MB (4508954 bytes)
+- [Samarahd Desert City - Free](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/)
+  - [00 Samarahd City Map/TC_Samarahd City Map_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/00 Samarahd City Map/TC_Samarahd City Map_Free.jpg)
+    - **dimensions**: 1728 × 2448 px
+    - **filesize**: 4.44 MB (4660568 bytes)
+  - [01 Temple of Judgement/TC_Temple of Judgement 01 Parade_Free_55x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/01 Temple of Judgement/TC_Temple of Judgement 01 Parade_Free_55x34.jpg)
+    - **dimensions**: 3960 × 2448 px
+    - **filesize**: 2.63 MB (2761553 bytes)
+  - [01 Temple of Judgement/TC_Temple of Judgement 02 Mezzanine_Free_55x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/01 Temple of Judgement/TC_Temple of Judgement 02 Mezzanine_Free_55x34.jpg)
+    - **dimensions**: 3960 × 2448 px
+    - **filesize**: 2.70 MB (2834035 bytes)
+  - [01 Temple of Judgement/TC_Temple of Judgement 03 Roof_Free_55x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/01 Temple of Judgement/TC_Temple of Judgement 03 Roof_Free_55x34.jpg)
+    - **dimensions**: 3960 × 2448 px
+    - **filesize**: 2.71 MB (2836428 bytes)
+  - [01 Temple of Judgement/TC_Temple of Judgement_Free_55x102.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/01 Temple of Judgement/TC_Temple of Judgement_Free_55x102.jpg)
+    - **dimensions**: 3960 × 7344 px
+    - **filesize**: 7.92 MB (8300801 bytes)
+  - [02 Caravanserai/TC_Caravanserai 01 Courtyard_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/02 Caravanserai/TC_Caravanserai 01 Courtyard_Free_44x34.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 2.76 MB (2895638 bytes)
+  - [02 Caravanserai/TC_Caravanserai 02 Bedrooms_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/02 Caravanserai/TC_Caravanserai 02 Bedrooms_Free_44x34.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 2.63 MB (2756699 bytes)
+  - [02 Caravanserai/TC_Caravanserai 03 Roof_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/02 Caravanserai/TC_Caravanserai 03 Roof_Free_44x34.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 2.53 MB (2654321 bytes)
+  - [02 Caravanserai/TC_Caravanserai Scene_Free Version.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/02 Caravanserai/TC_Caravanserai Scene_Free Version.jpg)
+    - **dimensions**: 1920 × 1106 px
+    - **filesize**: 1.74 MB (1819743 bytes)
+  - [02 Caravanserai/TC_Caravanserai_Free_44x68.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/02 Caravanserai/TC_Caravanserai_Free_44x68.jpg)
+    - **dimensions**: 3168 × 4896 px
+    - **filesize**: 4.54 MB (4758225 bytes)
+  - [03 Valley of Tombs/TC_Valley of Tombs 00 Roof_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/03 Valley of Tombs/TC_Valley of Tombs 00 Roof_Free_44x34.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 3.18 MB (3338847 bytes)
+  - [03 Valley of Tombs/TC_Valley of Tombs 01 Valley_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/03 Valley of Tombs/TC_Valley of Tombs 01 Valley_Free_44x34.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 2.73 MB (2861881 bytes)
+  - [03 Valley of Tombs/TC_Valley of Tombs 02 Crypt_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/03 Valley of Tombs/TC_Valley of Tombs 02 Crypt_Free_44x34.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 1.93 MB (2023091 bytes)
+  - [03 Valley of Tombs/TC_Valley of Tombs_Free_44x68.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/03 Valley of Tombs/TC_Valley of Tombs_Free_44x68.jpg)
+    - **dimensions**: 3168 × 4896 px
+    - **filesize**: 4.64 MB (4861189 bytes)
+  - [04 Sunstone Obelisk/Mask of the Sun Priest/Mask of the Sun Priest_1.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/04 Sunstone Obelisk/Mask of the Sun Priest/Mask of the Sun Priest_1.jpg)
+    - **dimensions**: 1500 × 1500 px
+    - **pixel density**: 300 dpi
+    - **filesize**: 1.57 MB (1644752 bytes)
+  - [04 Sunstone Obelisk/Mask of the Sun Priest/Mask of the Sun Priest_2.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/04 Sunstone Obelisk/Mask of the Sun Priest/Mask of the Sun Priest_2.jpg)
+    - **dimensions**: 1500 × 1500 px
+    - **pixel density**: 300 dpi
+    - **filesize**: 1.46 MB (1529369 bytes)
+  - [04 Sunstone Obelisk/TC_Sunstone Obelisk 01 Obelisk_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/04 Sunstone Obelisk/TC_Sunstone Obelisk 01 Obelisk_Free_34x22.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 2.04 MB (2139652 bytes)
+  - [04 Sunstone Obelisk/TC_Sunstone Obelisk 02 Sun Temple_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/04 Sunstone Obelisk/TC_Sunstone Obelisk 02 Sun Temple_Free_34x22.jpg)
+    - **dimensions**: 2448 × 1584 px
+    - **filesize**: 1.71 MB (1788909 bytes)
+  - [04 Sunstone Obelisk/TC_Sunstone Obelisk_Free_34x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/04 Sunstone Obelisk/TC_Sunstone Obelisk_Free_34x44.jpg)
+    - **dimensions**: 2448 × 3168 px
+    - **filesize**: 4.76 MB (4990895 bytes)
+  - [05 Camel Racing Arena/Camel Rider’s Whip_1.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/05 Camel Racing Arena/Camel Rider’s Whip_1.jpg)
+    - **dimensions**: 1500 × 1500 px
+    - **pixel density**: 300 dpi
+    - **filesize**: 1.37 MB (1437946 bytes)
+  - [05 Camel Racing Arena/Camel Rider’s Whip_2.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/05 Camel Racing Arena/Camel Rider’s Whip_2.jpg)
+    - **dimensions**: 1500 × 1500 px
+    - **pixel density**: 300 dpi
+    - **filesize**: 1.42 MB (1493473 bytes)
+  - [05 Camel Racing Arena/TC_Camel Racing Arena 01 Track_Free_66x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/05 Camel Racing Arena/TC_Camel Racing Arena 01 Track_Free_66x34.jpg)
+    - **dimensions**: 4752 × 2448 px
+    - **filesize**: 3.68 MB (3856722 bytes)
+  - [05 Camel Racing Arena/TC_Camel Racing Arena 02 Rooftop_Free_66x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/05 Camel Racing Arena/TC_Camel Racing Arena 02 Rooftop_Free_66x34.jpg)
+    - **dimensions**: 4752 × 2448 px
+    - **filesize**: 4.88 MB (5118281 bytes)
+  - [05 Camel Racing Arena/TC_Camel Racing Arena_Free_66x68.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/05 Camel Racing Arena/TC_Camel Racing Arena_Free_66x68.jpg)
+    - **dimensions**: 4752 × 4896 px
+    - **filesize**: 7.69 MB (8063494 bytes)
+  - [06 Splitstone Quarry/TC_Splitstone Quarry 01 Interiors Grass_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/06 Splitstone Quarry/TC_Splitstone Quarry 01 Interiors Grass_Free_44x34.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 3.01 MB (3159383 bytes)
+  - [06 Splitstone Quarry/TC_Splitstone Quarry 02 Roof Grass_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/06 Splitstone Quarry/TC_Splitstone Quarry 02 Roof Grass_Free_44x34.jpg)
+    - **dimensions**: 3168 × 2448 px
+    - **filesize**: 3.09 MB (3241064 bytes)
+  - [07 Nephrite Mines/Magic Item by Abyssal Brews/16_9 - Living Nephrite.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/07 Nephrite Mines/Magic Item by Abyssal Brews/16_9 - Living Nephrite.png)
+    - **dimensions**: 2400 × 1350 px
+    - **pixel density**: 300 dpi
+    - **filesize**: 3.33 MB (3487862 bytes)
+  - [07 Nephrite Mines/Magic Item by Abyssal Brews/1_1 Content - Living Nephrite.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/07 Nephrite Mines/Magic Item by Abyssal Brews/1_1 Content - Living Nephrite.png)
+    - **dimensions**: 1080 × 1080 px
+    - **pixel density**: 72 dpi
+    - **filesize**: 0.70 MB (731489 bytes)
+  - [07 Nephrite Mines/Magic Item by Abyssal Brews/1_1 Cover - Living Nephrite.png](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/07 Nephrite Mines/Magic Item by Abyssal Brews/1_1 Cover - Living Nephrite.png)
+    - **dimensions**: 1080 × 1080 px
+    - **pixel density**: 72 dpi
+    - **filesize**: 1.23 MB (1285403 bytes)
+  - [07 Nephrite Mines/TC_Nephrite Mines 01 Mine Entrance_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/07 Nephrite Mines/TC_Nephrite Mines 01 Mine Entrance_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 2.84 MB (2978099 bytes)
+  - [07 Nephrite Mines/TC_Nephrite Mines 02 Collapsed Tunnels_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/07 Nephrite Mines/TC_Nephrite Mines 02 Collapsed Tunnels_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 3.19 MB (3349654 bytes)
+  - [07 Nephrite Mines/TC_Nephrite Mines 03 Burrow_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/07 Nephrite Mines/TC_Nephrite Mines 03 Burrow_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 3.40 MB (3567336 bytes)
+  - [07 Nephrite Mines/TC_Nephrite Mines 04 Nephrite Cavern_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/07 Nephrite Mines/TC_Nephrite Mines 04 Nephrite Cavern_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 3.89 MB (4073774 bytes)
+  - [07 Nephrite Mines/TC_Nephrite Mines_Free_34x88.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/07 Nephrite Mines/TC_Nephrite Mines_Free_34x88.jpg)
+    - **dimensions**: 4760 × 12320 px
+    - **filesize**: 7.68 MB (8050918 bytes)
+  - [08 Water Temple/TC_Water Temple 01 Meditation Chambers_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/08 Water Temple/TC_Water Temple 01 Meditation Chambers_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 3.76 MB (3939894 bytes)
+  - [08 Water Temple/TC_Water Temple 02 Baths_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/08 Water Temple/TC_Water Temple 02 Baths_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 4.82 MB (5051160 bytes)
+  - [08 Water Temple/TC_Water Temple 03 Roof_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/08 Water Temple/TC_Water Temple 03 Roof_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 4.72 MB (4952737 bytes)
+  - [08 Water Temple/TC_Water Temple_Exterior Scene_Free.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/08 Water Temple/TC_Water Temple_Exterior Scene_Free.jpg)
+    - **dimensions**: 1920 × 1125 px
+    - **filesize**: 1.71 MB (1792058 bytes)
+  - [08 Water Temple/TC_Water Temple_Free_44x112.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/08 Water Temple/TC_Water Temple_Free_44x112.jpg)
+    - **dimensions**: 6160 × 14280 px
+    - **filesize**: 10.73 MB (11248140 bytes)
+  - [09 Fire Temple/TC_Fire Temple 01 Forge Conveyors_Free_32x33.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/09 Fire Temple/TC_Fire Temple 01 Forge Conveyors_Free_32x33.jpg)
+    - **dimensions**: 4480 × 4620 px
+    - **filesize**: 4.07 MB (4269818 bytes)
+  - [09 Fire Temple/TC_Fire Temple 02 Smelter_Free_32x33.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/09 Fire Temple/TC_Fire Temple 02 Smelter_Free_32x33.jpg)
+    - **dimensions**: 4480 × 4620 px
+    - **filesize**: 4.21 MB (4410213 bytes)
+  - [09 Fire Temple/TC_Fire Temple 03 Roof_Free_32x33.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/09 Fire Temple/TC_Fire Temple 03 Roof_Free_32x33.jpg)
+    - **dimensions**: 4480 × 4620 px
+    - **filesize**: 3.67 MB (3848546 bytes)
+  - [09 Fire Temple/TC_Fire Temple_Free_32x99.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/09 Fire Temple/TC_Fire Temple_Free_32x99.jpg)
+    - **dimensions**: 2304 × 7128 px
+    - **filesize**: 4.33 MB (4536197 bytes)
+  - [10 Meraj Theatre/TC_Meraj Theatre 00 Basement_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/10 Meraj Theatre/TC_Meraj Theatre 00 Basement_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 2.35 MB (2467492 bytes)
+  - [10 Meraj Theatre/TC_Meraj Theatre 01 Stage_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/10 Meraj Theatre/TC_Meraj Theatre 01 Stage_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 4.52 MB (4737215 bytes)
+  - [10 Meraj Theatre/TC_Meraj Theatre 02 Balcony_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/10 Meraj Theatre/TC_Meraj Theatre 02 Balcony_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 4.56 MB (4778730 bytes)
+  - [10 Meraj Theatre/TC_Meraj Theatre 03 Plaza_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/10 Meraj Theatre/TC_Meraj Theatre 03 Plaza_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 4.65 MB (4875483 bytes)
+  - [10 Meraj Theatre/TC_Meraj Theatre 04 Roof_Free_44x34.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/10 Meraj Theatre/TC_Meraj Theatre 04 Roof_Free_44x34.jpg)
+    - **dimensions**: 6160 × 4760 px
+    - **filesize**: 4.71 MB (4933819 bytes)
+  - [10 Meraj Theatre/TC_Meraj Theatre_Free_88x68.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/10 Meraj Theatre/TC_Meraj Theatre_Free_88x68.jpg)
+    - **dimensions**: 6336 × 4896 px
+    - **filesize**: 7.24 MB (7591284 bytes)
+  - [11 Emerald Palace/TC_Emerald Palace 01 Senate Chambers_Free_68x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/11 Emerald Palace/TC_Emerald Palace 01 Senate Chambers_Free_68x44.jpg)
+    - **dimensions**: 9520 × 6160 px
+    - **filesize**: 8.15 MB (8545183 bytes)
+  - [11 Emerald Palace/TC_Emerald Palace 02 Gardens_Free_68x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/11 Emerald Palace/TC_Emerald Palace 02 Gardens_Free_68x44.jpg)
+    - **dimensions**: 9520 × 6160 px
+    - **filesize**: 9.11 MB (9553142 bytes)
+  - [11 Emerald Palace/TC_Emerald Palace 04 Rooftop_Free_68x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/11 Emerald Palace/TC_Emerald Palace 04 Rooftop_Free_68x44.jpg)
+    - **dimensions**: 9520 × 6160 px
+    - **filesize**: 8.38 MB (8791548 bytes)
+  - [11 Emerald Palace/TC_Emerald Palace_Free_68x132.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/11 Emerald Palace/TC_Emerald Palace_Free_68x132.jpg)
+    - **dimensions**: 4896 × 9504 px
+    - **filesize**: 7.66 MB (8030630 bytes)
+  - [12 Tower of the Magi/TC_Tower of the Magi 01 Courtyard_Free_51x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/12 Tower of the Magi/TC_Tower of the Magi 01 Courtyard_Free_51x44.jpg)
+    - **dimensions**: 7140 × 6160 px
+    - **filesize**: 5.04 MB (5286734 bytes)
+  - [12 Tower of the Magi/TC_Tower of the Magi 02 Rooftops_Free_51x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/12 Tower of the Magi/TC_Tower of the Magi 02 Rooftops_Free_51x44.jpg)
+    - **dimensions**: 7140 × 6160 px
+    - **filesize**: 4.48 MB (4697004 bytes)
+  - [12 Tower of the Magi/TC_Tower of the Magi 03 Towers A_Free_51x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/12 Tower of the Magi/TC_Tower of the Magi 03 Towers A_Free_51x44.jpg)
+    - **dimensions**: 7140 × 6160 px
+    - **filesize**: 4.36 MB (4572287 bytes)
+  - [12 Tower of the Magi/TC_Tower of the Magi 04 Towers B_Free_51x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/12 Tower of the Magi/TC_Tower of the Magi 04 Towers B_Free_51x44.jpg)
+    - **dimensions**: 7140 × 6160 px
+    - **filesize**: 4.35 MB (4565700 bytes)
+  - [12 Tower of the Magi/TC_Tower of the Magi 05 Spire_Free_51x44.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/12 Tower of the Magi/TC_Tower of the Magi 05 Spire_Free_51x44.jpg)
+    - **dimensions**: 7140 × 6160 px
+    - **filesize**: 4.29 MB (4502499 bytes)
+  - [12 Tower of the Magi/TC_Tower of the Magi_Free_102x88.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/12 Tower of the Magi/TC_Tower of the Magi_Free_102x88.jpg)
+    - **dimensions**: 7344 × 6336 px
+    - **filesize**: 7.96 MB (8349664 bytes)
+  - [12 Tower of the Magi/TC_Tower of the Magi_Free_51x220.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/12 Tower of the Magi/TC_Tower of the Magi_Free_51x220.jpg)
+    - **dimensions**: 3672 × 15840 px
+    - **filesize**: 9.80 MB (10279959 bytes)
+  - [13 Mages Prison/TC_Mages Prison 01 Entrance Unlit_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/13 Mages Prison/TC_Mages Prison 01 Entrance Unlit_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 1.55 MB (1626096 bytes)
+  - [13 Mages Prison/TC_Mages Prison 02 Common Rooms Unlit_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/13 Mages Prison/TC_Mages Prison 02 Common Rooms Unlit_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 1.86 MB (1954950 bytes)
+  - [13 Mages Prison/TC_Mages Prison 03 Secure Cell Unlit_Free_34x22.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/13 Mages Prison/TC_Mages Prison 03 Secure Cell Unlit_Free_34x22.jpg)
+    - **dimensions**: 4760 × 3080 px
+    - **filesize**: 1.53 MB (1600467 bytes)
+  - [13 Mages Prison/TC_Mages Prison_Free_34x66.jpg](/Users/grimes/Documents/dnd/maps/tom-cartos/Samarahd Desert City - Free/13 Mages Prison/TC_Mages Prison_Free_34x66.jpg)
+    - **dimensions**: 4760 × 9240 px
+    - **filesize**: 4.87 MB (5110475 bytes)

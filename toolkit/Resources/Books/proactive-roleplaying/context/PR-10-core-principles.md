@@ -36,4 +36,6 @@ when-to-load: Use when aligning prep with proactive play; skim before session pr
 
 references: Ch.2 Factions p.51–52; Ch.3 NPCs p.74–76; Clocks p.73; Example: Ch.8 p.201–202
 
+See also: `PR-11-character-goals.md` (goal rules); router `PR-99-index.md`
+
 

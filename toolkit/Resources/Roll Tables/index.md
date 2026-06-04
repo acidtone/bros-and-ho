@@ -10,3 +10,5 @@
 - [Rewards: Goal → Related Reward](./rewards-goal-related.md)
 - [Rewards: Goal Reward +1 (Story Hook)](./rewards-goal-plus-one.md)
 - [Rewards: Goal → Utility Item](./utility-rewards.md)
+- [1d12 Random Environment / Region](./random-environment-region.md)
+- [1d12 Familiar Types](./familiar-types.md)

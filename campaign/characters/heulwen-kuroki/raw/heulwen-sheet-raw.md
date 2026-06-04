@@ -1,0 +1,96 @@
+SPECIES
+CLASS & LEVEL PLAYER NAME
+CHARACTER NAME EXPERIENCE POINTSBACKGROUND
+PASSIVE PERCEPTION
+SENSES WEAPON ATTACKS & CANTRIPS
+NAME HIT               DAMAGE/TYPE
+INITIATIVE
+STRENGTH
+DEXTERITY
+CONSTITUTION
+INTELLIGENCE
+WISDOM
+CHARISMA
+SAVING THROWS
+SKILLS
+PASSIVE INSIGHT
+PASSIVE INVESTIGATION
+Strength
+Dexterity
+Constitution
+Intelligence
+Wisdom
+Charisma
+Acrobatics
+Animal Handling
+Arcana
+Athletics
+Deception
+History
+Insight
+Intimidation
+Investigation
+Medicine
+Nature
+Perception
+Performance
+Persuasion
+Religi
+on
+Sleight of Hand
+Stealth
+Survival
+Saving Throw Modifiers
+NOTES
+ACTIONS
+HEROIC INSPIRATION
+PROFICIENCIES & TRAINING
+DEFENSES DEATH SAVESHIT DICE
+Total SUCCESSES
+FAILURES
+HIT POINTS
+Max HP Current HP Temp HP
+SPEED
+ARMOR
+CLASS
+TM & © 2018 Wizards of the Coast LLC. ©2018 D&D Beyond | All Rights Reserved. Permission is granted to photo copy this document for personal use.
+PROFICIENCY BONUS
+ABILITY SAVE DC
+FEATURES & TRAITS
+SPECIES
+CLASS & LEVEL PLAYER NAME
+CHARACTER NAME EXPERIENCE POINTSBACKGROUND
+TM & © 2018 Wizards of the Coast LLC. ©2018 D&D Beyond | All Rights Reserved. Permission is granted to photo copy this document for personal use.
+CP
+EP
+PP
+GP
+SP
+EQUIPMENT
+WEIGHT CARRIED
+ENCUMBERED
+PUSH/DRAG/LIFT
+NAME QTY WEIGHT NAME QTY WEIGHT
+ATTUNED MAGIC ITEMS QTY WEIGHT
+TM & © 2018 Wizards of the Coast LLC. ©2018 D&D Beyond | All Rights Reserved. Permission is granted to photo copy this document for personal use.
+CHARACTER NAME ALIGNMENT
+GENDER WEIGHTSIZE
+HAIRSKIN
+CHARACTER APPEARANCE ALLIES & ORGANIZATIONS
+CHARACTER BACKSTORY ADDITIONAL NOTES
+AGE HEIGHT
+EYESFAITH
+IDEALS
+BONDS
+FLAWS
+PERSONALITY TRAITS
+SPELLCASTING
+CLASS
+SPELLCASTING
+ABILITY
+SPELL SAVE DC SPELL ATTACK
+BONUS
+TM & © 2018 Wizards of the Coast LLC. ©2018 D&D Beyond | All Rights Reserved. Permission is granted to photo copy this document for personal use.
+PAGE REFSOURCE SAVE/ATK   TIME RANGE COMP    DURATION PREP SPELL NAME
+SPELLS
+NOTES
